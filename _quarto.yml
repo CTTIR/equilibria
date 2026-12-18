@@ -172,6 +172,7 @@ format:
     crossrefs-hover: true
     link-external-newwindow: true
     include-in-header:
+      - file: colour-mode.html
       - text: |
           <script>
             (function () {
