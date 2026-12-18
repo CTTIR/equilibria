@@ -52,7 +52,7 @@ The replicator dynamics, which describes how strategy frequencies evolve in infi
 
 The Moran process is a birth-death Markov chain on the number of individuals playing each strategy. For a 2-strategy game with population size $N$, the state space is $\{0, 1, \ldots, N\}$ where state $k$ means $k$ individuals play strategy A and $N-k$ play strategy B. The absorbing states are $k=0$ (strategy A extinct) and $k=N$ (strategy A fixated). The central quantity of interest is the **fixation probability** $\rho_A$ — the probability that a single A-mutant introduced into a population of $N-1$ B-players eventually takes over the entire population. Under neutral drift (no selection), the fixation probability is simply $1/N$: every individual has an equal chance of being the ancestor of the entire future population. When selection is present, $\rho_A$ can be higher or lower than $1/N$ depending on whether strategy A is favored or disfavored.
 
-The key insight from finite population analysis is that the predictions of infinite-population models (ESS, replicator dynamics) can fail dramatically when populations are small. A strategy that is an ESS and dominates under the replicator dynamics may nevertheless have a fixation probability below $1/N$ — meaning that selection actually *opposes* its spread in finite populations. Conversely, a strategy that would go extinct under the replicator dynamics can have $\rho > 1/N$ when $N$ is small enough, because drift overcomes weak counter-selection. This tutorial implements the Moran process for $2$-strategy games, computes fixation probabilities both analytically (using the exact formula for birth-death chains) and via Monte Carlo simulation, and compares the finite-population results with infinite-population predictions. We apply the analysis to the Prisoner's Dilemma with population sizes $N = 50$ to $200$, examining how population size and selection intensity jointly determine the fate of cooperation.
+The key insight from finite population analysis is that the predictions of infinite-population models (ESS, replicator dynamics) can fail dramatically when populations are small. A strategy that is an ESS and dominates under the replicator dynamics may nevertheless have a fixation probability below $1/N$ — meaning that selection actually *opposes* its spread in finite populations. Conversely, a strategy that would go extinct under the replicator dynamics can have $\rho > 1/N$ when $N$ is small enough, because drift overcomes weak counter-selection. The following example implements the Moran process for $2$-strategy games, computes fixation probabilities both analytically (using the exact formula for birth-death chains) and via Monte Carlo simulation, and compares the finite-population results with infinite-population predictions. We apply the analysis to the Prisoner's Dilemma with population sizes $N = 50$ to $200$, examining how population size and selection intensity jointly determine the fate of cooperation.
 
 
 ## Mathematical formulation
@@ -98,7 +98,7 @@ Under **neutral drift** ($w = 0$), $\gamma_k = 1$ for all $k$, giving $\rho_A = 
 
 ## R implementation
 
-We implement the analytical fixation probability formula and a Monte Carlo simulator for the Moran process.
+Both the analytical formula for fixation probability and a Monte Carlo simulator are implemented for the Moran process.
 
 ```{r}
 #| label: moran-implementation
@@ -270,7 +270,7 @@ gridExtra::grid.arrange(p1, p2, ncol = 2)
 
 ## Interactive figure
 
-The interactive figure shows individual Moran process trajectories alongside the analytical fixation probability, allowing exploration of the stochastic dynamics.
+The interactive figure illustrates individual Moran process trajectories alongside the analytical fixation probability, allowing exploration of the stochastic dynamics.
 
 ```{r}
 #| label: fig-moran-interactive

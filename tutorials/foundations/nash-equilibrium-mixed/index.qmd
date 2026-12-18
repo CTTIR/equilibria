@@ -54,7 +54,7 @@ theme_publication <- function(base_size = 12) {
 
 ## Introduction & motivation
 
-Many games have no equilibrium in pure strategies. Consider Matching Pennies: one player wants the coins to match, the other wants them to differ. Whatever pure strategy a player picks, the opponent can exploit it. The resolution, due to @nash_1950, is to allow players to randomize — choosing each action with some probability. A **mixed-strategy Nash equilibrium** is a profile of probability distributions, one per player, such that no player can increase their expected payoff by unilaterally changing their distribution. In a finite 2×2 game the mixed equilibrium is found by the **indifference principle**: each player's mixture must make the opponent indifferent between their own pure strategies. This article derives the indifference conditions, implements the computation in R and Python, and visualizes the best-response correspondences whose intersection pins down the equilibrium. Mixed equilibria are central to applications ranging from penalty kicks in football to randomized auditing in tax compliance, and understanding them is a prerequisite for nearly everything else in non-cooperative game theory.
+Many games have no equilibrium in pure strategies. In Matching Pennies, for instance, one player benefits if the coins match and the other if they differ. Whatever pure strategy a player picks, the opponent can exploit it. The resolution, due to @nash_1950, is to allow players to randomize — choosing each action with some probability. A **mixed-strategy Nash equilibrium** is a profile of probability distributions, one per player, such that no player can increase their expected payoff by unilaterally changing their distribution. In a finite 2×2 game the mixed equilibrium is found by the **indifference principle**: each player's mixture must make the opponent indifferent between their own pure strategies. This article derives the indifference conditions, implements the computation in R and Python, and visualizes the best-response correspondences whose intersection pins down the equilibrium. Mixed equilibria are central to applications ranging from penalty kicks in football to randomized auditing in tax compliance, and understanding them is a prerequisite for nearly everything else in non-cooperative game theory.
 
 
 ## Mathematical formulation
@@ -249,7 +249,7 @@ p_fig
 
 ## Interactive figure
 
-The interactive version lets you hover over the best-response curves to read exact probability values and expected payoffs at each point.
+Hovering over the best-response curves in the interactive version displays the exact probability values and expected payoffs at each point.
 
 ```{r}
 #| label: fig-br-interactive

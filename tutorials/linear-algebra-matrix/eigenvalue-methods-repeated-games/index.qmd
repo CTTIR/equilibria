@@ -54,7 +54,7 @@ The answer lies in eigenvalue decomposition. When two players in a repeated game
 
 Specifically, every stochastic transition matrix $M$ has a dominant eigenvalue $\lambda_1 = 1$ (corresponding to the stationary distribution), and the rate of convergence is governed by the **spectral gap** $1 - |\lambda_2|$, where $\lambda_2$ is the second-largest eigenvalue in absolute value. A large spectral gap means rapid convergence to the long-run frequencies; a small spectral gap means the chain "remembers" its initial state for a long time. This has direct game-theoretic implications: if convergence is slow, the early rounds of the game matter more, and the initial state (who cooperated or defected first) has a lasting influence on average payoffs.
 
-In this tutorial, we construct the transition matrices for several classic strategy matchups in the repeated Prisoner's Dilemma, compute their eigenvalue decompositions, derive stationary distributions and spectral gaps, and visualise how these mathematical quantities translate into long-run cooperation levels and convergence dynamics. The approach generalises beyond the Prisoner's Dilemma to any repeated game where players use Markov (or "memory-one") strategies, including models of animal conflict, firm competition, and international relations.
+We construct the transition matrices for several classic strategy matchups in the repeated Prisoner's Dilemma, compute their eigenvalue decompositions, derive stationary distributions and spectral gaps, and visualise how these mathematical quantities translate into long-run cooperation levels and convergence dynamics. The approach generalises beyond the Prisoner's Dilemma to any repeated game where players use Markov (or "memory-one") strategies, including models of animal conflict, firm competition, and international relations.
 
 The mathematical framework we develop connects three seemingly separate concepts: (1) the strategy pair chosen by the players, (2) the algebraic properties of the resulting transition matrix, and (3) the observable dynamics of cooperation and defection over time. By making these connections explicit through eigenvalue decomposition, we obtain a unified analytical tool for understanding the dynamics of any Markov strategy interaction.
 
@@ -96,7 +96,7 @@ $$
 
 ## R implementation
 
-We define several classic Markov strategies, build their transition matrices, compute eigenvalue decompositions, and analyse convergence dynamics.
+We define several classic Markov strategies and construct the corresponding transition matrices. We then compute their eigenvalue decompositions and analyse convergence dynamics.
 
 ```{r}
 #| label: eigenvalue-computation

@@ -63,7 +63,7 @@ library(plotly)
 
 Building reusable software is a cornerstone of reproducible research. In applied game theory, analysts frequently solve the same class of problems --- finding Nash equilibria in small normal-form games, computing best responses, or checking dominance relations --- yet the code to do so is often scattered across one-off scripts with no documentation, no tests, and no version control. Packaging that logic into a proper R package pays dividends immediately: you gain tab-completion in the IDE, automated input validation, unit-tested correctness guarantees, and a single canonical implementation that every project can depend on.
 
-This tutorial walks through the creation of **equilibriumTools**, a minimal but fully functional R package whose flagship export is `nash_2x2()`, a function that finds all Nash equilibria (pure and mixed) of an arbitrary two-player, two-strategy game. Along the way we cover the modern `devtools` workflow --- `create()`, `document()`, `test()`, `check()` --- and show how `testthat` unit tests protect against regression as the package evolves. By the end you will have a template you can extend to larger strategic-form solvers, mechanism-design routines, or evolutionary dynamics engines.
+The development process is illustrated by creating **equilibriumTools**, a minimal but fully functional R package whose flagship export is `nash_2x2()`, a function that finds all Nash equilibria (pure and mixed) of an arbitrary two-player, two-strategy game. Along the way we cover the modern `devtools` workflow --- `create()`, `document()`, `test()`, `check()` --- and show how `testthat` unit tests protect against regression as the package evolves. By the end you will have a template you can extend to larger strategic-form solvers, mechanism-design routines, or evolutionary dynamics engines.
 
 
 ## Mathematical formulation
@@ -155,7 +155,7 @@ knitr::kable(result, digits = 3, caption = "Nash equilibria of the Battle of the
 
 ## Static publication-ready figure
 
-We visualise the best-response correspondence for the Battle of the Sexes game. Player 1's best response is plotted as a function of $q$ and Player 2's best response as a function of $p$. Intersections mark Nash equilibria.
+The best-response correspondence is visualised for the Battle of the Sexes game. Player 1's best response is plotted as a function of $q$ and Player 2's best response as a function of $p$. Intersections mark Nash equilibria.
 
 ```{r}
 #| label: fig-building-pkg-static

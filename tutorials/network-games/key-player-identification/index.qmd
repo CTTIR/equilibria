@@ -53,7 +53,7 @@ This question was formalised in the landmark work of Ballester, Calvo-Armengol, 
 
 The practical implications span criminal justice policy, public health interventions, research and development policy, and counter-terrorism strategy. In criminal networks, law enforcement faces a resource constraint: they can investigate and prosecute only a limited number of individuals. The key player analysis provides a principled criterion for targeting, one grounded in equilibrium reasoning rather than simple heuristics like targeting the most connected individual. In R&D networks, a government seeking to maximise innovation output might subsidise the key player -- the firm whose increased effort generates the largest positive spillovers throughout the network. In epidemiology, network games model vaccination decisions where each individual's incentive to vaccinate depends on the vaccination rates of their contacts.
 
-This tutorial implements the full Ballester-Calvo-Zenou framework from scratch. We construct a random network, compute the Nash equilibrium of the linear-quadratic game in terms of Bonacich centrality, calculate the intercentrality of each player, identify the key player, and visualise how the equilibrium shifts when the key player is removed. The analysis highlights a recurring theme in network economics: local connectivity patterns aggregate into global equilibrium outcomes in non-obvious ways, and effective policy requires understanding these emergent structures rather than relying on intuition about individual-level characteristics.
+The following example implements the full Ballester-Calvo-Zenou framework from scratch. We construct a random network, compute the Nash equilibrium of the linear-quadratic game in terms of Bonacich centrality, calculate the intercentrality of each player, identify the key player, and visualise how the equilibrium shifts when the key player is removed. The analysis highlights a recurring theme in network economics: local connectivity patterns aggregate into global equilibrium outcomes in non-obvious ways, and effective policy requires understanding these emergent structures rather than relying on intuition about individual-level characteristics.
 
 The methodology extends beyond the linear-quadratic setting. While the closed-form Bonacich solution relies on linearity, the key player concept applies to any network game with strategic complements or substitutes. For nonlinear games, the key player can be identified numerically by computing equilibria with and without each player and comparing aggregate outcomes.
 
@@ -215,7 +215,7 @@ p
 
 ## Interactive figure
 
-Hover over each point to identify individual players and compare their degree, Bonacich centrality, and intercentrality. This interactive view helps explore why network position, not just connectivity, determines strategic importance.
+Hover over each point to identify individual players and compare their degree, Bonacich centrality, and intercentrality. The interactive view illustrates why strategic importance depends on network position as well as connectivity.
 
 ```{r}
 #| label: fig-key-player-interactive

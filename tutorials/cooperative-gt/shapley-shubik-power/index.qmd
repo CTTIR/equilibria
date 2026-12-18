@@ -54,7 +54,7 @@ The concept builds on the Shapley value [@shapley_1953], one of the most celebra
 
 The practical importance of power indices extends well beyond academic curiosity. When the European Union expanded from 15 to 25 members in 2004, and later to 27 and then 28 members, the distribution of voting weights in the Council was one of the most contentious issues in the intergovernmental negotiations. The Treaty of Nice (2001) and later the Treaty of Lisbon (2007) fundamentally restructured the voting rules, in part because analysis with power indices revealed that the proposed weight allocations would create undesirable concentrations of power. Similarly, in corporate governance, power index analysis has been used to understand the real influence of different shareholder blocks, particularly in structures with cross-holdings or multiple share classes.
 
-In this tutorial, we implement the Shapley-Shubik power index from scratch in R. We begin with exact computation via permutation enumeration, suitable for small games, and then develop a Monte Carlo approximation for larger games where the factorial explosion of permutations makes exact computation infeasible. We apply our implementations to the UN Security Council, demonstrating how the veto power of the five permanent members creates an enormous power asymmetry. We also compare the Shapley-Shubik index with the Banzhaf power index [@banzhaf_1965], another widely used measure that is based on counting swing coalitions rather than permutations, and we examine when and why the two indices can disagree.
+The Shapley-Shubik power index is implemented from scratch in R. We begin with exact computation via permutation enumeration, suitable for small games, and then develop a Monte Carlo approximation for larger games where the factorial explosion of permutations makes exact computation infeasible. We apply our implementations to the UN Security Council, demonstrating how the veto power of the five permanent members creates an enormous power asymmetry. We also compare the Shapley-Shubik index with the Banzhaf power index [@banzhaf_1965], another widely used measure that is based on counting swing coalitions rather than permutations, and we examine when and why the two indices can disagree.
 
 ## Mathematical formulation
 
@@ -88,7 +88,7 @@ Both indices satisfy $\sum_i \phi_i = 1$ and $\sum_i \beta_i = 1$ (when normalis
 
 ## R implementation
 
-We implement three functions: an exact Shapley-Shubik computation via permutation enumeration, a Monte Carlo approximation for larger games, and the Banzhaf index for comparison. We then apply these to the UN Security Council voting game.
+We implement three functions: an exact Shapley-Shubik computation via permutation enumeration, a Monte Carlo approximation for larger games, and the Banzhaf index for comparison. These are subsequently applied to the UN Security Council voting game.
 
 ```{r}
 #| label: shapley-shubik-implementation

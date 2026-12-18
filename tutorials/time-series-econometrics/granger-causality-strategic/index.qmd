@@ -50,7 +50,7 @@ theme_publication <- function(base_size = 12) {
 
 ## Introduction & motivation
 
-When two firms compete in a market over time, the sequential pattern of their actions contains information about the nature of their strategic interaction. In Cournot competition, firms choose quantities simultaneously: each firm's current output depends on its own history and possibly on expectations about the rival, but there is no direct mechanical dependence of firm B's current quantity on firm A's past quantity beyond what firm B's own history already captures. In Stackelberg competition, by contrast, the follower explicitly conditions on the leader's observed action: firm B's current output is a direct function of firm A's previous output.
+For two firms competing in a market over time, the sequence of their actions provides information on the nature of their strategic interaction. In Cournot competition, firms choose quantities simultaneously: each firm's current output depends on its own history and possibly on expectations about the rival, but there is no direct mechanical dependence of firm B's current quantity on firm A's past quantity beyond what firm B's own history already captures. In Stackelberg competition, by contrast, the follower explicitly conditions on the leader's observed action: firm B's current output is a direct function of firm A's previous output.
 
 Granger causality asks whether past values of one series improve prediction of another, conditional on the chosen information set. It does not by itself distinguish Cournot from Stackelberg competition, establish structural causation, or diagnose collusion. Common shocks, information delays and omitted variables can produce similar predictive patterns. This distinction follows the prediction-based framework in [Granger's original paper](https://www.jstor.org/stable/1912791).
 
@@ -383,7 +383,7 @@ ggplotly(p_ts_int, tooltip = "text") |>
 
 The printed tests compare prediction with and without cross-series lags in two seeded synthetic examples. Their results depend on the imposed coefficients, sample, lag order and random draws. A non-significant result does not establish the absence of dependence, and a one-directional rejection does not identify economic leadership.
 
-The impulse responses propagate a unit reduced-form innovation through the fitted VAR. Their interpretation as an intervention or structural economic shock requires identification beyond the regressions shown here. The simulation's negative cross-response was built into its coefficient matrix.
+The impulse responses propagate a unit reduced-form innovation through the fitted VAR. Their interpretation as an intervention or structural economic shock requires identification beyond the regressions shown here. The negative cross-response in the simulation was specified in the coefficient matrix.
 
 For empirical use, check stationarity, lag selection, residual dependence, the conditioning information set and the stability of conclusions across defensible specifications. Short samples and misspecified dynamics can distort inference. This demonstration is not evidence about actual market power, simultaneous play or collusion.
 

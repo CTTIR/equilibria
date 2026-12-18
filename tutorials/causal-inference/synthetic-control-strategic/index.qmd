@@ -54,7 +54,7 @@ In the context of game theory and strategic interactions, SCM is particularly va
 
 The logic behind SCM connects deeply to ideas in game theory. The method essentially solves an optimisation problem that is analogous to finding a mixed strategy: just as a mixed Nash equilibrium assigns probabilities to pure strategies to make the opponent indifferent, SCM assigns weights to control units to best match the treated unit's pre-treatment outcomes. The constraint that weights be non-negative and sum to one mirrors the requirement that a probability distribution lies on the simplex. Moreover, the placebo tests central to SCM inference -- where the method is applied to each control unit in turn, pretending it was treated -- are conceptually similar to checking whether a proposed equilibrium is robust to deviations by individual players.
 
-This tutorial implements the synthetic control method from scratch in R, applying it to simulated panel data from a strategic environment. We generate data where multiple regions host firms that compete in a Cournot oligopoly, and one region introduces a competition policy reform that changes the cost structure. We then use SCM to estimate the causal effect of this reform on total market output, demonstrating the full pipeline: data simulation, weight estimation via constrained optimisation, gap analysis, and placebo inference. By building SCM from first principles using only base R optimisation tools, we gain insight into both the mechanics of the method and its strategic foundations.
+The synthetic control method is implemented from scratch in R and applied to simulated panel data from a strategic environment. We generate data where multiple regions host firms that compete in a Cournot oligopoly, and one region introduces a competition policy reform that changes the cost structure. We then use SCM to estimate the causal effect of this reform on total market output, demonstrating the full pipeline: data simulation, weight estimation via constrained optimisation, gap analysis, and placebo inference. By building SCM from first principles using only base R optimisation tools, we gain insight into both the mechanics of the method and its strategic foundations.
 
 ## Mathematical formulation
 
@@ -93,7 +93,7 @@ In our strategic setting, the outcome $Y_{jt}$ is total market output in region 
 
 ## R implementation
 
-We simulate panel data for 10 regions over 30 periods. Region 1 receives a policy intervention at period 16 that reduces production costs, leading to higher equilibrium output. We then estimate synthetic control weights using `optim()` with the L-BFGS-B method, which supports box constraints, combined with a projection step to enforce the simplex constraint.
+Panel data are simulated for 10 regions over 30 periods. Region 1 receives a policy intervention at period 16 that reduces production costs, leading to higher equilibrium output. We then estimate synthetic control weights using `optim()` with the L-BFGS-B method, which supports box constraints, combined with a projection step to enforce the simplex constraint.
 
 ```{r}
 #| label: scm-implementation

@@ -56,7 +56,7 @@ From a computational perspective, the MaxEnt CE has a unique advantage: it alway
 
 The connection between entropy and game theory opens up a rich set of information-theoretic questions. How dependent are the two recommended actions? Here we measure their mutual information, not the information between a separate mediator signal and one recommendation. In a Nash equilibrium, this mutual information is zero (since players randomise independently and the signal is vacuous). In a correlated equilibrium, positive mutual information indicates genuine coordination -- the players' actions are statistically dependent, mediated by the shared signal. Maximum joint entropy does not in general minimize this dependence: mutual information also depends on both marginal entropies. Any product-distribution Nash equilibrium is already a CE with zero mutual information.
 
-This tutorial implements the MaxEnt CE as a constrained optimisation problem using only base R, applies it to the classic game of Chicken (Hawk-Dove) and a coordination game, and compares the result with the welfare-maximising CE obtained via a linear programme. We then compute the mutual information between the two recommended actions, illustrating how different equilibrium selection criteria lead to different information structures.
+The following example implements the MaxEnt CE as a constrained optimisation problem using only base R, applies it to the classic game of Chicken (Hawk-Dove) and a coordination game, and compares the result with the welfare-maximising CE obtained via a linear programme. We then compute the mutual information between the two recommended actions, illustrating how different equilibrium selection criteria lead to different information structures.
 
 ## Mathematical formulation
 
@@ -108,7 +108,7 @@ where $p_1(i) = \sum_j p(i,j)$ and $p_2(j) = \sum_i p(i,j)$ are the marginal dis
 
 ## R implementation
 
-We implement the MaxEnt CE and welfare-maximising CE for the game of Chicken and a Battle of the Sexes variant, enumerating the vertices of the two-by-two CE polytope. `constrOptim()` maximizes entropy over convex mixtures of those vertices; the linear welfare objective is maximized directly over vertices. This handles boundary-only CE sets without inventing strictly positive probabilities. All vectors use row-major action-profile order.
+We implement the MaxEnt CE and welfare-maximising CE for the game of Chicken and a Battle of the Sexes variant, enumerating the vertices of the two-by-two CE polytope. `constrOptim()` maximizes entropy over convex mixtures of those vertices; the linear welfare objective is maximized directly over vertices. This procedure accommodates boundary-only CE sets without introducing spurious strictly positive probabilities. All vectors use row-major action-profile order.
 
 ```{r}
 #| label: maxent-ce-implementation

@@ -68,7 +68,7 @@ Algorithmic decision systems --- from loan approvals to hiring screens to crimin
 
 Game theory provides a principled framework for reasoning about these trade-offs. A **mechanism designer** (the regulator) sets the rules of the game; a **classifier** (the firm) optimises accuracy subject to those rules; and **Nature** (or an adversary) determines which demographic group a given individual belongs to. Minimax fairness, in this framing, asks the classifier to minimise the maximum error rate across all groups --- exactly the minimax criterion from statistical decision theory, now applied to equity rather than estimation.
 
-This tutorial implements three fairness criteria --- demographic parity, equalised odds, and minimax fairness --- as constrained optimisation problems over a simple binary classifier. We simulate data with heterogeneous group-level base rates, fit classifiers under each constraint, and visualise the resulting accuracy-fairness trade-off frontier. The game-theoretic lens reveals why no single criterion dominates and how mechanism design can structure the choice among them.
+The following example implements three fairness criteria --- demographic parity, equalised odds, and minimax fairness --- as constrained optimisation problems over a simple binary classifier. We simulate data with heterogeneous group-level base rates, fit classifiers under each constraint, and visualise the resulting accuracy-fairness trade-off frontier. The game-theoretic lens reveals why no single criterion dominates and how mechanism design can structure the choice among them.
 
 
 ## Mathematical formulation
@@ -219,7 +219,7 @@ to_plotly_pub(p_static, tooltip = c("text"))
 
 ## Interpretation
 
-The results highlight a fundamental tension in algorithmic fairness. The unconstrained optimum minimises overall error but produces substantial disparity: Group C (the smallest base rate, weakest signal) bears a much higher error rate than Group A. This is the game-theoretic rationale for fairness constraints --- without them, the classifier effectively sacrifices minority-group accuracy to maximise aggregate performance, a strategy that is optimal for the classifier but unacceptable from an equity standpoint.
+The results illustrate a fundamental tension in algorithmic fairness. The unconstrained optimum minimises overall error but produces substantial disparity: Group C (the smallest base rate, weakest signal) bears a much higher error rate than Group A. This is the game-theoretic rationale for fairness constraints --- without them, the classifier effectively sacrifices minority-group accuracy to maximise aggregate performance, a strategy that is optimal for the classifier but unacceptable from an equity standpoint.
 
 The minimax-fair threshold shifts the decision boundary to equalise the worst-case error across groups. This comes at a measurable price of fairness --- overall accuracy decreases slightly --- but the burden is distributed more equitably. From a mechanism design perspective, a regulator who imposes minimax fairness is changing the classifier's objective function, effectively redesigning the game so that the Nash equilibrium of the firm's optimisation aligns with societal equity goals.
 

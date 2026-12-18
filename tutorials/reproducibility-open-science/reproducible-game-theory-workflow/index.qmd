@@ -66,7 +66,7 @@ Computational game theory relies on Monte Carlo simulations, numerical optimisat
 
 The solution is a disciplined reproducibility stack. **renv** snapshots the exact package versions used in an analysis into a portable lockfile. **Quarto** weaves prose, mathematics, and executable code into a single source document, eliminating copy-paste errors between scripts and manuscripts. **Git** provides an immutable history of every change, while **seed management** ensures that stochastic simulations yield bit-identical results across runs and machines. Together, these tools form a contract: anyone with the repository and a compatible R installation can re-derive every figure, table, and statistical claim in the paper.
 
-This tutorial demonstrates the full workflow by building a small but complete project that simulates the iterated Prisoner's Dilemma under several strategy profiles and visualises cooperation rates over time. Every step --- from `renv::init()` to `quarto render` --- is shown explicitly, so you can adapt the template to your own game-theoretic research.
+The example below illustrates the full workflow by building a small but complete project that simulates the iterated Prisoner's Dilemma under several strategy profiles and visualises cooperation rates over time. Every step --- from `renv::init()` to `quarto render` --- is shown explicitly, so you can adapt the template to your own game-theoretic research.
 
 
 ## Mathematical formulation

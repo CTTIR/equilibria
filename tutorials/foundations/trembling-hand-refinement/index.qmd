@@ -59,7 +59,7 @@ Consider the classic example of the Battle of the Sexes game with an additional 
 
 The concept also distinguishes between "normal form perfection" and "extensive form perfection." Normal form trembling hand perfection, which we focus on here, requires the equilibrium to be robust to trembles in the normal (strategic) form of the game. Extensive form perfection (also due to Selten, 1975) requires robustness to trembles at every information set in the game tree. Extensive form perfection is a stronger requirement and is closely related to sequential equilibrium, another important refinement concept introduced by Kreps and Wilson in 1982.
 
-In this tutorial, we implement the perturbation approach computationally. For a given game and a sequence of decreasing $\epsilon$ values, we compute the Nash equilibrium of each perturbed game by iterating best responses within the constrained strategy space. We then track how the equilibrium strategies change as $\epsilon \to 0$, identifying which Nash equilibria of the original game survive as trembling hand perfect and which are eliminated. We apply this to a coordination game and to a game with a weakly dominated strategy, demonstrating the refinement in action.
+The perturbation approach is implemented computationally. For a given game and a sequence of decreasing $\epsilon$ values, we compute the Nash equilibrium of each perturbed game by iterating best responses within the constrained strategy space. We then track how the equilibrium strategies change as $\epsilon \to 0$, identifying which Nash equilibria of the original game survive as trembling hand perfect and which are eliminated. We apply this to a coordination game and to a game with a weakly dominated strategy, demonstrating the refinement in action.
 
 
 ## Mathematical formulation
@@ -231,7 +231,7 @@ cat(sprintf("Near (T,L): Row = (%.6f, %.6f), Col = (%.6f, %.6f)\n",
 
 ## Static publication-ready figure
 
-The static figure shows how strategy probabilities evolve as the tremble parameter epsilon decreases toward zero, revealing which equilibria survive as trembling hand perfect.
+The static figure illustrates how strategy probabilities evolve as the tremble parameter epsilon decreases toward zero, revealing which equilibria survive as trembling hand perfect.
 
 ```{r}
 #| label: fig-trembling-hand-static
@@ -301,7 +301,7 @@ The coordination game (Game 2) provides an instructive contrast. Here, neither p
 
 This illustrates an important point: trembling hand perfection is a refinement, not a selection criterion. It eliminates equilibria that are unreasonable (those relying on weakly dominated strategies or implausible beliefs), but it does not select a unique equilibrium when multiple reasonable equilibria exist. In the coordination game, both (T, L) and (B, R) are perfectly reasonable, and trembling hand perfection correctly preserves both. To select among perfect equilibria, one needs additional criteria such as Pareto dominance, risk dominance (Harsanyi and Selten, 1988), or evolutionary stability.
 
-The computational approach we have implemented -- tracing epsilon-perfect equilibria as epsilon varies -- also reveals how the equilibrium correspondence behaves near its limits. For games where the set of trembling hand perfect equilibria is a strict subset of Nash equilibria, there is typically a "phase transition" at some critical epsilon below which certain equilibria disappear. Above this threshold, the perturbed game may support equilibria near the non-perfect Nash equilibria of the original game; below it, only the perfect equilibria survive. Our logarithmic spacing of epsilon values is designed to capture this transition region.
+The computational approach we have implemented -- tracing epsilon-perfect equilibria as epsilon varies -- also reveals how the equilibrium correspondence behaves near its limits. For games where the set of trembling hand perfect equilibria is a strict subset of Nash equilibria, there is typically a "phase transition" at some critical epsilon below which certain equilibria disappear. Above this threshold, the perturbed game may support equilibria near the non-perfect Nash equilibria of the original game; below it, only the perfect equilibria survive. The epsilon values are spaced logarithmically to capture this transition region.
 
 A practical limitation of the normal-form trembling hand perfection concept is that it does not account for the sequential structure of extensive-form games. In games with sequential moves, the extensive form provides additional information about which actions are taken at which information sets, and the appropriate refinement is extensive-form perfection, which requires optimality at every information set given the possibility of trembles. Extensive-form perfection is strictly stronger than normal-form perfection and is closely related to sequential equilibrium. However, for simultaneous-move games (the setting of this tutorial), normal-form and extensive-form perfection coincide.
 

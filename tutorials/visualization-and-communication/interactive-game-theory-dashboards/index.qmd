@@ -52,7 +52,7 @@ Game theory generates some of the richest visual structures in applied mathemati
 
 The `plotly` package in R --- whether used directly via `plot_ly()` or by converting `ggplot2` objects with `ggplotly()` --- provides a powerful framework for building interactive game theory dashboards. Hover tooltips can reveal exact payoff values and highlight best responses in a normal-form game matrix. Animation frames can show the temporal evolution of replicator dynamics, allowing the viewer to pause, scrub forward, and inspect the state at any time step. Linked brushing (via `highlight()`) can connect a view of the strategy space to a view of the payoff space, so that selecting a trajectory in one panel highlights the corresponding payoffs in the other. And 3D surface plots can display the full expected-payoff landscape over the mixed-strategy simplex, letting the viewer rotate, zoom, and identify saddle points, maxima, and equilibria from any angle.
 
-This tutorial teaches advanced `plotly` techniques through four concrete game theory examples. Each example introduces a different `plotly` capability --- hover interactivity, animation, linked views, and 3D surfaces --- while simultaneously building substantive game-theoretic intuition. The goal is twofold: to equip the reader with the technical skills to build publication-quality interactive figures, and to demonstrate how interactivity itself deepens understanding of strategic concepts.
+Advanced `plotly` techniques are illustrated using four examples from game theory. Each example introduces a different `plotly` capability --- hover interactivity, animation, linked views, and 3D surfaces --- while simultaneously building substantive game-theoretic intuition. The goal is twofold: to equip the reader with the technical skills to build publication-quality interactive figures, and to demonstrate how interactivity itself deepens understanding of strategic concepts.
 
 We assume familiarity with basic `ggplot2` (see the publication-ready ggplot theme tutorial elsewhere on this site) and basic game theory concepts (Nash equilibrium, mixed strategies, replicator dynamics). All interactive figures in this tutorial are self-contained HTML widgets that work without a server, making them suitable for Quarto documents, websites, and presentations.
 
@@ -369,7 +369,7 @@ From a technical standpoint, the key `plotly` features demonstrated are `hoverte
 
 ## Extensions & related tutorials
 
-The interactive techniques demonstrated here can be applied to any game theory visualisation. Combine them with the site's ggplot theme system for consistent, publication-ready styling across static and interactive outputs.
+The interactive techniques illustrated here can be applied to any game theory visualisation. Combine them with the site's ggplot theme system for consistent, publication-ready styling across static and interactive outputs.
 
 - [Publication-ready ggplot theme](../../visualization-and-communication/publication-ready-ggplot-theme/) --- the custom theme system used throughout this site, providing the foundation for the static panels shown here
 - [Nash's existence proof](../../history-of-gt-mathematics/nash-equilibrium-original-proof/) --- visualising best-response correspondences and fixed points, which benefit directly from the interactive techniques shown here

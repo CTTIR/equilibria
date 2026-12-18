@@ -54,7 +54,7 @@ In common-value settings, a devastating phenomenon known as the **winner's curse
 
 The winner's curse was first identified in the context of U.S. offshore oil lease auctions in the 1970s by Capen, Clapp, and Campbell (1971), who showed that oil companies were earning below-normal returns on their lease acquisitions. Rational bidders must account for the winner's curse by **shading their bids below their signal** — bidding not what they think the item is worth given their signal alone, but what they think it is worth given their signal *and the additional information that their signal is the highest*. This is the equilibrium bidding strategy in common-value auctions, first derived by Wilson (1977) for the first-price sealed-bid format. The magnitude of the correction depends critically on the number of bidders: with more bidders, the winner's signal is a more extreme order statistic, and the curse is more severe, requiring more aggressive bid shading.
 
-In this tutorial, we implement a common-value auction model where the true value $V$ and bidder signals $S_i = V + \epsilon_i$ are normally distributed. We simulate both naive bidding (bid = signal) and rational equilibrium bidding (bid = $E[V | S_i = s_i, S_i = \max_j S_j]$), and we show that naive bidders suffer systematic losses while rational bidders earn positive expected profit. We quantify how the winner's curse magnitude scales with the number of bidders, building the case for why this phenomenon is among the most important practical insights in all of auction theory.
+The analysis is based on a common-value auction model in which the true value $V$ and bidder signals $S_i = V + \epsilon_i$ are normally distributed. We simulate both naive bidding (bid = signal) and rational equilibrium bidding (bid = $E[V | S_i = s_i, S_i = \max_j S_j]$), and we show that naive bidders suffer systematic losses while rational bidders earn positive expected profit. We quantify how the winner's curse magnitude scales with the number of bidders, building the case for why this phenomenon is among the most important practical insights in all of auction theory.
 
 
 ## Mathematical formulation
@@ -246,7 +246,7 @@ p_curse
 
 ## Interactive figure
 
-The interactive figure shows the joint distribution of the winner's signal, true value, and profit for a specific auction setting, allowing exploration of individual auction outcomes.
+The interactive figure illustrates the joint distribution of the winner's signal, true value, and profit for a specific auction setting, allowing exploration of individual auction outcomes.
 
 ```{r}
 #| label: fig-curse-interactive
@@ -290,7 +290,7 @@ ggplotly(p_scatter, tooltip = "text") |>
 
 ## Interpretation
 
-The simulation results paint a stark picture of the winner's curse in action. With $n = 5$ bidders, naive bidders who bid their Bayesian posterior mean $E[V | S_i]$ without conditioning on the event of winning suffer average losses of several monetary units per auction. The root cause is clearly visible in the signal bias statistic: the winning signal exceeds the true value by a substantial amount on average, because the winning signal is the maximum of $n$ noisy estimates. This upward bias is not a flaw in the individual estimates — each bidder's signal is an unbiased estimate of $V$ — but rather a selection effect: by conditioning on having the highest signal, the winner selects for positive noise realizations.
+The simulation results illustrate the pronounced effect of the winner's curse. With $n = 5$ bidders, naive bidders who bid their Bayesian posterior mean $E[V | S_i]$ without conditioning on the event of winning suffer average losses of several monetary units per auction. The root cause is clearly visible in the signal bias statistic: the winning signal exceeds the true value by a substantial amount on average, because the winning signal is the maximum of $n$ noisy estimates. This upward bias is not a flaw in the individual estimates — each bidder's signal is an unbiased estimate of $V$ — but rather a selection effect: by conditioning on having the highest signal, the winner selects for positive noise realizations.
 
 The scaling with the number of bidders is particularly instructive. As $n$ grows, the expected value of the maximum of $n$ standard normal variables grows approximately as $\sqrt{2 \ln n}$, which means the winner's signal bias grows without bound (albeit slowly). For naive bidders, this translates into steadily increasing losses. With 20 bidders, the average naive bidder profit is deeply negative — a strong incentive to either shade bids or avoid participating altogether. Rational bidders, by contrast, account for this bias by reducing their bids. Their expected profit remains positive but declines with $n$ because competition becomes more intense and the informational advantage of having the highest signal shrinks.
 

@@ -54,7 +54,7 @@ theme_publication <- function(base_size = 12) {
 
 ## Introduction & motivation
 
-Rock-Paper-Scissors (RPS) is the simplest game with no pure-strategy Nash equilibrium and no evolutionary stable strategy — only a mixed equilibrium at $(1/3, 1/3, 1/3)$. When embedded in a large population playing according to the replicator dynamics, RPS produces closed cyclic orbits around the interior equilibrium rather than convergence to it. This makes RPS the canonical example for illustrating how evolutionary dynamics can differ qualitatively from static equilibrium analysis. The replicator dynamics, introduced by @taylor_jonker_1978, describes how the frequency of each strategy in a population changes over time: strategies that earn above-average payoffs grow, while those earning below-average payoffs shrink. For RPS, the resulting trajectories form nested closed curves — the system is **conservative** (it has a constant of motion analogous to energy in Hamiltonian mechanics), so orbits never spiral in or out. This tutorial derives the replicator equations for RPS, solves them numerically with the `deSolve` package in R, and visualizes the orbits both in time-series form and on the 2-simplex using barycentric coordinates. Understanding replicator dynamics on this simple game builds the foundation for analyzing richer evolutionary games with multiple strategies and complex fitness landscapes.
+Rock-Paper-Scissors (RPS) is the simplest game with no pure-strategy Nash equilibrium and no evolutionary stable strategy — only a mixed equilibrium at $(1/3, 1/3, 1/3)$. When embedded in a large population playing according to the replicator dynamics, RPS produces closed cyclic orbits around the interior equilibrium rather than convergence to it. This makes RPS the canonical example for illustrating how evolutionary dynamics can differ qualitatively from static equilibrium analysis. The replicator dynamics, introduced by @taylor_jonker_1978, describes how the frequency of each strategy in a population changes over time: strategies that earn above-average payoffs grow, while those earning below-average payoffs shrink. For RPS, the resulting trajectories form nested closed curves — the system is **conservative** (it has a constant of motion analogous to energy in Hamiltonian mechanics), so orbits never spiral in or out. The following analysis derives the replicator equations for RPS, solves them numerically with the `deSolve` package in R, and visualizes the orbits both in time-series form and on the 2-simplex using barycentric coordinates. Understanding replicator dynamics on this simple game builds the foundation for analyzing richer evolutionary games with multiple strategies and complex fitness landscapes.
 
 
 ## Mathematical formulation
@@ -129,7 +129,7 @@ traj_df |>
 
 ## Static publication-ready figure
 
-We plot the time series of all three strategy frequencies for one trajectory, showing the characteristic cyclic pattern.
+For one trajectory, the time series of all three strategy frequencies illustrate the characteristic cyclic pattern.
 
 ```{r}
 #| label: fig-rps-timeseries

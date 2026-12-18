@@ -13,7 +13,7 @@ COURSE 1 · INTRODUCTORY · 8 TOPICS<span class="count-chip"> · <span data-topi
 :::
 # Foundations of Game Theory
 ::: {.lead}
-The formal core of game theory and the canonical games, worked through in R. Everything else on the site builds on it.
+The formal foundations of game theory and the canonical games are examined in R. They form the basis of the remaining material on this site.
 :::
 :::
 
@@ -29,7 +29,7 @@ The formal core of game theory and the canonical games, worked through in R. Eve
 
 ## Who should take this course
 
-Start here if game theory is new to you. The course assumes basic R (reading data, writing a function, drawing a ggplot2 plot) and school-level algebra.
+No prior knowledge of game theory is assumed. The prerequisites are basic R skills (reading data, writing a function, drawing a ggplot2 plot) and school-level algebra.
 
 ## The eight topics
 

@@ -55,7 +55,7 @@ Two parametric families of utility functions dominate applied work. The Constant
 
 Despite its theoretical elegance, expected utility theory faces well-known empirical challenges. The Allais paradox, discovered by Maurice Allais in 1953, demonstrates that many people's choices violate the independence axiom. In the classic version, subjects are presented with two pairs of lotteries. In the first pair, most people prefer a certain gain of 1 million over a gamble with higher expected value. In the second pair, most people prefer a riskier gamble over a safer one. These two preferences are individually reasonable but jointly inconsistent with any expected utility function. The pattern suggests that people overweight certainty --- a phenomenon called the certainty effect. The Ellsberg paradox, proposed by Daniel Ellsberg in 1961, challenges expected utility from a different direction. It shows that people's choices are affected by ambiguity --- uncertainty about probabilities, as opposed to risk with known probabilities. When drawing from an urn with an unknown composition, most people prefer to bet on colours whose probability they know, even when the expected utility calculation is neutral. This behaviour violates the implicit assumption of expected utility theory that agents have well-defined subjective probabilities over all events.
 
-In this tutorial, we implement the vNM framework in R from the ground up. We create lottery objects, verify the axiom satisfaction for given preferences, compute certainty equivalents and risk premia for CRRA and CARA utility functions, demonstrate both the Allais and Ellsberg paradoxes as axiom violations, and calibrate utility functions from hypothetical choice data using maximum likelihood estimation. The goal is both conceptual --- understanding what the axioms mean and why violations matter --- and practical --- building reusable R functions for decision-theoretic computations.
+The vNM framework is implemented in R from first principles. We create lottery objects, verify the axiom satisfaction for given preferences, compute certainty equivalents and risk premia for CRRA and CARA utility functions, demonstrate both the Allais and Ellsberg paradoxes as axiom violations, and calibrate utility functions from hypothetical choice data using maximum likelihood estimation. The goal is both conceptual --- understanding what the axioms mean and why violations matter --- and practical --- building reusable R functions for decision-theoretic computations.
 
 ## Mathematical formulation
 
@@ -343,7 +343,7 @@ p_utility
 
 ## Interactive figure
 
-Hover over the profile likelihood curve to identify the MLE estimate of the CRRA parameter and the confidence interval. The interactive display makes it easy to read off the 95% confidence region defined by the likelihood ratio threshold.
+Hover over the profile likelihood curve to identify the MLE estimate of the CRRA parameter and the confidence interval. The 95% confidence region defined by the likelihood ratio threshold can readily be identified in the interactive display.
 
 ```{r}
 #| label: fig-utility-interactive

@@ -53,7 +53,7 @@ The stakes are high. A solver that silently returns an approximate but incorrect
 
 The R package ecosystem provides mature testing infrastructure through the testthat package, which supports snapshot testing, parameterised test cases, and custom expectations. However, applying these tools to game-theoretic computations requires domain-specific adaptations. Standard equality assertions break down when equilibria are computed via iterative algorithms that converge to machine-precision neighborhoods of the true solution. We need tolerance-aware comparisons that respect the mathematical structure of probability simplices. A mixed strategy vector must have non-negative components that sum to one, and our tests should verify both the optimality conditions and these structural constraints separately.
 
-This tutorial develops a systematic testing methodology for Nash equilibrium solvers. We begin by implementing a simple support enumeration solver for two-player bimatrix games, then construct a comprehensive test suite that covers exact two-by-two games with known analytical solutions, degenerate games with multiple equilibria or zero-measure strategy supports, numerical tolerance handling for near-singular payoff matrices, and property-based tests that verify equilibrium conditions without knowing the solution in advance. The approach generalises to any equilibrium concept: correlated equilibrium, quantal response equilibrium, or evolutionary stable strategies. By treating the mathematical definition of the solution concept as the test oracle, we can validate solvers even when no closed-form benchmark exists.
+The following procedure provides a systematic means of testing Nash equilibrium solvers. We begin by implementing a simple support enumeration solver for two-player bimatrix games, then construct a comprehensive test suite that covers exact two-by-two games with known analytical solutions, degenerate games with multiple equilibria or zero-measure strategy supports, numerical tolerance handling for near-singular payoff matrices, and property-based tests that verify equilibrium conditions without knowing the solution in advance. The approach generalises to any equilibrium concept: correlated equilibrium, quantal response equilibrium, or evolutionary stable strategies. By treating the mathematical definition of the solution concept as the test oracle, we can validate solvers even when no closed-form benchmark exists.
 
 Throughout the tutorial we track test outcomes across multiple solver configurations, visualise pass/fail rates by test category, and demonstrate how systematic testing catches subtle bugs that would escape casual inspection. The methodology applies not only to game theory but to any computational problem where solutions are defined by variational conditions.
 
@@ -81,7 +81,7 @@ The regret of player 1 is defined as $r_1 = \max_i \mathbf{e}_i^{\top} A \mathbf
 
 ## R implementation
 
-We implement a support enumeration solver and a comprehensive test harness. The solver iterates over all possible support pairs, solves the resulting linear systems, and returns valid equilibria. The test functions verify the core equilibrium conditions programmatically.
+Both a support enumeration solver and a comprehensive test harness are implemented. The solver iterates over all possible support pairs, solves the resulting linear systems, and returns valid equilibria. The test functions verify the core equilibrium conditions programmatically.
 
 ```{r}
 #| label: solver-and-tests

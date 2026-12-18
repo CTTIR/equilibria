@@ -53,7 +53,7 @@ Genetic algorithms (GAs) offer a particularly natural approach to equilibrium co
 
 The technical challenge lies in encoding mixed strategies as chromosomes and designing genetic operators that respect the geometry of the strategy space. A mixed strategy for a player with $m$ pure strategies is a point on the $(m-1)$-dimensional probability simplex, a constrained subset of $\mathbb{R}^m$ where all components are non-negative and sum to one. Standard crossover and mutation operators, designed for unconstrained real-valued optimisation, will generally produce offspring that violate these constraints. We need simplex-aware operators: crossover that interpolates between parent strategies while remaining on the simplex, and mutation that perturbs strategies without leaving the feasible region.
 
-This tutorial implements a complete genetic algorithm for finding Nash equilibria in two-player bimatrix games. We develop the chromosome encoding, fitness function (negative maximum regret), simplex-preserving crossover and mutation operators, and tournament selection. The algorithm is tested on a three-by-three game with a known mixed-strategy equilibrium to allow validation. We track the convergence of fitness over generations and compare the GA solution against the exact equilibrium. The implementation demonstrates both the potential and the limitations of evolutionary approaches: the GA reliably finds approximate equilibria but requires careful parameter tuning and provides no guarantee of convergence to an exact solution. This makes it a valuable complement to, rather than a replacement for, exact methods.
+The following example implements a complete genetic algorithm for finding Nash equilibria in two-player bimatrix games. We develop the chromosome encoding, fitness function (negative maximum regret), simplex-preserving crossover and mutation operators, and tournament selection. The algorithm is tested on a three-by-three game with a known mixed-strategy equilibrium to allow validation. We track the convergence of fitness over generations and compare the GA solution against the exact equilibrium. The implementation demonstrates both the potential and the limitations of evolutionary approaches: the GA reliably finds approximate equilibria but requires careful parameter tuning and provides no guarantee of convergence to an exact solution. This makes it a valuable complement to, rather than a replacement for, exact methods.
 
 The broader lesson is methodological. Game-theoretic problems often exhibit a landscape of local optima, saddle points, and plateaus that challenge gradient-based optimisation. Genetic algorithms, with their population-based search and stochastic operators, can navigate these landscapes more robustly than single-point methods. At the same time, they require problem-specific design choices -- the fitness function, the genetic operators, the population size -- that benefit from deep understanding of the mathematical structure of the equilibrium problem.
 
@@ -79,7 +79,7 @@ Mutation adds Dirichlet noise: $\mathbf{x}' \propto \mathbf{x} + \eta \cdot \tex
 
 ## R implementation
 
-We implement the genetic algorithm with simplex-aware operators and run it on a three-by-three game. The convergence trajectory is recorded for visualisation.
+The genetic algorithm is implemented with simplex-aware operators and applied to a three-by-three game. The convergence trajectory is recorded for visualisation.
 
 ```{r}
 #| label: ga-equilibrium

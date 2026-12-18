@@ -53,7 +53,7 @@ The R ecosystem for game theory has grown substantially over the past decade. Pa
 
 Writing effective vignettes for game theory packages poses unique challenges. The code must be mathematically correct, which means outputs should match known analytical results for textbook games. The exposition must handle both the game-theoretic intuition and the computational implementation without losing readers from either background. Vignettes should include verification against closed-form solutions where possible, and they should flag numerical issues such as convergence failures or multiple equilibria. CRAN imposes strict requirements on vignette build times, package size, and external dependencies, so authors must balance thoroughness with practicality.
 
-In this tutorial, we simulate a dataset representing quality metrics across hypothetical game theory package vignettes and analyze the relationship between vignette characteristics and user adoption. We examine how structural choices -- the number of worked examples, the inclusion of mathematical derivations, cross-references to the literature, and executable code coverage -- correlate with package download counts. The analysis illustrates both the statistical methodology and the substantive point: good vignettes matter, and their quality can be measured systematically. Throughout, we follow the very best practices we advocate, using self-contained reproducible code, clear narrative, and publication-ready figures.
+We simulate a dataset representing quality metrics across hypothetical game theory package vignettes and analyze the relationship between vignette characteristics and user adoption. We examine how structural choices -- the number of worked examples, the inclusion of mathematical derivations, cross-references to the literature, and executable code coverage -- correlate with package download counts. The analysis illustrates both the statistical methodology and the substantive point: good vignettes matter, and their quality can be measured systematically. Throughout, we follow the very best practices we advocate, using self-contained reproducible code, clear narrative, and publication-ready figures.
 
 ## Mathematical formulation
 
@@ -75,7 +75,7 @@ where $\varepsilon_j \sim \mathcal{N}(0, \sigma^2)$. The coefficient $\beta_1$ c
 
 ## R implementation
 
-We simulate data for 40 hypothetical game theory packages, compute vignette quality scores, and fit the adoption model. Each package receives scores for five vignette attributes: worked examples, mathematical rigor, code coverage, narrative clarity, and cross-referencing.
+Data are simulated for 40 hypothetical game theory packages. Vignette quality scores are then calculated and the adoption model is fitted. Each package receives scores for five vignette attributes: worked examples, mathematical rigor, code coverage, narrative clarity, and cross-referencing.
 
 ```{r}
 #| label: compute-quality

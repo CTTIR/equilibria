@@ -55,7 +55,7 @@ Beyond auction format, spectrum auction designers must contend with several addi
 
 The stakes in spectrum auction design are enormous. The 2021 C-band auction in the United States generated over $81 billion in revenue, making it the highest-grossing auction in history. The allocation of spectrum for 5G services will shape the competitive landscape of mobile telecommunications for the next decade. Poor auction design can lead to spectrum hoarding (bidders acquiring spectrum to prevent competitors from using it), fragmented allocations (where no bidder holds enough contiguous spectrum to deploy advanced services), and excessive concentration (where one or two operators dominate the market). Getting the design right requires a sophisticated understanding of combinatorial optimisation, strategic behaviour, and the political economy of regulation.
 
-In this tutorial, we simulate the key design challenges of spectrum auctions using a stylised model with six spectrum blocks, four bidders (two incumbents and two entrants), and complementary valuations. We compare the simultaneous ascending auction and the combinatorial clock auction, and analyse how set-aside policies for smaller bidders affect competition, revenue, and market structure.
+The principal design challenges of spectrum auctions are examined by simulation using a stylised model with six spectrum blocks, four bidders (two incumbents and two entrants), and complementary valuations. We compare the simultaneous ascending auction and the combinatorial clock auction, and analyse how set-aside policies for smaller bidders affect competition, revenue, and market structure.
 
 ## Mathematical formulation
 
@@ -82,7 +82,7 @@ where $\gamma_i > 0$ is the complementarity bonus.
 
 **Combinatorial clock auction (CCA):**
 
-1. **Clock phase:** Prices rise uniformly. Bidders indicate desired packages at current prices.
+1. **Clock phase:** Prices rise uniformly. At current prices, bidders indicate the packages they wish to obtain.
 2. **Supplementary round:** Bidders submit additional package bids.
 3. **Winner determination:** Solve $\max \sum_i v_i(S_i)$ subject to packages being non-overlapping.
 

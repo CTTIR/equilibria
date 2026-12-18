@@ -13,7 +13,7 @@ COURSE 3 · ADVANCED · 8 TOPICS<span class="count-chip"> · <span data-topic-su
 :::
 # Mathematical & Statistical Methods
 ::: {.lead}
-The mathematics and statistics the models rest on, each implemented in R.
+The mathematical and statistical methods underlying the models are each implemented in R.
 :::
 :::
 
@@ -29,7 +29,7 @@ The mathematics and statistics the models rest on, each implemented in R.
 
 ## Who should take this course
 
-For readers who want the methods behind the models. Courses 1 and 2 supply the examples but are not required; comfort with R and algebra is.
+The course addresses readers interested in the methods underlying the models. The examples are drawn from Courses 1 and 2, although neither course is required. Familiarity with R and algebra is assumed.
 
 ## The eight topics
 

@@ -13,7 +13,7 @@ COURSE 2 · INTERMEDIATE · 8 TOPICS<span class="count-chip"> · <span data-topi
 :::
 # Mechanisms, Behaviour & Ethics
 ::: {.lead}
-How rules shape outcomes, how people actually play, and what follows ethically: from auctions and matching to blockchains, experiments and historical cases.
+Examples ranging from auctions and matching to blockchains, experiments and historical cases illustrate how rules affect outcomes, how individuals behave in practice and which ethical implications arise.
 :::
 :::
 
@@ -29,7 +29,7 @@ How rules shape outcomes, how people actually play, and what follows ethically: 
 
 ## Who should take this course
 
-For readers who know Nash equilibrium and the canonical games from Course 1 and want to apply them to markets, institutions and behaviour.
+The course is intended for readers familiar with Nash equilibrium and the canonical games from Course 1 who wish to apply these concepts to markets, institutions and behaviour.
 
 ## The eight topics
 

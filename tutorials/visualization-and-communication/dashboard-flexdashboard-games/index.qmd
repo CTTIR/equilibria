@@ -51,7 +51,7 @@ Game theory produces rich analytical results, but communicating those results to
 
 Interactive dashboards address this communication gap by turning analytical models into explorable interfaces. The R ecosystem offers several frameworks for building such dashboards, and flexdashboard stands out for game-theoretic applications because of its simplicity of layout specification, native integration with R Markdown, and the ability to add Shiny reactivity without requiring a standalone server application. A flexdashboard document is essentially an R Markdown file with a special output format that arranges content into rows and columns, value boxes, and tabbed panels. When combined with Shiny runtime, inputs such as sliders, dropdowns, and numeric fields can drive reactive computations that update plots and tables whenever the user changes a parameter.
 
-In this tutorial, we focus on the design principles and computational patterns that make game-theoretic dashboards effective, rather than deploying a live flexdashboard (which requires a Shiny server). We will build the core components -- payoff parameter grids, equilibrium computation functions, and coordinated multi-panel visualizations -- that form the backbone of any such dashboard. The approach generalizes: whether you are visualizing a simple two-by-two game, a Cournot oligopoly with variable numbers of firms, or a repeated game with discounting, the pattern of parameter input, equilibrium computation, and result display remains the same.
+We focus on the design principles and computational patterns that make game-theoretic dashboards effective, rather than deploying a live flexdashboard (which requires a Shiny server). We will build the core components -- payoff parameter grids, equilibrium computation functions, and coordinated multi-panel visualizations -- that form the backbone of any such dashboard. The approach generalizes: whether you are visualizing a simple two-by-two game, a Cournot oligopoly with variable numbers of firms, or a repeated game with discounting, the pattern of parameter input, equilibrium computation, and result display remains the same.
 
 The design philosophy we adopt here follows established principles from information visualization research. We use small multiples to compare equilibrium regions across parameter ranges, coordinated views so that highlighting one region in payoff space simultaneously highlights the corresponding strategy profile, and progressive disclosure so that a summary view is available at a glance while detailed breakdowns are accessible on demand. These principles ensure that the dashboard is not merely a collection of widgets but a coherent analytical tool.
 
@@ -130,7 +130,7 @@ cat("Sample equilibrium (a=3, d=3): p* =",
 
 ## Static publication-ready figure
 
-The static figure shows how the mixed-strategy Nash equilibrium probabilities vary across the payoff parameter space, forming an equilibrium landscape.
+The static figure illustrates how the mixed-strategy Nash equilibrium probabilities vary across the payoff parameter space, forming an equilibrium landscape.
 
 ```{r}
 #| label: fig-dashboard-static
@@ -164,7 +164,7 @@ p_static
 
 ## Interactive figure
 
-The interactive version allows hovering over cells to inspect exact equilibrium values and parameter configurations.
+In the interactive version, hovering over a cell displays the exact equilibrium values and parameter configurations.
 
 ```{r}
 #| label: fig-dashboard-interactive

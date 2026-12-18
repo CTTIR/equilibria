@@ -60,7 +60,7 @@ The game-theoretic perspective is natural and illuminating. A zero-knowledge pro
 
 The canonical pedagogical example is the graph 3-colouring ZKP. Given a graph $G = (V, E)$, the Prover claims to know a valid 3-colouring (an assignment of three colours to vertices such that no two adjacent vertices share a colour). Graph 3-colouring is NP-complete, so this single protocol suffices in principle to prove any NP statement in zero knowledge. The protocol proceeds in rounds: the Prover commits to a randomly permuted colouring, the Verifier challenges by selecting a random edge, and the Prover reveals the colours of the two endpoints. If the colours differ, the Verifier accepts the round; if they are the same, the Verifier rejects. After many rounds, an honest Prover is always accepted, and a cheating Prover is caught with overwhelming probability.
 
-In this tutorial, we implement the graph colouring ZKP protocol, simulate both honest and dishonest Provers, verify the three core properties computationally, and visualise the exponential decay of the soundness error.
+For this analysis, we implement the graph colouring ZKP protocol, simulate both honest and dishonest Provers, verify the three core properties computationally, and visualise the exponential decay of the soundness error.
 
 ## Mathematical formulation
 
@@ -94,7 +94,7 @@ $$
 
 ## R implementation
 
-We simulate the graph colouring ZKP protocol for a small graph. We generate a random graph, create an honest 3-colouring using a greedy algorithm, then run the protocol for both an honest Prover and a cheating Prover (who assigns random colours without ensuring validity).
+The graph colouring ZKP protocol is simulated for a small graph. We generate a random graph, create an honest 3-colouring using a greedy algorithm, then run the protocol for both an honest Prover and a cheating Prover (who assigns random colours without ensuring validity).
 
 ```{r}
 #| label: zkp-simulation

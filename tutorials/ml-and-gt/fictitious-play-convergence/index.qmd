@@ -56,7 +56,7 @@ Beyond zero-sum games, fictitious play also converges in several important class
 
 However, fictitious play does not converge in all games. The most famous counterexample is due to **Lloyd Shapley** (1964), who constructed a $3 \times 3$ non-zero-sum game where the empirical frequencies of play cycle indefinitely without converging to any equilibrium. In Shapley's game, the best-response dynamics trace out an orbit that never settles down, even as the cycle slows over time. This counterexample was historically important because it showed that simple adaptive learning rules cannot solve all games, motivating the development of more sophisticated learning algorithms such as smooth fictitious play, regret matching, and multiplicative weights update.
 
-In this tutorial, we implement fictitious play from scratch, apply it to three games (a 2x2 zero-sum game where it converges, a coordination game as a potential game where it also converges, and Shapley's 3x3 counterexample where it cycles), and visualise the empirical frequency trajectories to see convergence and cycling directly.
+For this analysis, we implement fictitious play from scratch, apply it to three games (a 2x2 zero-sum game where it converges, a coordination game as a potential game where it also converges, and Shapley's 3x3 counterexample where it cycles), and visualise the empirical frequency trajectories to see convergence and cycling directly.
 
 ## Mathematical formulation
 
@@ -262,7 +262,7 @@ gridExtra::grid.arrange(p_g1, p_g2, p_g3, ncol = 2,
 
 ## Interactive figure
 
-The interactive figure focuses on Shapley's counterexample, plotting the trajectory in 2D simplex coordinates (since the three frequencies sum to 1, we only need two coordinates). This makes the cycling pattern clearly visible.
+The interactive figure focuses on Shapley's counterexample, plotting the trajectory in 2D simplex coordinates (since the three frequencies sum to 1, we only need two coordinates). The resulting pattern of cycling is clearly visible.
 
 ```{r}
 #| label: fig-fictitious-play-interactive

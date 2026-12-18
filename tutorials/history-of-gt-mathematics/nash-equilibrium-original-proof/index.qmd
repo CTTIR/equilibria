@@ -54,7 +54,7 @@ The significance of Nash's result is difficult to overstate. Before 1950, the th
 
 Nash's proof relied on Kakutani's fixed-point theorem (1941), itself a generalisation of Brouwer's fixed-point theorem (1911). The mathematical argument is elegant and proceeds in three steps. First, for each player, define the *best-response correspondence*: a mapping from the strategies of all other players to the set of strategies that maximise the player's payoff. Second, combine all players' best-response correspondences into a single correspondence on the space of strategy profiles. Third, show that this combined correspondence satisfies the conditions of Kakutani's theorem (the domain is compact and convex, the correspondence is upper hemicontinuous with nonempty convex values), which guarantees the existence of a fixed point --- a strategy profile where every player is simultaneously best-responding to the others. This fixed point is, by definition, a Nash equilibrium.
 
-In this tutorial, we build geometric intuition for Nash's proof by visualising best-response correspondences for 2x2 games, demonstrating Brouwer's fixed-point theorem in one dimension, and connecting the existence result to the modern computational complexity question: why is *finding* a Nash equilibrium so hard (PPAD-complete) despite the guarantee that one always exists?
+The geometric reasoning underlying Nash's proof is illustrated by visualising best-response correspondences for 2x2 games, demonstrating Brouwer's fixed-point theorem in one dimension, and connecting the existence result to the modern computational complexity question: why is *finding* a Nash equilibrium so hard (PPAD-complete) despite the guarantee that one always exists?
 
 ## Mathematical formulation
 
@@ -377,7 +377,7 @@ ggplotly(p_brouwer_int, tooltip = "text") %>%
 
 ## Interpretation
 
-The visualisations bring Nash's abstract fixed-point argument to life. In the Matching Pennies game, the best-response correspondences form two step functions that intersect at exactly one point: $(p^*, q^*) = (0.5, 0.5)$. This is the unique Nash equilibrium, a mixed strategy where each player randomises uniformly. The geometric picture makes clear why this must be an equilibrium: at the intersection, each player is on their best-response curve simultaneously, so neither has an incentive to deviate.
+The visualisations bring Nash's abstract fixed-point argument to life. In the Matching Pennies game, the best-response correspondences form two step functions that intersect at exactly one point: $(p^*, q^*) = (0.5, 0.5)$. In this unique Nash equilibrium, each player uses a mixed strategy with uniform randomisation. The geometric picture makes clear why this must be an equilibrium: at the intersection, each player is on their best-response curve simultaneously, so neither has an incentive to deviate.
 
 For games with multiple equilibria (like the Battle of the Sexes), the best-response correspondences intersect at multiple points, including both pure-strategy equilibria and a mixed-strategy equilibrium. The Prisoner's Dilemma has a single intersection at a pure strategy (both defect), illustrating that the Nash equilibrium need not be efficient.
 

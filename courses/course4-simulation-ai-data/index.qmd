@@ -13,7 +13,7 @@ COURSE 4 · SPECIALIST · 8 TOPICS<span class="count-chip"> · <span data-topic-
 :::
 # Simulation, AI & Data Practice
 ::: {.lead}
-Simulating strategic systems, learning agents, working with live data, and publishing the analysis as reproducible, documented R code.
+The course covers the simulation of strategic systems, learning agents, the analysis of live data and the publication of reproducible analyses as documented R code.
 :::
 :::
 
@@ -28,7 +28,7 @@ Simulating strategic systems, learning agents, working with live data, and publi
 
 ## Who should take this course
 
-For readers who already write R and want to simulate, learn from data, and publish their work reproducibly.
+Readers who already write R code can develop their skills in simulation, learning from data and publishing reproducible analyses.
 
 ## The eight topics
 

@@ -18,7 +18,7 @@ courses:
     title: "Foundations of Game Theory"
     nav: "Course 1 — Game Theory"
     blurb: "Equilibrium concepts and the canonical games, decisions under uncertainty, evolutionary, cooperative, behavioural and network games, and the history behind them."
-    lead: "The formal core of game theory and the canonical games, worked through in R. Everything else on the site builds on it."
+    lead: "The formal foundations of game theory and the canonical games are examined in R. They form the basis of the remaining material on this site."
     outcomes:
       - "Model a strategic situation as a game and find its pure and mixed Nash equilibria."
       - "Recognise the canonical games (Prisoner's Dilemma, Hawk-Dove, coordination, bargaining, oligopoly) in new settings."
@@ -27,7 +27,7 @@ courses:
       - "Compute the Shapley value, the core and the nucleolus of a cooperative game."
       - "Contrast equilibrium predictions with bounded-rationality models such as QRE and level-k."
       - "Analyse strategic network formation, and place the field's results in their history."
-    audience: "Start here if game theory is new to you. The course assumes basic R (reading data, writing a function, drawing a ggplot2 plot) and school-level algebra."
+    audience: "No prior knowledge of game theory is assumed. The prerequisites are basic R skills (reading data, writing a function, drawing a ggplot2 plot) and school-level algebra."
     topics:
       - foundations
       - classical-games
@@ -44,7 +44,7 @@ courses:
     title: "Mechanisms, Behaviour & Ethics"
     nav: "Course 2 — Mechanisms & Behaviour"
     blurb: "Designing the rules of the game, auctions, behaviour in the lab and the field, incentives in blockchains, ethics, and cases where theory meets reality."
-    lead: "How rules shape outcomes, how people actually play, and what follows ethically: from auctions and matching to blockchains, experiments and historical cases."
+    lead: "Examples ranging from auctions and matching to blockchains, experiments and historical cases illustrate how rules affect outcomes, how individuals behave in practice and which ethical implications arise."
     outcomes:
       - "Design mechanisms (VCG, matching, voting rules) and check whether they are incentive compatible."
       - "Work through revenue equivalence, Myerson's optimal auction, combinatorial auctions and GSP."
@@ -53,7 +53,7 @@ courses:
       - "Analyse blockchain incentives, MEV and DeFi protocols as games."
       - "Formalise ethical dilemmas and assess fairness in algorithmic and policy settings."
       - "Connect the theory to cases such as the Cold War, OPEC, climate negotiations and market design."
-    audience: "For readers who know Nash equilibrium and the canonical games from Course 1 and want to apply them to markets, institutions and behaviour."
+    audience: "The course is intended for readers familiar with Nash equilibrium and the canonical games from Course 1 who wish to apply these concepts to markets, institutions and behaviour."
     topics:
       - mechanism-design
       - auction-theory-deep-dive
@@ -70,7 +70,7 @@ courses:
     title: "Mathematical & Statistical Methods"
     nav: "Course 3 — Methods"
     blurb: "Linear algebra, optimisation, information theory, statistics, Bayesian and causal inference, econometrics and network science: the toolkit behind the models."
-    lead: "The mathematics and statistics the models rest on, each implemented in R."
+    lead: "The mathematical and statistical methods underlying the models are each implemented in R."
     outcomes:
       - "Use eigenvalues, the SVD and graph Laplacians to analyse the matrices that arise in games and networks."
       - "Solve linear and dynamic programmes and compute fixed points numerically."
@@ -79,7 +79,7 @@ courses:
       - "Fit Bayesian models with conjugate priors and MCMC."
       - "Estimate causal effects with DAGs, difference-in-differences, instrumental variables, regression discontinuity and synthetic control."
       - "Model time series with ARIMA, VAR and GARCH, and analyse random graphs, centrality and communities."
-    audience: "For readers who want the methods behind the models. Courses 1 and 2 supply the examples but are not required; comfort with R and algebra is."
+    audience: "The course addresses readers interested in the methods underlying the models. The examples are drawn from Courses 1 and 2, although neither course is required. Familiarity with R and algebra is assumed."
     topics:
       - linear-algebra-matrix
       - optimization-numerical-methods
@@ -96,7 +96,7 @@ courses:
     title: "Simulation, AI & Data Practice"
     nav: "Course 4 — Simulation, AI & Data"
     blurb: "Monte Carlo and agent-based simulation, machine learning and multi-agent AI, public data, visualisation, reproducible workflows and R packages."
-    lead: "Simulating strategic systems, learning agents, working with live data, and publishing the analysis as reproducible, documented R code."
+    lead: "The course covers the simulation of strategic systems, learning agents, the analysis of live data and the publication of reproducible analyses as documented R code."
     outcomes:
       - "Build Monte Carlo and agent-based simulations and run tournaments between strategies."
       - "Explain how AlphaZero, counterfactual regret minimisation and multi-agent reinforcement learning relate to game theory."
@@ -104,7 +104,7 @@ courses:
       - "Retrieve data from public sources such as the World Bank, ACLED, NOAA and arXiv for game-theoretic analysis."
       - "Produce publication-ready figures, interactive plots, game trees and network graphs."
       - "Make an analysis reproducible with Quarto, renv, targets and Docker, and package it with roxygen2, testthat and pkgdown."
-    audience: "For readers who already write R and want to simulate, learn from data, and publish their work reproducibly."
+    audience: "Readers who already write R code can develop their skills in simulation, learning from data and publishing reproducible analyses."
     topics:
       - simulations
       - ml-and-gt

@@ -56,7 +56,7 @@ Selten's insight was to require that an equilibrium remain optimal even when eve
 
 Selten shared the 1994 Nobel Memorial Prize in Economics with John Nash and John Harsanyi, recognising his contributions to equilibrium refinement theory. While Nash provided the foundational existence result and Harsanyi provided the Bayesian game framework for incomplete information, Selten provided the tools to select among the (often many) Nash equilibria of a game. His subgame perfect equilibrium (1965) refined Nash equilibrium in extensive-form games by requiring optimality at every subgame; his trembling hand perfection (1975) refined it in normal-form games by requiring robustness to small perturbations.
 
-This tutorial implements the verification of trembling hand perfection for 2x2 and 3x3 normal-form games. We construct explicit perturbation sequences, compute best responses in perturbed games, and visualise the perturbation path in strategy space. We also demonstrate the connection between trembling hand perfection and the elimination of weakly dominated strategies, providing both the historical context and the technical machinery needed to apply this refinement concept.
+The following example implements the verification of trembling hand perfection for 2x2 and 3x3 normal-form games. We construct explicit perturbation sequences, compute best responses in perturbed games, and visualise the perturbation path in strategy space. We also demonstrate the connection between trembling hand perfection and the elimination of weakly dominated strategies, providing both the historical context and the technical machinery needed to apply this refinement concept.
 
 ## Mathematical formulation
 
@@ -383,7 +383,7 @@ The computational verification of trembling hand perfection reveals the geometri
 
 **Historical significance.** Selten's 1975 paper launched the refinement programme that dominated game theory in the 1980s and 1990s. The concept of trembling hand perfection was followed by Myerson's proper equilibrium (1978), which required that more costly trembles be less likely, and Kohlberg and Mertens' stable equilibrium (1986), which imposed even stronger topological robustness conditions. Each refinement added criteria to winnow the set of Nash equilibria, moving toward equilibria that are robust, strategically stable, and plausible as predictions of rational play [@osborne_rubinstein_1994].
 
-Selten's contribution was not merely technical. By formalising the intuition that equilibria should survive small mistakes, he made the implicit assumption of perfect rationality in Nash's definition explicit --- and showed that relaxing this assumption by even the smallest amount could change which equilibria survive. This perspective profoundly influenced mechanism design, where robustness to trembles is a desirable property of any real-world institution or protocol.
+The significance of Selten's contribution extended beyond technical considerations. By formalising the intuition that equilibria should survive small mistakes, he made the implicit assumption of perfect rationality in Nash's definition explicit --- and showed that relaxing this assumption by even the smallest amount could change which equilibria survive. This perspective profoundly influenced mechanism design, where robustness to trembles is a desirable property of any real-world institution or protocol.
 
 ## Extensions & related tutorials
 

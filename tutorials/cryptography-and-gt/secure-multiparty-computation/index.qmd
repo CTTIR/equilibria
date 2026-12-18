@@ -56,7 +56,7 @@ At the heart of most practical MPC protocols lies **secret sharing**, the crypto
 
 The game-theoretic implications of MPC are profound. In a standard sealed-bid auction without MPC, the auctioneer sees all bids and could exploit this information -- front-running, bid manipulation, or information leakage to favoured bidders. With MPC, the auction can be conducted such that no single party (including the auctioneer) ever sees individual bids; only the identity of the winner and the price are revealed. This transforms the game: bidders who would otherwise shade their bids to protect against information leakage can now bid more truthfully. In the language of mechanism design, MPC can make truthful reporting a dominant strategy in settings where information concerns would otherwise prevent it.
 
-This tutorial demonstrates Shamir's finite-field arithmetic in R, then compares ideal auction outcomes using a centralized simulation. It does not implement an MPC auction protocol. We simulate a population of bidders with private valuations and compare auction outcomes (revenue, efficiency, bidder surplus) across three regimes: a standard first-price sealed-bid auction where bids are visible to the auctioneer, a second-price (Vickrey) auction, and a duplicated ideal target for a potential MPC implementation. The duplicated Vickrey outcome is an ideal-function benchmark; it provides no evidence about privacy, secure computation or real-world incentives.
+The example below illustrates Shamir's finite-field arithmetic in R, then compares ideal auction outcomes using a centralized simulation. It does not implement an MPC auction protocol. We simulate a population of bidders with private valuations and compare auction outcomes (revenue, efficiency, bidder surplus) across three regimes: a standard first-price sealed-bid auction where bids are visible to the auctioneer, a second-price (Vickrey) auction, and a duplicated ideal target for a potential MPC implementation. The duplicated Vickrey outcome is an ideal-function benchmark; it provides no evidence about privacy, secure computation or real-world incentives.
 
 ## Mathematical formulation
 
@@ -299,7 +299,7 @@ p_static
 
 ## Interactive figure
 
-The interactive version adds per-format summary statistics on hover.
+In the interactive version, hovering displays additional summary statistics for each format.
 
 ```{r}
 #| label: fig-mpc-auction-interactive

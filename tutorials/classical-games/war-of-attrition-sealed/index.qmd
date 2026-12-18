@@ -57,7 +57,7 @@ The war of attrition structure appears in many real-world settings. Patent races
 
 The revenue equivalence theorem tells us that under certain conditions (independent private values, symmetric bidders, the same allocation rule), all auction formats generate the same expected revenue to the seller. The sealed-bid war of attrition and the standard all-pay auction both allocate the object to the highest bidder and require both bidders to pay, so they satisfy the conditions for revenue equivalence. Despite their very different bid functions and risk profiles, they generate identical expected revenue. However, the distribution of revenue can differ: the war of attrition tends to have higher variance in revenue because of the explosive bid function.
 
-In this tutorial, we derive the symmetric Bayesian Nash equilibrium for the sealed-bid war of attrition with two bidders whose values are independently and uniformly distributed on [0, 1]. We implement the equilibrium bid function, simulate auctions to verify the theoretical predictions, compare revenue and surplus with the standard first-price all-pay auction, and analyse the distribution of outcomes for both formats. The analysis illustrates how the same allocation rule (highest bidder wins) can be implemented through radically different payment mechanisms with identical expected but very different realized outcomes.
+We first derive the symmetric Bayesian Nash equilibrium for the sealed-bid war of attrition with two bidders whose values are independently and uniformly distributed on [0, 1]. We implement the equilibrium bid function, simulate auctions to verify the theoretical predictions, compare revenue and surplus with the standard first-price all-pay auction, and analyse the distribution of outcomes for both formats. The analysis illustrates how the same allocation rule (highest bidder wins) can be implemented through radically different payment mechanisms with identical expected but very different realized outcomes.
 
 
 ## Mathematical formulation
@@ -217,7 +217,7 @@ cat(sprintf("\nAllocative efficiency: WoA = %.4f, AP = %.4f\n",
 
 ## Static publication-ready figure
 
-The static figure shows the equilibrium bid functions for both auction formats side by side, highlighting the dramatic difference in bidding behaviour despite revenue equivalence.
+The static figure illustrates the equilibrium bid functions for both auction formats side by side, highlighting the dramatic difference in bidding behaviour despite revenue equivalence.
 
 ```{r}
 #| label: fig-woa-static
@@ -304,7 +304,7 @@ Revenue equivalence is confirmed by the simulation: both formats generate mean r
 
 The surplus analysis reveals another facet of the comparison. In both formats, the total expected bidder surplus is the same (a consequence of revenue equivalence, since total surplus equals total value minus revenue, and both are equal across formats). However, the distribution of surplus between winners and losers can differ. In the all-pay auction, losers pay their own bids, which are relatively small. In the war of attrition, losers pay the lower bid, which can be large when the loser has a high value (and therefore a high bid). This means the war of attrition is harsher on losers with high values -- they tend to lose more when they lose.
 
-The allocative efficiency is 100% in both formats (up to tie-breaking), because both use monotone symmetric bid functions: the bidder with the higher value bids more and wins the object. This is guaranteed by the strictly increasing equilibrium bid function in both cases. Efficiency is a strength shared by all standard auction formats in the symmetric IPV setting, but it breaks down when bidders are asymmetric (different value distributions) or when values have common components.
+The allocative efficiency is 100% in both formats (up to tie-breaking), because both use monotone symmetric bid functions: the bidder with the higher value bids more and wins the object. In both cases, the strictly increasing equilibrium bid function guarantees this result. Efficiency is a strength shared by all standard auction formats in the symmetric IPV setting, but it breaks down when bidders are asymmetric (different value distributions) or when values have common components.
 
 From a broader perspective, the sealed-bid war of attrition connects to the literature on contests and tournament design. Contests where participants expend effort to win prizes (R&D races, lobbying, litigation) often have war-of-attrition features. The insight that second-price payment rules lead to more aggressive behaviour than first-price rules parallels the well-known result in standard auctions (without all-pay): the second-price sealed-bid auction induces truthful bidding, while the first-price auction induces bid shading. In the all-pay setting, the same qualitative pattern holds but with much more dramatic quantitative consequences.
 

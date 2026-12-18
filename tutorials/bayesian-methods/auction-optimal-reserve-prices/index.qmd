@@ -54,7 +54,7 @@ A seller auctioning a single indivisible object faces a fundamental design probl
 
 For the canonical case of $n$ bidders with values drawn independently and uniformly from $[0,1]$, the optimal reserve price turns out to be $r^* = 1/2$, regardless of the number of bidders. This is a surprising result: even with 100 competing bidders (where the highest bid will be very close to 1), the seller still optimally refuses to sell below $1/2$. The intuition is that the reserve price targets the case where only one bidder has a value above the reserve --- the marginal case where the reserve actually binds. With more bidders, this event becomes rarer, so the reserve price has less impact on overall revenue but remains optimal at the same level.
 
-This tutorial implements Myerson's framework in R. We derive the optimal reserve for uniform and non-uniform distributions, simulate auctions with and without reserve prices to verify the theoretical predictions, and visualize how expected revenue varies with the reserve price. The analysis connects to broader themes in auction theory: why sellers use minimum prices in art auctions, why governments set reserve prices in spectrum auctions, and why eBay listings with reserve prices behave differently from those without. Understanding optimal reserves is essential for anyone designing or participating in allocation mechanisms where strategic bidding and private information intersect.
+Myerson's framework is implemented in R. We derive the optimal reserve for uniform and non-uniform distributions, simulate auctions with and without reserve prices to verify the theoretical predictions, and visualize how expected revenue varies with the reserve price. The analysis connects to broader themes in auction theory: why sellers use minimum prices in art auctions, why governments set reserve prices in spectrum auctions, and why eBay listings with reserve prices behave differently from those without. Understanding optimal reserves is essential for anyone designing or participating in allocation mechanisms where strategic bidding and private information intersect.
 
 
 ## Mathematical formulation
@@ -91,7 +91,7 @@ $$
 R(r, n) = \frac{n}{n+1} - r^n \left( \frac{n}{n+1} r - r + 1 \right) + r \cdot n r^{n-1}(1 - r) + \text{[remaining terms from order stats]}
 $$
 
-We compute this numerically via simulation for robustness.
+For robustness, this quantity is calculated numerically by simulation.
 
 
 ## R implementation

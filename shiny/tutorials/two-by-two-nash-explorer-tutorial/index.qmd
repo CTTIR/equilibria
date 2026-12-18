@@ -52,14 +52,14 @@ theme_publication <- function(base_size = 12) {
 
 ## Introduction & motivation
 
-The 2×2 bimatrix game is the simplest non-trivial strategic interaction: two players, each with two strategies, producing a 2×2 payoff matrix for each player. Despite its simplicity, the 2×2 game encompasses the Prisoner's Dilemma, Battle of the Sexes, Matching Pennies, Stag Hunt, Chicken, and many other canonical games. Computing Nash equilibria for 2×2 games requires checking pure-strategy profiles for mutual best responses and solving a pair of linear indifference equations for mixed equilibria — straightforward mathematics, but tedious to do by hand and hard to visualize. The **2×2 Nash Equilibrium Explorer** is a Shiny app that lets users enter arbitrary payoff matrices, instantly see all Nash equilibria (pure and mixed), and explore best-response correspondences and expected payoff surfaces interactively. This tutorial walks through the app's construction step by step: the equilibrium solver, the reactive UI, the best-response visualization, and the payoff surface plots. Building this app is an exercise in combining game-theoretic computation with interactive web technology — a pattern that recurs throughout this site's Shiny applications.
+In a 2×2 bimatrix game, the simplest non-trivial form of strategic interaction, each of two players has two strategies and a 2×2 payoff matrix. Despite its simplicity, the 2×2 game encompasses the Prisoner's Dilemma, Battle of the Sexes, Matching Pennies, Stag Hunt, Chicken, and many other canonical games. Computing Nash equilibria for 2×2 games requires checking pure-strategy profiles for mutual best responses and solving a pair of linear indifference equations for mixed equilibria — straightforward mathematics, but tedious to do by hand and hard to visualize. The **2×2 Nash Equilibrium Explorer** is a Shiny app that lets users enter arbitrary payoff matrices, instantly see all Nash equilibria (pure and mixed), and explore best-response correspondences and expected payoff surfaces interactively. This tutorial walks through the app's construction step by step: the equilibrium solver, the reactive UI, the best-response visualization, and the payoff surface plots. Building this app is an exercise in combining game-theoretic computation with interactive web technology — a pattern that recurs throughout this site's Shiny applications.
 
 
 ## The Nash equilibrium solver
 
-The solver enumerates all nine pairs of nonempty supports. Best-response
-inequalities restrict the opponent's probability; a player who mixes must be
-indifferent. This also covers degenerate games, whose equilibria can form
+All nine pairs of nonempty supports are enumerated by the solver. The
+best-response inequalities constrain the opponent's probability. A player who
+mixes must be indifferent. This also covers degenerate games, whose equilibria can form
 intervals or a whole rectangle, not just isolated points. `p_range` and
 `q_range` describe each complete family; `p` and `q` are representative values.
 The app and this tutorial use the same [solver source](https://github.com/CTTIR/equilibria/blob/main/shiny-apps/01-two-by-two-nash-explorer/solver.R).

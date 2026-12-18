@@ -56,7 +56,7 @@ Second, Monderer and Shapley (1996) showed that the class of congestion games is
 
 One of the most striking implications of congestion games is **Braess's paradox** (1968). Dietrich Braess discovered that in a traffic network, adding a new road can actually **increase** the travel time for every driver at equilibrium. This counterintuitive result arises because the new road changes the equilibrium flow pattern: drivers rush to use the new shortcut, overloading previously efficient routes. The paradox has been observed in real traffic networks (most famously when closing 42nd Street in New York City actually reduced congestion) and has deep implications for network design and urban planning.
 
-In this tutorial, we implement a simple congestion game on a traffic network, demonstrate the computation of Rosenthal's potential, show how best-response dynamics converge to a pure Nash equilibrium, and then construct and visualise Braess's paradox. The implementation uses a 4-node network where 100 drivers choose between routes from origin to destination, with linear congestion cost functions on each edge.
+For this analysis, we implement a simple congestion game on a traffic network, demonstrate the computation of Rosenthal's potential, show how best-response dynamics converge to a pure Nash equilibrium, and then construct and visualise Braess's paradox. The implementation uses a 4-node network where 100 drivers choose between routes from origin to destination, with linear congestion cost functions on each edge.
 
 ## Mathematical formulation
 
@@ -329,7 +329,7 @@ gridExtra::grid.arrange(p_braess, p_brd, ncol = 2)
 
 ## Interactive figure
 
-The interactive figure shows the flow allocation across different scenarios, letting readers explore the congestion on each edge by hovering.
+The interactive figure illustrates the flow allocation across different scenarios, letting readers explore the congestion on each edge by hovering.
 
 ```{r}
 #| label: fig-braess-interactive
@@ -369,7 +369,7 @@ ggplotly(p_edge, tooltip = "text") %>%
 
 ## Interpretation
 
-The results demonstrate Braess's paradox with stark clarity. In the original network without the shortcut, the equilibrium splits 100 drivers equally between the top and bottom routes, each costing 1.5 units. This is the unique Nash equilibrium because any deviation (moving a driver from one route to the other) would increase the deviator's cost: the route they join becomes more congested while the route they leave becomes less congested, but the symmetric structure means the joining cost exceeds the leaving benefit.
+Braess's paradox is particularly evident in these results. In the original network without the shortcut, the equilibrium splits 100 drivers equally between the top and bottom routes, each costing 1.5 units. This is the unique Nash equilibrium because any deviation (moving a driver from one route to the other) would increase the deviator's cost: the route they join becomes more congested while the route they leave becomes less congested, but the symmetric structure means the joining cost exceeds the leaving benefit.
 
 When we add the free shortcut from A to B, the equilibrium shifts dramatically. The shortcut route (O->A->B->D) has cost $n_{OA}/100 + 0 + n_{BD}/100$, which is attractive precisely because it combines the two congestion-sensitive edges. In equilibrium, all 100 drivers use the shortcut, each paying a cost of $100/100 + 0 + 100/100 = 2.0$. This is higher than the original 1.5! No individual driver wants to switch to the top or bottom route because those routes still cost 2.0 as well (since all traffic flows through O->A and B->D). The paradox arises because the shortcut creates a prisoners' dilemma: each driver individually benefits from using it, but collectively they are all worse off.
 

@@ -55,7 +55,7 @@ The simplest fair division protocol is **"I cut, you choose"** (divide-and-choos
 
 For three or more players, achieving envy-freeness becomes dramatically more complex. The **Selfridge-Conway protocol** (discovered independently by John Selfridge in 1960 and John Horton Conway around 1993, though not published until later) provides an envy-free division for three players using at most five cuts. It is a remarkable piece of mathematical ingenuity: the protocol involves trimming and re-dividing pieces in a way that ensures no player envies another, regardless of the players' valuations. Understanding this protocol requires careful reasoning about what each player knows and values at each step, making it an excellent exercise in strategic thinking.
 
-In this tutorial, we implement both protocols computationally, model heterogeneous player preferences using different valuation functions over the unit interval $[0, 1]$, and simulate strategic versus truthful behaviour to understand when and how manipulation can occur. We consider three types of valuation functions -- uniform (equal value everywhere), peaked (higher value in a preferred region), and bimodal (two preferred regions) -- to illustrate how the diversity of preferences affects the outcomes of different protocols. The computational approach lets us run thousands of simulations to characterise the statistical properties of fair division outcomes, complementing the theoretical analysis that dominates the existing literature.
+For this analysis, we implement both protocols computationally, model heterogeneous player preferences using different valuation functions over the unit interval $[0, 1]$, and simulate strategic versus truthful behaviour to understand when and how manipulation can occur. We consider three types of valuation functions -- uniform (equal value everywhere), peaked (higher value in a preferred region), and bimodal (two preferred regions) -- to illustrate how the diversity of preferences affects the outcomes of different protocols. The computational approach lets us run thousands of simulations to characterise the statistical properties of fair division outcomes, complementing the theoretical analysis that dominates the existing literature.
 
 
 ## Mathematical formulation
@@ -77,7 +77,7 @@ We represent valuations via density functions $v_i(x)$ so that $V_i([a, b]) = \i
 3. Player C chooses first from the three pieces (one trimmed). Then B chooses (B must take the trimmed piece if C did not). Then A takes the remaining piece.
 4. The trimming $T$ is divided using a second round of divide-and-choose between B and C (the non-cutter of the trimming).
 
-This guarantees that no player envies another.
+It follows that no player envies another.
 
 
 ## R implementation

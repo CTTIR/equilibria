@@ -66,7 +66,7 @@ Strategic interaction is inherently dynamic. Nations adjust military spending in
 
 Vector autoregression (VAR) provides a natural econometric framework for these questions. A VAR model treats each actor's decision variable as an endogenous time series and estimates how the full vector of lagged values predicts the current state. Granger causality tests then formalise the notion of strategic influence: actor $A$ Granger-causes actor $B$ if including $A$'s lagged values significantly improves the prediction of $B$'s behaviour beyond what $B$'s own history provides. Impulse response functions trace the dynamic propagation of a one-time shock from one actor through the system, revealing whether strategic responses amplify, dampen, or oscillate over time.
 
-This tutorial simulates an arms race between two countries, fits a VAR model, performs Granger causality testing, and visualises impulse response functions --- all within a reproducible R workflow. The goal is to demonstrate how time-series econometrics operationalises game-theoretic concepts that are often discussed only in static, abstract terms.
+The following example simulates an arms race between two countries, fits a VAR model, performs Granger causality testing, and visualises impulse response functions --- all within a reproducible R workflow. The goal is to demonstrate how time-series econometrics operationalises game-theoretic concepts that are often discussed only in static, abstract terms.
 
 
 ## Mathematical formulation
@@ -209,7 +209,7 @@ p_static
 
 ## Interactive figure
 
-The interactive version allows precise inspection of each impulse response value at every horizon. Hover over the points to see the exact response magnitude and identify the horizon at which cross-country spillovers peak.
+In the interactive version, each impulse response value can be examined precisely at every horizon. Hover over the points to see the exact response magnitude and identify the horizon at which cross-country spillovers peak.
 
 ```{r}
 #| label: fig-var-irf-interactive

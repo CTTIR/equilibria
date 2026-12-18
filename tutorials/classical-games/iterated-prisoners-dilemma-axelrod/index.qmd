@@ -54,7 +54,7 @@ theme_publication <- function(base_size = 12) {
 
 ## Introduction & motivation
 
-In 1980, political scientist Robert Axelrod invited game theorists to submit strategies for a computer tournament of the iterated Prisoner's Dilemma (IPD). Each strategy played 200 rounds against every other strategy, and the one with the highest total score won. The surprise result was that the simplest strategy entered — **Tit-for-Tat**, submitted by Anatol Rapoport — won both the first tournament (14 entries) and a second, larger tournament (63 entries). Tit-for-Tat cooperates on the first move, then copies whatever the opponent did on the previous move. @axelrod_1984 distilled the lessons from these tournaments into four properties shared by successful strategies: be **nice** (never defect first), be **retaliatory** (punish defection immediately), be **forgiving** (return to cooperation after the opponent does), and be **clear** (behave predictably so opponents can adapt). These findings had a profound impact on evolutionary biology, international relations, and the study of cooperation more broadly. This article replicates Axelrod's tournament in pure R, implements seven classic strategies, runs a full round-robin, and visualizes the results — then extends the analysis with evolutionary population dynamics to see which strategies survive in the long run.
+In 1980, political scientist Robert Axelrod invited game theorists to submit strategies for a computer tournament of the iterated Prisoner's Dilemma (IPD). Each strategy was evaluated over 200 rounds against every other strategy. The highest total score determined the winner. The surprise result was that the simplest strategy entered — **Tit-for-Tat**, submitted by Anatol Rapoport — won both the first tournament (14 entries) and a second, larger tournament (63 entries). Tit-for-Tat cooperates on the first move, then copies whatever the opponent did on the previous move. @axelrod_1984 distilled the lessons from these tournaments into four properties shared by successful strategies: be **nice** (never defect first), be **retaliatory** (punish defection immediately), be **forgiving** (return to cooperation after the opponent does), and be **clear** (behave predictably so opponents can adapt). These findings had a profound impact on evolutionary biology, international relations, and the study of cooperation more broadly. This article replicates Axelrod's tournament in pure R, implements seven classic strategies, runs a full round-robin, and visualizes the results — then extends the analysis with evolutionary population dynamics to see which strategies survive in the long run.
 
 
 ## Mathematical formulation
@@ -74,7 +74,7 @@ where $T > R > P > S$ and $2R > T + S$. Axelrod used $T = 5, R = 3, P = 1, S = 0
 
 ## R implementation
 
-We implement seven strategies and a round-robin tournament engine entirely in base R. Each strategy is a function that takes the game history and returns "C" or "D".
+All seven strategies and the round-robin tournament engine are implemented in base R. Each strategy is a function that takes the game history and returns "C" or "D".
 
 ```{r}
 #| label: tournament-engine

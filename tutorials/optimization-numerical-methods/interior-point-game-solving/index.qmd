@@ -53,7 +53,7 @@ The barrier method (also known as the logarithmic barrier method) is a particula
 
 For game theory, interior point methods have several advantages beyond computational efficiency. First, they naturally produce mixed strategies (probability vectors in the interior of the simplex) at every iteration, rather than the extreme point (pure or sparse mixed) strategies that simplex produces. This is conceptually appealing when we want to study the full space of near-optimal strategies rather than just a single equilibrium. Second, the central path itself has a game-theoretic interpretation: each point corresponds to a "regularized" equilibrium where players are slightly averse to playing extreme strategies, analogous to the quantal response equilibrium in behavioural game theory. Third, interior point methods extend naturally to more complex equilibrium concepts like correlated equilibrium, which can be formulated as LPs with additional coupling constraints.
 
-In this tutorial, we implement a barrier method from scratch to solve the LP formulation of a 5x5 zero-sum game. We visualize the central path, track the convergence of the barrier parameter and the duality gap, and compare the solution with the simplex method. We then extend the approach to compute a correlated equilibrium for a 3x3 bimatrix game, demonstrating the versatility of the log-barrier framework for game-theoretic computation. The implementation uses only base R linear algebra, making the algorithmic ideas transparent and accessible.
+For this analysis, we implement a barrier method from scratch to solve the LP formulation of a 5x5 zero-sum game. We visualize the central path, track the convergence of the barrier parameter and the duality gap, and compare the solution with the simplex method. We then extend the approach to compute a correlated equilibrium for a 3x3 bimatrix game, demonstrating the versatility of the log-barrier framework for game-theoretic computation. The implementation uses only base R linear algebra, making the algorithmic ideas transparent and accessible.
 
 Understanding interior point methods is valuable for anyone working on computational game theory, mechanism design, or any application where game-theoretic optimization problems must be solved at scale. The concepts generalize to second-order cone programs, semidefinite programs (used for sum-of-squares relaxations of polynomial games), and nonlinear optimization problems that arise in computing Nash equilibria of general-sum games.
 
@@ -92,7 +92,7 @@ $$
 
 ## R implementation
 
-We implement the barrier method for a 5x5 zero-sum game. The algorithm tracks the central path, the value of the game at each iteration, and the duality gap.
+The barrier method is implemented for a 5x5 zero-sum game. The algorithm tracks the central path, the value of the game at each iteration, and the duality gap.
 
 ```{r}
 #| label: interior-point-solve
@@ -248,7 +248,7 @@ print(round(as.numeric(expected_payoffs), 6))
 
 ## Static publication-ready figure
 
-The static figure shows two panels: the convergence of the game value along the central path (left) and the decay of the duality gap as the barrier parameter increases (right).
+The static figure illustrates two panels: the convergence of the game value along the central path (left) and the decay of the duality gap as the barrier parameter increases (right).
 
 ```{r}
 #| label: fig-interior-point-static

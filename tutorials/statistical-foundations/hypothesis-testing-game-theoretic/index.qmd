@@ -66,7 +66,7 @@ Statisticians routinely talk about hypothesis tests in procedural terms: choose 
 
 Viewing hypothesis testing through a game-theoretic lens clarifies several otherwise opaque concepts. The significance level $\alpha$ becomes a budget constraint on the statistician's strategy set. The Neyman--Pearson lemma emerges not as an ad-hoc optimality result but as the unique minimax solution for simple-versus-simple testing. Power analysis --- choosing sample sizes to achieve a target detection rate --- is revealed as a form of strategic resource allocation against an adversarial Nature who may place the true effect size at the hardest-to-detect value. This perspective unifies frequentist testing, Wald's statistical decision theory, and modern minimax estimation under a single conceptual roof.
 
-This tutorial formalises the game, derives the optimal test as a likelihood ratio, and visualises the resulting trade-offs between Type I and Type II error across a range of effect sizes and sample sizes.
+The analysis first formalises the game, derives the optimal test as a likelihood ratio, and visualises the resulting trade-offs between Type I and Type II error across a range of effect sizes and sample sizes.
 
 
 ## Mathematical formulation
@@ -181,7 +181,7 @@ The power curves make the strategic structure of hypothesis testing visually exp
 
 This framing also illuminates the role of $\alpha$. The significance level is not an arbitrary convention but a constraint on the statistician's strategy set --- it bounds the probability of a false alarm. Relaxing $\alpha$ (raising it toward 0.10) uniformly increases power at the cost of more Type I errors, exactly as a player might trade defensive solidity for offensive capability. The Neyman--Pearson lemma guarantees that the likelihood ratio test extracts maximal power from the available $\alpha$ budget, making it the unique minimax-optimal response to Nature's choice.
 
-A limitation of the simple normal model is that it assumes known variance. When $\sigma$ is estimated, the test statistic follows a $t$-distribution and the power formula requires noncentral $t$ calculations. This extension is straightforward but shifts the power curves slightly downward for small $n$.
+The assumption of known variance is a limitation of the simple normal model. When $\sigma$ is estimated, the test statistic follows a $t$-distribution and the power formula requires noncentral $t$ calculations. This extension is straightforward but shifts the power curves slightly downward for small $n$.
 
 
 ## Extensions & related tutorials

@@ -59,7 +59,7 @@ However, the English auction has a crucial advantage over sealed-bid formats in 
 
 The winner's curse is particularly relevant in common-value English auctions. In a pure common-value setting, the object has the same value to all bidders, but each observes only a noisy private signal about that value. The bidder with the highest signal tends to win, but that signal is likely an overestimate. Naive bidders who fail to account for the adverse selection inherent in winning will, on average, overpay. Sophisticated bidders correct for this by shading their bids, but the English auction mitigates the problem because the dropout prices of other bidders convey information about their signals, allowing the remaining bidders to update their estimates and bid more confidently.
 
-In this tutorial, we implement the button auction model with $n$ bidders, simulate auctions under both uniform and log-normal value distributions, derive and verify the expected revenue formula, and compare the English auction with the first-price and second-price sealed-bid formats. We also simulate a common-value English auction to illustrate the winner's curse and its attenuation through information revelation.
+For this analysis, we implement the button auction model with $n$ bidders, simulate auctions under both uniform and log-normal value distributions, derive and verify the expected revenue formula, and compare the English auction with the first-price and second-price sealed-bid formats. We also simulate a common-value English auction to illustrate the winner's curse and its attenuation through information revelation.
 
 
 ## Mathematical formulation
@@ -292,7 +292,7 @@ p_revenue
 
 ## Interactive figure
 
-The interactive figure shows the distribution of individual auction outcomes (price vs. winner value) for a 5-bidder English auction, allowing the user to explore the relationship between competition intensity and surplus.
+The interactive figure illustrates the distribution of individual auction outcomes (price vs. winner value) for a 5-bidder English auction, allowing the user to explore the relationship between competition intensity and surplus.
 
 ```{r}
 #| label: fig-english-auction-interactive
@@ -338,7 +338,7 @@ ggplotly(p_scatter, tooltip = "text") |>
 
 The simulation results confirm and illuminate the theoretical properties of the English ascending auction across several dimensions. Let us discuss the key findings systematically.
 
-The dominant strategy verification is the most fundamental result. In every simulated auction, each bidder's dropout price equals their private value, and the winner pays the second-highest value. This is not merely an equilibrium property -- it is a dominant strategy, meaning it holds regardless of what other bidders do. This strategic simplicity is a major practical advantage of the English auction. Unlike the first-price auction, where bidders must estimate the number and aggressiveness of competitors to determine their optimal bid shading, the English auction requires no strategic sophistication whatsoever. A bidder who knows their own value can participate optimally without any knowledge of the market structure, the number of competitors, or the distribution of values. This is why auction theorists often recommend the English format for settings with unsophisticated or heterogeneous bidders.
+The dominant strategy verification is the most fundamental result. In every simulated auction, each bidder's dropout price equals their private value, and the winner pays the second-highest value. This is not merely an equilibrium property -- it is a dominant strategy, meaning it holds regardless of what other bidders do. In practice, this strategic simplicity is a major advantage of the English auction. Unlike the first-price auction, where bidders must estimate the number and aggressiveness of competitors to determine their optimal bid shading, the English auction requires no strategic sophistication whatsoever. A bidder who knows their own value can participate optimally without any knowledge of the market structure, the number of competitors, or the distribution of values. This is why auction theorists often recommend the English format for settings with unsophisticated or heterogeneous bidders.
 
 The revenue results under uniform values confirm the theoretical prediction $E[\text{Revenue}] = (n-1)/(n+1)$ to high accuracy. With 2 bidders, expected revenue is 1/3 (about 33% of the maximum possible value); with 5 bidders, it rises to 2/3; with 10 bidders, to 9/11 (about 82%). The convergence to 1 as $n \to \infty$ is intuitive: with many bidders, there is almost certainly a bidder with a value very close to 1, and competition forces the price up to just below the highest value. However, the marginal revenue gain from each additional bidder diminishes. Going from 2 to 3 bidders increases revenue by about 17 percentage points, but going from 9 to 10 adds only about 2 percentage points. This diminishing returns property has practical implications for auction design: attracting the first few serious bidders matters far more than maximizing the total number of participants.
 

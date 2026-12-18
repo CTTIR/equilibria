@@ -55,7 +55,7 @@ Permutation tests offer a particularly attractive approach for testing game-theo
 
 A further challenge arises when the researcher tests hypotheses across multiple games simultaneously. In a typical experimental paper, subjects might play several different $2 \times 2$ games, and the researcher tests whether behaviour conforms to the Nash equilibrium prediction in each game. If the researcher uses a significance level of $\alpha = 0.05$ for each test, the probability of at least one false rejection grows rapidly with the number of tests --- the multiple comparisons problem. Without correction, a researcher testing 20 games would expect to find one "significant deviation from Nash equilibrium" even if subjects play exactly according to theory in every game. The Bonferroni correction, the Holm-Bonferroni procedure, and the Benjamini-Hochberg false discovery rate (FDR) procedure address this problem by adjusting the significance threshold, but at the cost of reducing power. The choice of correction method is yet another researcher degree of freedom that must be specified in advance (ideally in a pre-analysis plan) to avoid $p$-hacking.
 
-In this tutorial, we bring these ideas together. We implement the Neyman-Pearson framework as a minimax problem, compute power curves for detecting deviations from Nash equilibrium, build a permutation test for mixed-strategy NE predictions in a matching pennies game, and demonstrate three multiple testing corrections across a battery of games. The goal is to equip the reader with practical tools for rigorous hypothesis testing in game-theoretic contexts, while illuminating the game-theoretic structure of hypothesis testing itself.
+The following analysis combines these approaches. We implement the Neyman-Pearson framework as a minimax problem, compute power curves for detecting deviations from Nash equilibrium, build a permutation test for mixed-strategy NE predictions in a matching pennies game, and demonstrate three multiple testing corrections across a battery of games. The goal is to equip the reader with practical tools for rigorous hypothesis testing in game-theoretic contexts, while illuminating the game-theoretic structure of hypothesis testing itself.
 
 ## Mathematical formulation
 
@@ -253,7 +253,7 @@ p_power
 
 ## Interactive figure
 
-Hover over the power curves to see exact power values for each combination of sample size and true probability. This makes it easy to determine the sample size needed to achieve 80% power for a given deviation from Nash equilibrium.
+Hover over the power curves to see exact power values for each combination of sample size and true probability. For a given deviation from Nash equilibrium, the sample size required to achieve 80% power can thus be determined readily.
 
 ```{r}
 #| label: fig-hypothesis-interactive

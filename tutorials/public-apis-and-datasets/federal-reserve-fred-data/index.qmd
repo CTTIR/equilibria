@@ -63,7 +63,7 @@ Game-theoretic models of strategic interaction --- Cournot oligopoly, Bertrand p
 
 The Federal Reserve Economic Data (FRED) database, maintained by the Federal Reserve Bank of St. Louis, is one of the most comprehensive open data portals for macroeconomic and industry-level time series. It aggregates over 800,000 series from more than 100 public and private sources, covering GDP components, industrial production indices, price indices, interest rates, labour market indicators, and financial variables. All data are freely available without licensing restrictions, making FRED an ideal source for academic and pedagogical work in applied game theory.
 
-In this tutorial we demonstrate two complementary approaches to retrieving FRED data in R. First, we show the `fredr` package, which wraps the FRED API and requires a free API key. Second, we show direct CSV download from the FRED website, which works without any authentication and is suitable for static, reproducible analyses. We then use manufacturing output data to calibrate a simple Cournot duopoly model: estimating inverse demand from real time series, deriving equilibrium quantities and prices, and annotating a historical data visualisation with the game-theoretic equilibrium predictions.
+Two complementary procedures for retrieving FRED data in R are illustrated below. First, we show the `fredr` package, which wraps the FRED API and requires a free API key. Second, we show direct CSV download from the FRED website, which works without any authentication and is suitable for static, reproducible analyses. We then use manufacturing output data to calibrate a simple Cournot duopoly model: estimating inverse demand from real time series, deriving equilibrium quantities and prices, and annotating a historical data visualisation with the game-theoretic equilibrium predictions.
 
 The broader pedagogical goal is to build a bridge between the abstract world of normal-form games and the messy reality of economic data. Students who calibrate their models against FRED data develop better intuitions about which parameter ranges are empirically reasonable and which assumptions are fragile. This article focuses on US manufacturing as the running example, but the same workflow applies to any FRED series --- energy markets, agricultural commodities, financial intermediation, and so on.
 
@@ -320,7 +320,7 @@ Finally, this workflow --- download data, estimate structural parameters, comput
 
 ## Extensions & related tutorials
 
-This FRED-based calibration workflow connects to several other tutorials on the site. Demand estimation with time-series data naturally leads to questions about dynamic strategic interaction, while the Cournot model itself can be enriched with asymmetric costs, differentiated products, or entry dynamics.
+Several other tutorials on this site relate to the calibration procedure based on FRED data. Demand estimation with time-series data naturally leads to questions about dynamic strategic interaction, while the Cournot model itself can be enriched with asymmetric costs, differentiated products, or entry dynamics.
 
 - [World Bank WDI economic indicators](../../public-apis-and-datasets/world-bank-wdi-economic-indicators/) --- an alternative open data source for cross-country calibration of game-theoretic models
 - [Granger causality in strategic interaction data](../../time-series-econometrics/granger-causality-strategic/) --- test whether past quantities of one firm predict current quantities of a rival

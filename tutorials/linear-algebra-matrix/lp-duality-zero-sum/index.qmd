@@ -55,7 +55,7 @@ What makes this result computationally powerful is its deep connection to **line
 
 This connection is far more than a mathematical curiosity. It provides a practical algorithmic pathway: any zero-sum game can be solved efficiently using the simplex method or interior point methods for linear programming, both of which run in polynomial time (for the latter) and are available in standard optimisation libraries. Moreover, the dual variables in the LP solution directly reveal the opponent's optimal mixed strategy, giving us both players' equilibrium strategies from a single computation.
 
-In this tutorial, we make the LP-duality connection completely explicit. We formulate both the primal and dual LPs for a concrete 3x3 zero-sum game, solve them using the `lpSolve` package in R, verify that strong duality holds (the game values coincide), and show that the dual variables from each LP give the opponent's optimal strategy. This provides a complete computational recipe for solving any finite zero-sum game, and it serves as a gateway to understanding how duality concepts appear throughout game theory -- from correlated equilibria to mechanism design.
+The following formulation makes the relationship with LP duality explicit. We formulate both the primal and dual LPs for a concrete 3x3 zero-sum game, solve them using the `lpSolve` package in R, verify that strong duality holds (the game values coincide), and show that the dual variables from each LP give the opponent's optimal strategy. This provides a complete computational recipe for solving any finite zero-sum game, and it serves as a gateway to understanding how duality concepts appear throughout game theory -- from correlated equilibria to mechanism design.
 
 The 3x3 game we use is deliberately chosen to have a fully mixed Nash equilibrium (where all strategies are played with positive probability), making the structure of the LP solutions particularly transparent. Games with smaller support would lead to degenerate LP solutions, which are instructive but less illuminating for a first encounter with the technique.
 
@@ -91,7 +91,7 @@ $$
 
 ## R implementation
 
-We solve a 3x3 zero-sum game by formulating and solving both the primal and dual LPs. The payoff matrix is the classic Rock-Paper-Scissors variant with asymmetric payoffs, ensuring a unique fully mixed equilibrium.
+To solve a 3x3 zero-sum game, both the primal and the dual LPs are formulated and solved. The payoff matrix is the classic Rock-Paper-Scissors variant with asymmetric payoffs, ensuring a unique fully mixed equilibrium.
 
 ```{r}
 #| label: lp-duality-solve

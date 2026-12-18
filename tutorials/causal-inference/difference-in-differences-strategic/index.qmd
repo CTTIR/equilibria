@@ -54,7 +54,7 @@ However, a fundamental challenge arises when the agents being studied are strate
 
 This strategic adaptation can violate the parallel trends assumption in subtle ways. If treatment changes the equilibrium of a game, the treated group's post-treatment trajectory reflects not just the direct effect of the policy but also the indirect effect of equilibrium adjustment. If the control group also partially adjusts (through spillovers, anticipation, or signalling), the bias is compounded. Standard DiD is designed for settings where treatment effects are additive and stable; it is not designed for settings where treatment fundamentally reshapes the strategic landscape.
 
-In this tutorial, we formalise a simple Cournot duopoly game where a policy intervention (e.g., a tax or regulation) changes the cost structure for treated firms, compute the pre- and post-treatment equilibria, simulate panel data under both the standard (no strategic adaptation) and strategic scenarios, and show how DiD estimates diverge from the true causal effect when agents strategically re-optimise.
+We first formalise a simple Cournot duopoly game where a policy intervention (e.g., a tax or regulation) changes the cost structure for treated firms, compute the pre- and post-treatment equilibria, simulate panel data under both the standard (no strategic adaptation) and strategic scenarios, and show how DiD estimates diverge from the true causal effect when agents strategically re-optimise.
 
 ## Mathematical formulation
 
@@ -283,7 +283,7 @@ ggplotly(p_interact, tooltip = "text") %>%
 
 ## Interpretation
 
-The simulation results demonstrate a fundamental tension between causal inference methodology and strategic behaviour. In the baseline scenario (Panel A), where treatment affects only the treated group and the control group follows a parallel trajectory, the standard DiD estimator recovers the true causal effect almost exactly (bias near zero, driven only by sampling noise). This is the textbook case: parallel trends hold, and DiD is unbiased.
+The simulation results demonstrate a fundamental tension between causal inference methodology and strategic behaviour. In the baseline scenario (Panel A), where treatment affects only the treated group and the control group follows a parallel trajectory, the standard DiD estimator recovers the true causal effect almost exactly (bias near zero, driven only by sampling noise). In this standard case, the parallel trends assumption holds and DiD is unbiased.
 
 In the strategic adaptation scenario (Panel B), the control group's output dips slightly before and after treatment due to anticipatory adjustment. Firms in the control market, observing the regulatory change in the treated market, rationally infer that similar regulation may be coming and begin pre-emptive restructuring. This violates parallel trends in a way that is easy to miss in practice: the pre-treatment trends appear nearly parallel if one does not look closely at the periods just before treatment. The resulting DiD estimate is modestly biased --- understating the true effect because the control group's decline is subtracted from the treated group's decline.
 

@@ -50,13 +50,13 @@ theme_publication <- function(base_size = 12) {
 
 Finding Nash equilibria of bimatrix games is one of the central computational problems in game theory. While Nash's existence theorem [@nash_1950] guarantees that every finite game has at least one Nash equilibrium (possibly in mixed strategies), the theorem is non-constructive: it does not tell us how to find the equilibria or how many there are. For practical applications -- from analysing market competition to designing automated trading agents -- we need algorithms that can actually compute equilibria.
 
-The **support enumeration algorithm** is the most conceptually transparent method for finding isolated Nash equilibria in nondegenerate games of a bimatrix game. The key insight is that a Nash equilibrium is characterised by two conditions: (1) every strategy played with positive probability (i.e., in the "support" of the equilibrium mixed strategy) must yield the same expected payoff against the opponent's mix, and (2) every strategy outside the support must yield a weakly lower payoff. The algorithm exploits this structure by systematically enumerating all possible pairs of supports (subsets of strategies for each player), solving the resulting linear system of indifference equations for each pair, and checking whether the solution satisfies the non-negativity and non-deviation conditions.
+The **support enumeration algorithm** is the most conceptually transparent method for finding isolated Nash equilibria in nondegenerate games of a bimatrix game. The central observation is that a Nash equilibrium is characterised by two conditions: (1) every strategy played with positive probability (i.e., in the "support" of the equilibrium mixed strategy) must yield the same expected payoff against the opponent's mix, and (2) every strategy outside the support must yield a weakly lower payoff. The algorithm exploits this structure by systematically enumerating all possible pairs of supports (subsets of strategies for each player), solving the resulting linear system of indifference equations for each pair, and checking whether the solution satisfies the non-negativity and non-deviation conditions.
 
 For a game where player 1 has $m$ strategies and player 2 has $n$ strategies, the number of possible support pairs is $\sum_{k=1}^{m} \binom{m}{k} \cdot \sum_{l=1}^{n} \binom{n}{l}$, which can be large but is manageable for small games. The algorithm's worst-case complexity is exponential in the game size, which is consistent with the PPAD-completeness of the general Nash equilibrium computation problem [@lemke_howson_1964]. However, for games up to about $4 \times 4$ or $5 \times 5$, the enumeration is perfectly tractable and has the major advantage of finding **all** equilibria, not just one.
 
 This contrasts with the **Lemke-Howson algorithm** [@lemke_howson_1964], which is a complementary pivoting method (similar to the simplex method for LP) that efficiently finds a single Nash equilibrium but cannot easily enumerate all of them. The Lemke-Howson algorithm follows a path of "almost complementary" pairs of vertices in a labelled polytope, terminating at a Nash equilibrium. By starting from different initial pivots, one can sometimes find additional equilibria, but there is no guarantee of finding all of them without additional bookkeeping.
 
-In this tutorial, we implement the support enumeration algorithm from scratch in R, apply it to several bimatrix games (including a 3x3 game with three Nash equilibria), and visualise the support structure and probability weights of all equilibria found. We also provide a timing comparison with a basic Lemke-Howson implementation to illustrate the computational trade-offs.
+For this analysis, we implement the support enumeration algorithm from scratch in R, apply it to several bimatrix games (including a 3x3 game with three Nash equilibria), and visualise the support structure and probability weights of all equilibria found. We also provide a timing comparison with a basic Lemke-Howson implementation to illustrate the computational trade-offs.
 
 ## Mathematical formulation
 
@@ -89,7 +89,7 @@ If all conditions hold, $(\mathbf{x}^*, \mathbf{y}^*)$ is a Nash equilibrium.
 
 ## R implementation
 
-We implement the full support enumeration algorithm and apply it to three games of increasing complexity.
+The full support enumeration algorithm is implemented and applied to three games of increasing complexity.
 
 ```{r}
 #| label: support-enumeration-implementation
@@ -381,7 +381,7 @@ p_support
 
 ## Interactive figure
 
-The interactive figure shows the equilibria for the 4x4 game, allowing readers to explore the probability weights and support structure of each equilibrium by hovering.
+The interactive figure illustrates the equilibria for the 4x4 game, allowing readers to explore the probability weights and support structure of each equilibrium by hovering.
 
 ```{r}
 #| label: fig-support-enum-interactive

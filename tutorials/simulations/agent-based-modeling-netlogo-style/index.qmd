@@ -55,7 +55,7 @@ This spatial cooperation mechanism, first demonstrated by Nowak and May in 1992,
 
 Building an ABM in R requires specifying four components: the agent population (including their attributes and initial strategies), the interaction structure (who plays with whom, typically defined by a network or spatial grid), the game (payoff matrix), and the update rule (how agents revise their strategies based on outcomes). The update rule is particularly important because different rules produce qualitatively different dynamics. Imitation of the best neighbor, proportional imitation based on payoff differences, and stochastic best response with noise each have distinct theoretical properties and empirical predictions.
 
-In this tutorial, we build a complete agent-based model of the spatial Prisoner's Dilemma on a two-dimensional grid. Agents play the game with all four direct neighbors, accumulate payoffs, and update their strategies by imitating the most successful neighbor. We track the evolution of cooperation over 100 rounds, visualize the spatial dynamics, and compare the emergent cooperation level with the analytical prediction for the well-mixed case.
+We construct a complete agent-based model of the spatial Prisoner's Dilemma on a two-dimensional grid. Agents play the game with all four direct neighbors, accumulate payoffs, and update their strategies by imitating the most successful neighbor. We track the evolution of cooperation over 100 rounds, visualize the spatial dynamics, and compare the emergent cooperation level with the analytical prediction for the well-mixed case.
 
 ## Mathematical formulation
 
@@ -170,7 +170,7 @@ cat(sprintf("Spatial model sustains cooperation: %s\n",
 
 ## Static publication-ready figure
 
-The static figure shows the time evolution of cooperation alongside spatial snapshots at key time points, revealing the formation and persistence of cooperative clusters.
+The static figure illustrates the time evolution of cooperation alongside spatial snapshots at key time points, revealing the formation and persistence of cooperative clusters.
 
 ```{r}
 #| label: fig-abm-static
@@ -212,7 +212,7 @@ p_static
 
 ## Interactive figure
 
-The interactive version enables hovering over the cooperation trajectory to inspect exact values at each round.
+In the interactive version, hovering over the cooperation trajectory displays the exact value for each round.
 
 ```{r}
 #| label: fig-abm-interactive

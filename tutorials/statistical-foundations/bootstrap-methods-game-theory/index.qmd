@@ -55,7 +55,7 @@ Three distinct bootstrap approaches are relevant for game-theoretic applications
 
 A particularly important application is bootstrap hypothesis testing for equilibrium play. Given observed behavior, a researcher might want to test whether players are playing a specific Nash equilibrium. The bootstrap provides a natural framework: under the null hypothesis that players follow the equilibrium, simulate the distribution of a test statistic (such as the distance between observed and predicted strategy frequencies), and compare the observed test statistic to this bootstrap null distribution.
 
-In this tutorial, we implement all three approaches for a two-player coordination game with noisy payoff observations. We construct bootstrap confidence intervals for the mixed-strategy Nash equilibrium probability and conduct a bootstrap test for equilibrium play.
+For this analysis, we implement all three approaches for a two-player coordination game with noisy payoff observations. We construct bootstrap confidence intervals for the mixed-strategy Nash equilibrium probability and conduct a bootstrap test for equilibrium play.
 
 ## Mathematical formulation
 
@@ -138,7 +138,7 @@ cat("Valid bootstrap replications:", length(boot_q_valid), "of", B, "\n")
 
 ## Static publication-ready figure
 
-The static figure shows the bootstrap distribution of the equilibrium mixing probability with confidence intervals and the true parameter value.
+The static figure presents the bootstrap distribution of the equilibrium mixing probability together with the confidence intervals and the true parameter value.
 
 ```{r}
 #| label: fig-bootstrap-static

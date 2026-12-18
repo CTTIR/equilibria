@@ -55,7 +55,7 @@ The integration of Docker with R package management tools, particularly renv, cr
 
 For game theory research specifically, reproducibility is especially important because many results depend on numerical computation -- solving systems of equations for Nash equilibria, simulating stochastic processes, or optimizing over strategy spaces. These computations can be sensitive to floating-point precision, library implementations, and algorithmic choices that vary across environments. A Docker-based workflow eliminates this variability.
 
-In this tutorial, we demonstrate the practical aspects of Docker-based reproducibility for game theory analysis. Rather than running Docker commands (which require Docker to be installed), we simulate the reproducibility workflow by showing how environment specifications translate into reproducible results, and we verify this by running the same analysis under controlled conditions. We also visualize the dependency structure that Docker and renv capture, showing the layers of a reproducible analysis pipeline.
+The following examples illustrate the practical aspects of Docker-based reproducibility for game theory analysis. Rather than running Docker commands (which require Docker to be installed), we simulate the reproducibility workflow by showing how environment specifications translate into reproducible results, and we verify this by running the same analysis under controlled conditions. We also visualize the dependency structure that Docker and renv capture, showing the layers of a reproducible analysis pipeline.
 
 ## Mathematical formulation
 
@@ -85,7 +85,7 @@ $$
 
 ## R implementation
 
-We demonstrate reproducibility by running a game-theoretic computation (Nash equilibrium of a parameterized game) and tracking how environment specifications affect the results. We simulate a dependency audit to show what Docker and renv would capture.
+We demonstrate reproducibility by running a game-theoretic computation (Nash equilibrium of a parameterized game) and tracking how environment specifications affect the results. A simulated dependency audit illustrates what Docker and renv would capture.
 
 ```{r}
 #| label: docker-reproducibility

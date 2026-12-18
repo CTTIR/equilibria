@@ -56,7 +56,7 @@ While Zermelo's original proof applied specifically to chess, the underlying pri
 
 The canonical example of Sprague-Grundy theory in action is the game of Nim, which was analysed by Charles Bouton in 1901 and later shown to be the universal building block for impartial games. In Nim, two players alternately remove objects from heaps; the player who takes the last object wins (normal play convention). Bouton proved that a Nim position is a P-position (losing for the player to move) if and only if the XOR of all heap sizes is zero. The Sprague-Grundy theorem reveals that this elegant result is not a coincidence but a special case of a general theory: the Grundy value of a Nim heap of size $n$ is simply $n$, and the Grundy value of a multi-heap Nim position is the XOR of the heap sizes.
 
-This tutorial implements backward induction and Sprague-Grundy theory in R, applying them to Nim and simplified endgame positions. We compute Grundy values for all positions in multi-heap Nim, verify Bouton's theorem computationally, and demonstrate backward induction on a small game tree. The implementation illustrates the recursive structure of optimal play in finite games and connects Zermelo's century-old theorem to modern computational game theory.
+The following example implements backward induction and Sprague-Grundy theory in R, applying them to Nim and simplified endgame positions. We compute Grundy values for all positions in multi-heap Nim, verify Bouton's theorem computationally, and demonstrate backward induction on a small game tree. The implementation illustrates the recursive structure of optimal play in finite games and connects Zermelo's century-old theorem to modern computational game theory.
 
 ## Mathematical formulation
 
@@ -264,7 +264,7 @@ p_static
 
 ## Interactive figure
 
-The interactive version allows hovering over each cell to see the heap sizes, Grundy value, and position classification.
+In the interactive version, hovering over a cell displays the heap sizes, Grundy value and position classification.
 
 ```{r}
 #| label: fig-zermelo-grundy-interactive

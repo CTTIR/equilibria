@@ -53,7 +53,7 @@ The Airbnb marketplace exhibits several features that make it particularly amena
 
 The classical economic model that best captures this setting is the Hotelling model of spatial competition, extended to a network of heterogeneous firms. In the Hotelling framework, firms are located on a line (or in a space), and consumers prefer the nearest firm, all else being equal. Firms compete by choosing prices, with each firm's demand depending on its own price, its competitors' prices, and the distances between them. The Nash equilibrium of this pricing game balances competitive pressure against differentiation: highly differentiated firms can charge premium prices, while commoditized firms are driven toward marginal cost.
 
-In this tutorial, we simulate an Airbnb market with 200 listings distributed across a city grid, compute best-response pricing functions and Nash equilibrium prices for local competition neighborhoods, and analyze how property quality and location density affect equilibrium pricing strategies. All data is simulated to illustrate the game-theoretic structure; the same analytical framework can be applied to real Airbnb data from public datasets.
+We simulate an Airbnb market with 200 listings distributed across a city grid, compute best-response pricing functions and Nash equilibrium prices for local competition neighborhoods, and analyze how property quality and location density affect equilibrium pricing strategies. All data is simulated to illustrate the game-theoretic structure; the same analytical framework can be applied to real Airbnb data from public datasets.
 
 ## Mathematical formulation
 
@@ -178,7 +178,7 @@ listings |>
 
 ## Static publication-ready figure
 
-The static figure shows the spatial distribution of listings colored by equilibrium price, with point size indicating the number of local competitors.
+The static figure illustrates the spatial distribution of listings colored by equilibrium price, with point size indicating the number of local competitors.
 
 ```{r}
 #| label: fig-airbnb-static
@@ -256,7 +256,7 @@ The equilibrium pricing results reveal the fundamental tension between market po
 
 However, the spatial dimension introduces a crucial moderating factor: local density. A premium listing surrounded by many competitors within the market radius faces more competitive pressure than an equally high-quality listing in a less dense area. The equilibrium pricing formula makes this precise: the markup $p_i^* - c_i = \mu / (1 - D_i)$ is inversely related to the listing's market share $D_i$. In dense areas where many competitors split the market, each listing's share is small, pushing the markup toward $\mu$ (the minimum markup for a listing with negligible market share). In sparse areas where a listing faces few or no competitors, market share approaches its maximum, and the markup can become very large.
 
-This density-markup relationship has practical implications for Airbnb hosts. Hosts considering entering a market should evaluate not just the average price level but the local competitive density. A neighborhood with high average prices but high density may offer lower profits than a neighborhood with moderate prices but few competitors. The game-theoretic framework quantifies this tradeoff through the equilibrium computation.
+The relationship between density and markup has practical implications for Airbnb hosts. Hosts considering entering a market should evaluate not just the average price level but the local competitive density. A neighborhood with high average prices but high density may offer lower profits than a neighborhood with moderate prices but few competitors. The game-theoretic framework quantifies this tradeoff through the equilibrium computation.
 
 The iterated best-response algorithm we used to compute the equilibrium provides insight into the dynamic pricing process. Starting from initial prices, each host adjusts its price to maximize profit given its competitors' current prices, then the process repeats. The convergence to equilibrium in our simulation (typically within 50 to 150 iterations) corresponds to the real-world observation that Airbnb prices in active markets reach a relatively stable pattern within a few weeks of adjustment, with hosts monitoring competitors and making incremental changes.
 

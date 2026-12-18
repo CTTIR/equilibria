@@ -57,7 +57,7 @@ This tension is not merely hypothetical. Surveys consistently show that people r
 
 From a mechanism design perspective, the platform is not merely a passive recipient of data. It designs the disclosure environment: the consent interfaces, the default settings, the granularity of data requests. These design choices shape the game that users play. A platform that requires all-or-nothing consent (disclose everything or receive no service) extracts maximum data but may reduce welfare by forcing privacy-sensitive users to either over-disclose or exit entirely. A platform that offers granular consent with clear opt-out defaults, as mandated by regulations like the GDPR, changes the strategic landscape in ways that can improve welfare even if total data collection decreases.
 
-This tutorial formalises these ideas. We implement a simple disclosure game between a user and a platform, demonstrate the privacy paradox as an equilibrium phenomenon, introduce a mechanism design perspective on truthful privacy-preference elicitation, and simulate equilibrium disclosure levels under four regulatory regimes: no regulation, informed consent, GDPR-style defaults, and data minimisation. The welfare analysis reveals that regulation can increase total welfare by correcting the externality that arises when one user's disclosure reduces others' privacy (through de-anonymisation, inference, and network effects).
+These considerations are formalised in the following model. We implement a simple disclosure game between a user and a platform, demonstrate the privacy paradox as an equilibrium phenomenon, introduce a mechanism design perspective on truthful privacy-preference elicitation, and simulate equilibrium disclosure levels under four regulatory regimes: no regulation, informed consent, GDPR-style defaults, and data minimisation. The welfare analysis reveals that regulation can increase total welfare by correcting the externality that arises when one user's disclosure reduces others' privacy (through de-anonymisation, inference, and network effects).
 
 The game-theoretic perspective on privacy is increasingly relevant to policy debates. The European Union's General Data Protection Regulation (GDPR), California's Consumer Privacy Act (CCPA), and proposed federal privacy legislation in the United States all embody implicit assumptions about strategic interaction between users and firms. Understanding these assumptions through formal game theory is essential for evaluating whether specific regulatory interventions achieve their intended goals.
 
@@ -102,7 +102,7 @@ Users with low $\gamma$ (low privacy sensitivity) disclose heavily, driving aver
 
 ### Regulation regimes
 
-We model four regimes that modify the effective payoffs:
+Four regimes are modelled, each modifying the effective payoffs:
 
 1. **No regulation**: $U = \sqrt{d} - \gamma \, d^2$
 2. **Informed consent**: $U = \sqrt{d} - (\gamma + \delta_{\text{awareness}}) \, d^2$, where $\delta_{\text{awareness}}$ raises perceived privacy costs through mandatory disclosures about data use
@@ -291,7 +291,7 @@ p_static
 
 ## Interactive figure
 
-The interactive figure shows the welfare trade-off: a scatter plot of mean disclosure vs. mean utility across regimes, with hover details for each user enabling exploration of individual outcomes.
+The interactive figure illustrates the welfare trade-off: a scatter plot of mean disclosure vs. mean utility across regimes, with hover details for each user enabling exploration of individual outcomes.
 
 ```{r}
 #| label: fig-privacy-welfare-interactive

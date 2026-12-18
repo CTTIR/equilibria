@@ -56,7 +56,7 @@ The MWU algorithm has a rich intellectual history and connections to many fields
 
 Beyond MWU, several other no-regret algorithms have been developed for different information settings and performance guarantees. The **Exp3** algorithm [@auer_cesa_bianchi_freund_schapire_2002] extends MWU to the "bandit" setting where the player observes only the payoff of the action they played, not the payoffs of other actions. **Follow the Regularized Leader** (FTRL) provides a unifying framework that includes MWU as a special case (with entropic regularisation) and also encompasses gradient descent methods (with quadratic regularisation) [@shalev_shwartz_2012]. Each algorithm offers different trade-offs between regret guarantees, computational efficiency, and information requirements.
 
-In this tutorial, we implement MWU from scratch, apply it to two games --- Rock-Paper-Scissors (a zero-sum game where the equilibrium is the uniform mixture) and a coordination game (where equilibrium selection is the key challenge) --- track the regret and convergence of empirical frequencies over time, and compare the performance of MWU with Exp3 and a simple FTRL variant.
+For this analysis, we implement MWU from scratch, apply it to two games --- Rock-Paper-Scissors (a zero-sum game where the equilibrium is the uniform mixture) and a coordination game (where equilibrium selection is the key challenge) --- track the regret and convergence of empirical frequencies over time, and compare the performance of MWU with Exp3 and a simple FTRL variant.
 
 ## Mathematical formulation
 
@@ -90,7 +90,7 @@ $$
 
 ## R implementation
 
-We implement MWU, Exp3, and FTRL, then run them on Rock-Paper-Scissors and a coordination game.
+MWU, Exp3 and FTRL are implemented and subsequently applied to Rock-Paper-Scissors and a coordination game.
 
 ```{r}
 #| label: no-regret-learning-implementation

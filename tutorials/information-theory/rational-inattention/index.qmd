@@ -56,7 +56,7 @@ The rational inattention approach has had transformative impact across economics
 
 The connection between rational inattention and game theory is deep and multifaceted. In strategic settings, rational inattention creates a new dimension of interaction: players must decide not only what to do but what to pay attention to. A firm choosing a price must decide how much information to acquire about competitors' prices and demand conditions. A voter deciding how to vote must choose how much effort to invest in learning about candidates' platforms. The resulting equilibria differ from standard Nash equilibria in important ways: even when the full-information game has a unique pure-strategy equilibrium, the rational inattention version may have mixed-strategy-like behaviour, because players optimally choose to remain partially ignorant.
 
-In this tutorial, we implement the rational inattention framework for a single-agent decision problem with three states and multiple actions. We solve for the optimal information acquisition strategy, demonstrate how the information cost parameter $\lambda$ controls the trade-off between accuracy and cognitive economy, show how rational inattention generates the characteristic patterns of stochastic choice and sticky behaviour, and compare the rational inattention solution with the full-information optimum.
+For this analysis, we implement the rational inattention framework for a single-agent decision problem with three states and multiple actions. We solve for the optimal information acquisition strategy, demonstrate how the information cost parameter $\lambda$ controls the trade-off between accuracy and cognitive economy, show how rational inattention generates the characteristic patterns of stochastic choice and sticky behaviour, and compare the rational inattention solution with the full-information optimum.
 
 ## Mathematical formulation
 
@@ -266,7 +266,7 @@ p_static
 
 ## Interactive figure
 
-The interactive figure shows the full conditional action probability matrix as a heatmap for a user-selected information cost, with hover tooltips providing exact probabilities.
+The interactive figure illustrates the full conditional action probability matrix as a heatmap for a user-selected information cost, with hover tooltips providing exact probabilities.
 
 ```{r}
 #| label: fig-rational-inattention-interactive
@@ -321,7 +321,7 @@ The trade-off between mutual information (information acquired) and expected uti
 
 The comparison with the full-information Nash equilibrium is particularly instructive for game-theoretic applications. In a game where all players face rational inattention constraints, the equilibrium involves players who are less responsive to the state and to each other's actions than in the full-information case. This can generate phenomena such as strategic complementarity in information acquisition (if other players are acquiring information, it becomes more valuable for you to do so as well), information cascades (when information is costly, it may be rational to imitate others rather than acquire your own information), and multiplicity of equilibria (different levels of aggregate information acquisition can be self-sustaining). These phenomena have been studied in the context of global games, beauty contests, and macroeconomic coordination problems.
 
-Several limitations should be noted. The Shannon mutual information cost function implies that all bits of information are equally costly, regardless of which dimension of the state they reveal. In practice, some dimensions may be easier to observe than others. Recent extensions of the rational inattention framework have explored more general cost functions, including the "neighbourhood" cost function and the "posterior-based" cost function, which can capture these asymmetries. Additionally, the Blahut-Arimoto algorithm we use is guaranteed to converge but can be slow for large state and action spaces. More efficient algorithms based on convex optimisation and alternating projections have been developed for practical applications. Finally, testing rational inattention predictions empirically is challenging because the information cost parameter $\lambda$ is not directly observable and must be inferred from choice data, introducing identification concerns.
+Several limitations should be noted. The Shannon mutual information cost function implies that all bits of information are equally costly, regardless of which dimension of the state they reveal. In practice, the ease with which individual dimensions can be observed may vary. Recent extensions of the rational inattention framework have explored more general cost functions, including the "neighbourhood" cost function and the "posterior-based" cost function, which can capture these asymmetries. Additionally, the Blahut-Arimoto algorithm we use is guaranteed to converge but can be slow for large state and action spaces. More efficient algorithms based on convex optimisation and alternating projections have been developed for practical applications. Finally, testing rational inattention predictions empirically is challenging because the information cost parameter $\lambda$ is not directly observable and must be inferred from choice data, introducing identification concerns.
 
 ## Extensions & related tutorials
 

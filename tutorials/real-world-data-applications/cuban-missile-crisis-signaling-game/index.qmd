@@ -58,7 +58,7 @@ The Cuban Missile Crisis of October 1962 is the most studied case of nuclear bri
 
 ## Mathematical formulation
 
-We model the crisis as a two-player extensive-form game with incomplete information:
+The crisis is modelled as a two-player extensive-form game with incomplete information:
 
 **Players**: USSR (Sender, $S$), USA (Receiver, $R$).
 
@@ -104,7 +104,7 @@ Resolved USSR (θ_H) tolerates escalation more than accommodating USSR (θ_L).",
 col.names = c("US Action", "USSR Response", "US Payoff", "USSR (Resolved)", "USSR (Accommodating)"))
 ```
 
-The key insight is that a resolved USSR escalates after an airstrike (payoff $-50 > -5$ is false, but the resolved type values not backing down), while an accommodating USSR withdraws. The US must weigh the probability of facing each type.
+The central observation is that a resolved USSR escalates after an airstrike (payoff $-50 > -5$ is false, but the resolved type values not backing down), while an accommodating USSR withdraws. The US must weigh the probability of facing each type.
 
 
 ## R implementation
@@ -217,7 +217,7 @@ ggplotly(p_int, tooltip = "text") |>
 
 ## Sensitivity analysis: escalation costs
 
-What if the cost of escalation were different? We explore how changing the nuclear war payoff affects the optimal strategy threshold.
+What if the cost of escalation were different? The analysis examines how the optimal strategy threshold varies with the payoff associated with nuclear war.
 
 ```{r}
 #| label: fig-sensitivity-escalation

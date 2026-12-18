@@ -56,7 +56,7 @@ The consequences of bugs in game-theoretic code are subtle and dangerous. An equ
 
 The `testthat` framework in R provides a structured approach to catching these errors. It offers three levels of testing granularity: `expect_*()` functions for individual assertions, `test_that()` blocks for grouping related assertions into logical units, and `describe()` blocks for organising tests into high-level behavioural specifications. For game-theoretic code, we additionally need property-based testing --- checking that outputs satisfy mathematical invariants (e.g., every Nash equilibrium must be a fixed point of the best-response mapping) rather than just matching expected values.
 
-This tutorial walks through a test-driven development (TDD) workflow for building a simple two-player game solver. We start by writing tests for known solutions (the Prisoner's Dilemma has a dominant-strategy equilibrium, Matching Pennies has a unique completely mixed equilibrium), then implement the solver to pass those tests. Along the way we demonstrate snapshot testing for complex output structures, tolerance-based comparisons for floating-point equilibrium computations, and a systematic approach to organising game-theoretic tests into a test pyramid. The goal is not just to test code but to develop a testing mindset that treats mathematical properties as first-class test oracles.
+A test-driven development (TDD) workflow is illustrated by constructing a simple two-player game solver. We start by writing tests for known solutions (the Prisoner's Dilemma has a dominant-strategy equilibrium, Matching Pennies has a unique completely mixed equilibrium), then implement the solver to pass those tests. Along the way we demonstrate snapshot testing for complex output structures, tolerance-based comparisons for floating-point equilibrium computations, and a systematic approach to organising game-theoretic tests into a test pyramid. The goal is not just to test code but to develop a testing mindset that treats mathematical properties as first-class test oracles.
 
 
 ## Mathematical formulation
@@ -95,7 +95,7 @@ These properties --- simplex membership, best-response optimality, and dominance
 
 ## R implementation
 
-We implement a small library of game-theoretic functions and their corresponding tests. The solver uses the support enumeration method for $2 \times 2$ games, which is exact and avoids numerical optimisation.
+A small library of game-theoretic functions is implemented together with the corresponding tests. The solver uses the support enumeration method for $2 \times 2$ games, which is exact and avoids numerical optimisation.
 
 ```{r}
 #| label: game-functions

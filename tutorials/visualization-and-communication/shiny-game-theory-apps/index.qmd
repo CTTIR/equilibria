@@ -53,7 +53,7 @@ Interactive visualisation takes this a step further. When a student or researche
 
 R Shiny is the natural platform for building such tools within the R ecosystem. Shiny apps combine a user interface (UI) built with HTML/CSS widgets and a server function that performs reactive computations. When a user changes an input (e.g., a payoff value), the server automatically recomputes all dependent outputs (e.g., Nash equilibria, plots) and updates the display. This reactive programming model maps naturally onto game theory analysis: the payoff matrix is the input, and the equilibrium analysis is the output.
 
-However, Shiny apps cannot run inside a static Quarto document. This tutorial therefore takes a dual approach. We provide complete, ready-to-run Shiny app code that readers can copy into their R environment and launch with `shiny::runApp()`. Alongside the Shiny code, we build the underlying computation functions --- the game solver, the Cournot equilibrium calculator, the replicator dynamics integrator --- in standard R code chunks that execute within this Quarto document. We then use these functions to create static ggplot2 figures that replicate what the Shiny apps would display. This approach serves two audiences: readers who want to understand the computational logic can study the R implementation section, while readers who want interactive exploration can launch the Shiny apps locally.
+However, Shiny apps cannot run inside a static Quarto document. Two complementary approaches are therefore used. We provide complete, ready-to-run Shiny app code that readers can copy into their R environment and launch with `shiny::runApp()`. Alongside the Shiny code, we build the underlying computation functions --- the game solver, the Cournot equilibrium calculator, the replicator dynamics integrator --- in standard R code chunks that execute within this Quarto document. We then use these functions to create static ggplot2 figures that replicate what the Shiny apps would display. This approach serves two audiences: readers who want to understand the computational logic can study the R implementation section, while readers who want interactive exploration can launch the Shiny apps locally.
 
 We design three apps. The first is a **2x2 game solver** where users input the four payoffs for each player and see the normal form, best response diagram, and QRE correspondence. This app covers the bread and butter of introductory game theory. The second is a **Cournot duopoly simulator** with adjustable demand intercept, marginal cost, and the number of firms. Users can see how the Cournot-Nash equilibrium output, price, and profit change as market parameters vary. The third is an **evolutionary dynamics visualiser** that takes a $3 \times 3$ payoff matrix, computes the replicator dynamics, and displays the phase portrait on the simplex with trajectories from multiple initial conditions. Together, these three apps cover core topics in non-cooperative, industrial organisation, and evolutionary game theory.
 
@@ -90,7 +90,7 @@ $$
 
 ## R implementation
 
-We build the core computation functions that power the three Shiny apps.
+The core functions used for computation in the three Shiny apps are developed below.
 
 ```{r}
 #| label: game-solver-functions
@@ -653,7 +653,7 @@ p_br
 
 ## Interactive figure
 
-Hover over the Nash equilibrium points to see the exact mixing probabilities. The interactive version allows you to zoom in on the mixed-strategy equilibrium, which is located in the interior of the strategy space.
+Hover over the Nash equilibrium points to see the exact mixing probabilities. The interactive version can be used to zoom in on the mixed-strategy equilibrium, which is located in the interior of the strategy space.
 
 ```{r}
 #| label: fig-shiny-interactive

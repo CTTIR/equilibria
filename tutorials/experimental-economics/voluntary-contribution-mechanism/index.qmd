@@ -56,7 +56,7 @@ The MPCR $\alpha$ is the single most important parameter governing VCM outcomes.
 
 Perhaps the most dramatic experimental finding in the VCM literature is the effect of peer punishment. @fehr_gaechter_2000 introduced a second stage after each contribution decision in which subjects could pay to reduce others' earnings. Despite the cost of punishment, subjects punished free-riders extensively, and the threat of punishment sustained contributions at high levels throughout the experiment. In contrast to the standard VCM where contributions decline over rounds, the VCM with punishment often shows increasing contributions -- subjects learn that free-riding is costly and adjust their behaviour accordingly. @fehr_gaechter_2002 demonstrated that this "altruistic punishment" -- costly punishment of norm violators -- is a powerful mechanism for sustaining cooperation, even in one-shot interactions where strategic considerations are absent.
 
-This tutorial implements a comprehensive simulation of the VCM that reproduces the key empirical regularities: declining contributions over rounds, the restart effect, MPCR sensitivity, and the impact of punishment opportunities. We model a heterogeneous population of players -- conditional cooperators, free-riders, and unconditional cooperators -- and simulate their interactions over multiple rounds. The simulation is calibrated to match stylised facts from the experimental literature, providing a computational laboratory for exploring how institutional design (the MPCR, group size, punishment opportunities) shapes cooperative behaviour.
+The following example implements a comprehensive simulation of the VCM that reproduces the key empirical regularities: declining contributions over rounds, the restart effect, MPCR sensitivity, and the impact of punishment opportunities. We model a heterogeneous population of players -- conditional cooperators, free-riders, and unconditional cooperators -- and simulate their interactions over multiple rounds. The simulation is calibrated to match stylised facts from the experimental literature, providing a computational laboratory for exploring how institutional design (the MPCR, group size, punishment opportunities) shapes cooperative behaviour.
 
 ## Mathematical formulation
 
@@ -302,7 +302,7 @@ p_static
 
 ## Interactive figure
 
-The interactive version enables hovering over each data point to see the exact contribution percentage, treatment, and round.
+In the interactive version, hovering over a data point displays the exact contribution percentage, treatment and round.
 
 ```{r}
 #| label: fig-vcm-contributions-interactive

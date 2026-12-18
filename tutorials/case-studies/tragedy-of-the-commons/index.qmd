@@ -52,11 +52,11 @@ In 1968, Garrett Hardin published his influential essay "The Tragedy of the Comm
 
 The tragedy of the commons is not merely a parable; it describes real resource management failures across domains. Overfishing in open-access fisheries has led to the collapse of cod stocks in the North Atlantic, sardine populations off the California coast, and bluefin tuna in the Mediterranean. Groundwater aquifers in India, the American Midwest, and the Middle East are being depleted faster than they can recharge. Carbon emissions represent perhaps the largest commons dilemma of all: the atmosphere's capacity to absorb greenhouse gases is a shared resource that every nation has an incentive to overuse.
 
-From a game-theoretic perspective, the commons dilemma is an N-player generalisation of the prisoner's dilemma. Each player's dominant strategy is to extract more than the socially optimal amount, and the resulting Nash equilibrium is Pareto-inferior to the cooperative outcome. The inefficiency gap --- the difference between Nash equilibrium welfare and the social optimum --- grows with the number of players, because each additional player further dilutes the individual cost of overextraction.
+In game-theoretic terms, the commons dilemma is an N-player generalisation of the prisoner's dilemma. Each player's dominant strategy is to extract more than the socially optimal amount, and the resulting Nash equilibrium is Pareto-inferior to the cooperative outcome. The inefficiency gap --- the difference between Nash equilibrium welfare and the social optimum --- grows with the number of players, because each additional player further dilutes the individual cost of overextraction.
 
 However, Hardin's conclusion that the only solutions are privatisation or government regulation was challenged decisively by Elinor Ostrom, who documented hundreds of cases where communities successfully managed common-pool resources through self-governance. Her eight design principles --- including clearly defined boundaries, collective-choice arrangements, monitoring, and graduated sanctions --- provide a framework for institutional solutions that sustain cooperation without external enforcement. Ostrom's work earned her the 2009 Nobel Prize in Economics and fundamentally reshaped how economists and political scientists think about collective action.
 
-In this tutorial, we formally model the commons as an N-player extraction game with diminishing returns, derive the Nash equilibrium and social optimum analytically, and simulate commons dynamics under different institutional arrangements inspired by Ostrom's principles.
+We formally model the commons as an N-player extraction game with diminishing returns, derive the Nash equilibrium and social optimum analytically, and simulate commons dynamics under different institutional arrangements inspired by Ostrom's principles.
 
 ## Mathematical formulation
 
@@ -305,7 +305,7 @@ Strong monitoring, inspired by Ostrom's design principles, fundamentally changes
 
 These results have direct implications for real-world resource management. The model suggests that the critical institutional variables are not the severity of punishment per se, but the *probability of detection* and the *credibility of enforcement*. This is consistent with Ostrom's observation that successful commons management relies on mutual monitoring by community members rather than on draconian penalties imposed by distant authorities. Graduated sanctions --- where first-time offenders face mild penalties and repeat offenders face escalating consequences --- maintain social cohesion while deterring systematic cheating.
 
-The model's key limitation is its assumption of symmetric players. In practice, heterogeneity in extraction capacity, discount rates, and political power profoundly shapes commons governance. Large firms or politically connected actors may capture regulatory institutions, leading to outcomes worse than the unregulated Nash equilibrium.
+The assumption of symmetry among players is the principal limitation of the model. In practice, heterogeneity in extraction capacity, discount rates, and political power profoundly shapes commons governance. Large firms or politically connected actors may capture regulatory institutions, leading to outcomes worse than the unregulated Nash equilibrium.
 
 ## Extensions & related tutorials
 

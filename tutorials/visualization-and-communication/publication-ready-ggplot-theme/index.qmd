@@ -38,7 +38,7 @@ library(plotly)
 
 ## Introduction & motivation
 
-Every figure on this site follows a consistent visual language: the Okabe-Ito colourblind-safe palette, a clean minimal theme, dual PDF+PNG export at 300 DPI, and carefully considered typography. This is not mere aesthetics — it is a design discipline that ensures figures are readable by everyone (including the roughly 8% of men with colour vision deficiency), reproducible across rendering environments, and suitable for both web display and print publication. The Okabe-Ito palette was proposed by Masataka Okabe and Kei Ito specifically for scientific visualization: its eight colours are maximally distinguishable under all three common forms of colour vision deficiency (protanopia, deuteranopia, tritanopia) as well as in greyscale print. Building a custom ggplot2 theme that encapsulates these choices means every collaborator and every article starts from the same visual baseline — no ad hoc colour choices, no inconsistent font sizes, no missing axis labels. This tutorial builds `theme_publication()` step by step, demonstrates it on four common figure types (scatter plot, bar chart, line plot, heatmap), shows how to integrate it with plotly for interactive output, and explains the export pipeline that produces both high-resolution PNG (for web) and vector PDF (for print) from a single code chunk.
+Every figure on this site follows a consistent visual language: the Okabe-Ito colourblind-safe palette, a clean minimal theme, dual PDF+PNG export at 300 DPI, and carefully considered typography. This is not mere aesthetics — it is a design discipline that ensures figures are readable by everyone (including the roughly 8% of men with colour vision deficiency), reproducible across rendering environments, and suitable for both web display and print publication. The Okabe-Ito palette was proposed by Masataka Okabe and Kei Ito specifically for scientific visualization: its eight colours are maximally distinguishable under all three common forms of colour vision deficiency (protanopia, deuteranopia, tritanopia) as well as in greyscale print. Building a custom ggplot2 theme that encapsulates these choices means every collaborator and every article starts from the same visual baseline — no ad hoc colour choices, no inconsistent font sizes, no missing axis labels. The following example constructs `theme_publication()` step by step, demonstrates it on four common figure types (scatter plot, bar chart, line plot, heatmap), shows how to integrate it with plotly for interactive output, and explains the export pipeline that produces both high-resolution PNG (for web) and vector PDF (for print) from a single code chunk.
 
 
 ## The Okabe-Ito palette
@@ -316,7 +316,7 @@ These chunk options, applied consistently across all tutorials, produce:
 - **PNG at 300 DPI**: crisp raster images for web display, suitable for Retina screens
 - **PDF (vector)**: infinitely scalable for print publication, posters, and LaTeX inclusion
 
-The `fig-width` and `fig-height` are in inches and control the aspect ratio. For landscape plots (time series, bar charts), use 7×5 or 8×5. For square plots (heatmaps, scatter), use 6×5 or 7×6. For wide multi-panel layouts, use 10×5 or 10×6.
+The `fig-width` and `fig-height` are in inches and control the aspect ratio. For landscape plots (time series, bar charts), use 7×5 or 8×5. For square plots (heatmaps, scatter), use 6×5 or 7×6. For wide layouts comprising multiple panels, use 10×5 or 10×6.
 
 
 ## Interpretation

@@ -52,7 +52,7 @@ The one-shot Prisoner's Dilemma has a unique Nash equilibrium in which both play
 
 The name "folk theorem" reflects the fact that the basic insight was known informally among game theorists in the 1950s before being published formally. The earliest rigorous versions are due to Aumann and Shapley (1976) and Rubinstein (1979) for Nash equilibrium, and to @osborne_rubinstein_1994 and Fudenberg and Maskin (1986) for the stronger subgame-perfect equilibrium refinement. The version we present here — for games with perfect monitoring, where all players observe the full action profile after each period — is the cleanest setting and serves as a foundation for extensions to imperfect monitoring, stochastic games, and the theory of relational contracts. Perfect monitoring means that deviations are immediately and publicly observed, making punishment straightforward to implement. The key equilibrium strategy we study is the **grim-trigger**: cooperate as long as everyone has cooperated in all previous periods; if anyone ever defects, switch to the stage-game Nash equilibrium (mutual defection) forever. While grim-trigger is not the only punishment strategy available — more sophisticated constructions like tit-for-tat, mutual punishment with forgiveness, or the Abreu (1988) optimal penal codes offer refinements — it provides the simplest proof vehicle for the folk theorem and clearly illustrates the economic logic: deviation yields a one-period gain but triggers permanent reversion to the worst credible continuation, and when the future matters enough ($\delta$ is large), the punishment outweighs the temptation.
 
-In this tutorial, we implement the folk theorem analysis for the canonical Prisoner's Dilemma. We compute the feasible payoff set as the convex hull of the four pure-strategy payoff profiles, identify the individually rational region by computing minimax values, derive the critical discount factor for grim-trigger to sustain cooperation, and visualize the folk theorem region — the set of payoff pairs that can be supported as equilibrium outcomes. This geometric perspective makes the folk theorem tangible: the equilibrium payoff set starts as a single point (the stage-game Nash equilibrium payoff) when $\delta = 0$ and expands continuously until it fills the entire individually rational feasible set as $\delta \to 1$.
+The folk theorem analysis is applied to the canonical Prisoner's Dilemma. We compute the feasible payoff set as the convex hull of the four pure-strategy payoff profiles, identify the individually rational region by computing minimax values, derive the critical discount factor for grim-trigger to sustain cooperation, and visualize the folk theorem region — the set of payoff pairs that can be supported as equilibrium outcomes. This geometric perspective makes the folk theorem tangible: the equilibrium payoff set starts as a single point (the stage-game Nash equilibrium payoff) when $\delta = 0$ and expands continuously until it fills the entire individually rational feasible set as $\delta \to 1$.
 
 
 ## Mathematical formulation
@@ -176,7 +176,7 @@ cat("  v2 range:", range(ir_points$v2), "\n")
 
 ## Static publication-ready figure
 
-We visualize the feasible payoff set, the individually rational region (the folk theorem set), and key payoff profiles.
+The figure presents the feasible payoff set, the individually rational region (the folk theorem set) and key payoff profiles.
 
 ```{r}
 #| label: fig-folk-theorem-region

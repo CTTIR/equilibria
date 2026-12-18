@@ -56,7 +56,7 @@ Yet decades of experimental evidence tell a radically different story. In a comp
 
 These findings demand explanation. What motivates people to give away real money to anonymous strangers in a one-shot setting with no strategic consequences? Three broad classes of models have been proposed. First, *pure altruism* models assume that agents derive utility directly from the recipient's consumption. Second, *warm-glow* models (Andreoni, 1990) posit that agents derive utility from the act of giving itself, independent of its effect on the recipient. Third, *inequality aversion* models (Fehr and Schmidt, 1999; Bolton and Ockenfels, 2000) assume that agents dislike unequal distributions.
 
-In this tutorial, we implement the warm-glow model and a constant elasticity of substitution (CES) altruism model, derive the optimal giving rule for each, simulate heterogeneous populations of dictators, and compare the resulting distributions with the stylised facts from Engel's meta-analysis. The goal is to understand which preference specifications can generate the observed patterns of giving and what the data tell us about the structure of prosocial motivation.
+For this analysis, we implement the warm-glow model and a constant elasticity of substitution (CES) altruism model, derive the optimal giving rule for each, simulate heterogeneous populations of dictators, and compare the resulting distributions with the stylised facts from Engel's meta-analysis. The goal is to understand which preference specifications can generate the observed patterns of giving and what the data tell us about the structure of prosocial motivation.
 
 ## Mathematical formulation
 
@@ -241,7 +241,7 @@ Neither model alone perfectly replicates the empirical distribution, which sugge
 
 The dictator game's simplicity is both its strength and its weakness. By stripping away all strategic considerations, it provides the cleanest possible test of whether people have other-regarding preferences. But this very simplicity means that the observed behaviour may not generalise to more complex strategic environments where reputation, reciprocity, and repeated interaction provide additional motivations for prosocial behaviour.
 
-A key limitation of our simulation is the assumption that the altruism parameter is exogenous and context-independent. In practice, dictator giving is sensitive to a host of contextual factors: the social distance between players, the perceived deservingness of the recipient, whether the endowment was earned or endowed, and the degree of anonymity. A complete model of prosocial behaviour must account for this context-dependence, which is a challenge for the standard utility-maximisation framework.
+A principal limitation of the simulation is the assumption that the altruism parameter is exogenous and independent of context. In practice, dictator giving is sensitive to a host of contextual factors: the social distance between players, the perceived deservingness of the recipient, whether the endowment was earned or endowed, and the degree of anonymity. A complete model of prosocial behaviour must account for this context-dependence, which is a challenge for the standard utility-maximisation framework.
 
 ## Extensions & related tutorials
 

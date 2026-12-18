@@ -56,9 +56,9 @@ Quarto's parameterized reports offer an elegant solution. By declaring a set of 
 
 The reproducibility benefits are substantial. When a referee asks "what happens if you change the temptation payoff from 5 to 7?", you do not need to hunt through your code for hard-coded values. You simply re-render with the new parameter. When teaching, you can generate a complete set of canonical $2 \times 2$ games from a single template, ensuring visual and analytical consistency across all examples. And when conducting comparative statics --- systematically varying one parameter while holding others fixed --- batch rendering produces a complete family of analyses with a single command.
 
-In this tutorial we build a parameterized analysis of $2 \times 2$ games. The template accepts four payoff entries as parameters, computes all Nash equilibria (pure and mixed), classifies the game type, and produces both static and interactive visualisations of the best-response correspondences. We then demonstrate batch rendering for four canonical games, showing how different parameter combinations produce fundamentally different equilibrium landscapes.
+The analysis is parameterized for $2 \times 2$ games. The template accepts four payoff entries as parameters, computes all Nash equilibria (pure and mixed), classifies the game type, and produces both static and interactive visualisations of the best-response correspondences. We then demonstrate batch rendering for four canonical games, showing how different parameter combinations produce fundamentally different equilibrium landscapes.
 
-The approach extends naturally to larger games, repeated games with discount factors as parameters, or mechanism design problems where the designer's choice variables become report parameters. The key insight is that parameterization separates the analysis logic (which is validated once) from the specific numerical inputs (which can be varied freely), dramatically reducing the risk of copy-paste errors.
+The approach extends naturally to larger games, repeated games with discount factors as parameters, or mechanism design problems where the designer's choice variables become report parameters. The central observation is that parameterization separates the analysis logic (which is validated once) from the specific numerical inputs (which can be varied freely), dramatically reducing the risk of copy-paste errors.
 
 
 ## Mathematical formulation
@@ -109,7 +109,7 @@ A mixed-strategy NE exists at $(p^*, q^*)$ whenever $0 < p^* < 1$ and $0 < q^* <
 
 ## R implementation
 
-We implement the parameterized game analysis engine. In a real Quarto parameterized report, the values of `R_val`, `T_val`, `S_val`, `P_val` would come from `params$R`, `params$T`, `params$S`, `params$P` in the YAML header. Here we demonstrate the logic by defining a reusable analysis function and applying it to multiple game configurations.
+The following implementation provides the parameterized game analysis engine. In a real Quarto parameterized report, the values of `R_val`, `T_val`, `S_val`, `P_val` would come from `params$R`, `params$T`, `params$S`, `params$P` in the YAML header. Here we demonstrate the logic by defining a reusable analysis function and applying it to multiple game configurations.
 
 ```{r}
 #| label: parameterized-analysis-engine

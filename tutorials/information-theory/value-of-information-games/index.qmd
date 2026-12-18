@@ -54,7 +54,7 @@ In single-agent decision problems, the situation is clean and elegant. The celeb
 
 However, the situation changes dramatically when we move from single-agent decision problems to multi-player strategic games. In games, information has a dual role: it helps a player make better decisions, but it may also change the strategic environment by altering the equilibrium. A striking and initially counterintuitive result is that **information can hurt** in games of strategic interaction. When a player's information becomes publicly known or predictable by opponents, it may shift the equilibrium in a way that leaves the informed player worse off. This phenomenon, studied in depth by Hirshleifer (1971) and later formalised in the literature on Bayesian games [@harsanyi_1973], has deep implications for mechanism design, signalling, and strategic communication.
 
-In this tutorial, we develop both the theory and computational tools for evaluating the value of information. We begin with a clean single-agent decision problem -- the classic weather-farming example -- and compute both VPI and the VOI for imperfect signals of varying precision. We then move to a two-player game where one player receives a signal about the state of nature, and we demonstrate computationally that receiving additional information can reduce that player's expected payoff in equilibrium. Finally, we visualise the VOI as a function of signal precision across both settings, making the contrast vivid and precise.
+We develop both the theory and computational tools for evaluating the value of information. We begin with a clean single-agent decision problem -- the classic weather-farming example -- and compute both VPI and the VOI for imperfect signals of varying precision. We then move to a two-player game where one player receives a signal about the state of nature, and we demonstrate computationally that receiving additional information can reduce that player's expected payoff in equilibrium. Finally, we visualise the VOI as a function of signal precision across both settings, making the contrast vivid and precise.
 
 ## Mathematical formulation
 
@@ -92,7 +92,7 @@ Crucially, changing the signal structure changes the equilibrium $(\sigma^*_1, \
 
 ## R implementation
 
-We implement two examples. First, a single-agent weather-farming decision where the farmer chooses between wheat and rice, and a weather signal of varying precision reveals whether conditions will be dry or wet. Second, a two-player Cournot-like game where one firm receives a demand signal, and the opponent adjusts their quantity in response. We compute VOI across a range of signal precisions.
+We implement two examples. First, a single-agent weather-farming decision where the farmer chooses between wheat and rice, and a weather signal of varying precision reveals whether conditions will be dry or wet. Second, a two-player Cournot-like game where one firm receives a demand signal, and the opponent adjusts their quantity in response. VOI is calculated for a range of signal precisions.
 
 ```{r}
 #| label: voi-computation

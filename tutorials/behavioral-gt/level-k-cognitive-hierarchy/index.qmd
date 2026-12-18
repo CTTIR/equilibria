@@ -54,7 +54,7 @@ The **level-k model**, formalised by @nagel_1995 and developed further by @stahl
 
 @camerer_ho_chong_2004 extended this with the **cognitive hierarchy (CH) model**, which relaxes the level-k assumption that each player believes everyone else is exactly one level below. Instead, a level-$k$ player in the CH model correctly anticipates the distribution of players at levels $0, 1, \ldots, k-1$ and best-responds to this mixture. The distribution of levels follows a Poisson distribution with parameter $\tau$, which captures the average depth of reasoning in the population. When $\tau$ is small, most players are L0 or L1; as $\tau \to \infty$, the distribution shifts toward higher levels and the aggregate prediction converges to Nash equilibrium. Empirically, $\tau \approx 1.5$ fits a wide range of experimental data across different games.
 
-This tutorial implements both models for the p-beauty contest, simulates populations with heterogeneous reasoning depths, demonstrates how the aggregate guess distribution depends on $\tau$, and shows the convergence to Nash equilibrium. The analysis highlights a deep insight: the gap between Nash predictions and observed behaviour is not random noise but reflects the structured distribution of strategic sophistication in the population.
+The following example implements both models for the p-beauty contest, simulates populations with heterogeneous reasoning depths, demonstrates how the aggregate guess distribution depends on $\tau$, and shows the convergence to Nash equilibrium. The analysis highlights a deep insight: the gap between Nash predictions and observed behaviour is not random noise but reflects the structured distribution of strategic sophistication in the population.
 
 
 ## Mathematical formulation
