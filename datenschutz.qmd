@@ -45,9 +45,13 @@ die Verteilung urheberrechtlicher Vergütungen.
 
 Beim Aufruf eines solchen Artikels fordert Ihr Browser automatisch ein Zählbild
 direkt vom Messdienst an. Dafür werden die IP-Adresse für die Verbindung,
-die Kennung des Artikels und gegebenenfalls die Herkunftsdomain der Seite
-übermittelt. Für diese Bildanfrage wird kein vollständiger Seitenpfad mit
-Suchparametern angefordert. Nach Angaben von VG WORT helfen eine Client-ID
+die Kennung des Artikels und je nach Browsereinstellung die Herkunft der
+Anfrage übermittelt. Wenn Sie den Artikel unter seiner regulären Adresse
+mit aktiviertem JavaScript lesen, kann diese Angabe auch den Seitenpfad
+enthalten. Bei Adressen mit Suchparametern, abweichenden Pfaden oder
+deaktiviertem JavaScript wird höchstens die Herkunftsdomain mitgeteilt.
+Suchparameter und Sprungmarken bleiben bei der Bildanfrage außen vor.
+Nach Angaben von VG WORT helfen eine Client-ID
 und ein Sitzungscookie, Mehrfachaufrufe zu erkennen.
 
 Sie können in den Einstellungen Ihres Browsers Cookies und externe Bilder

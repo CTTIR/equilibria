@@ -37,7 +37,10 @@ Ich bin nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer V
 
 ## VG Wort
 
-Auf einzelnen Beiträgen werden Zählmarken der Verwertungsgesellschaft Wort (VG Wort) eingebunden. Diese 1×1-Pixel dienen ausschließlich der anonymisierten Zugriffsmessung im Rahmen der METIS-Statistik der VG Wort und enthalten keine personenbezogenen Daten. Details: siehe [Datenschutzerklärung](datenschutz.qmd).
+Einzelne Beiträge enthalten ein Zählbild der VG WORT. Beim Aufruf des
+Beitrags fordert der Browser das Bild automatisch an. Welche Daten dabei
+übermittelt werden und wie Sie das Laden externer Bilder verhindern
+können, erfahren Sie in der [Datenschutzerklärung](datenschutz.qmd#vg-wort).
 
 ## Haftung für Inhalte
 

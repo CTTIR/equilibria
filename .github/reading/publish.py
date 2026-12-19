@@ -102,11 +102,21 @@ def publish(folder, manifest, images):
                 'Selection mismatch for ' + rel)
         require(len(MAIN.findall(data)) == 1, 'Expected one main element')
         pos = MAIN.search(data).end()
-        tag = ('<img src="' + image + '" width="1" height="1" alt="" loading="eager" '
-               'referrerpolicy="strict-origin-when-cross-origin">').encode()
+        require(re.fullmatch(r'[A-Za-z0-9._/-]+', rel), 'Unsafe reading path')
+        tag = (
+            '<noscript data-reading="' + url + '">'
+            '<img src="' + image + '" width="1" height="1" alt="" loading="eager" '
+            'referrerpolicy="strict-origin-when-cross-origin"></noscript>'
+            '<script data-reading-load>(function(){'
+            'var n=document.currentScript.previousElementSibling,t=document.createElement("template");'
+            't.innerHTML=n.textContent;var img=t.content.querySelector("img");'
+            'if(location.href.split("#")[0]===n.dataset.reading){'
+            'img.referrerPolicy="no-referrer-when-downgrade";}'
+            'n.after(img);})();</script>'
+        ).encode()
         out = data[:pos] + tag + data[pos:]
         doc = html.fromstring(out, parser=html.HTMLParser(encoding='UTF-8', no_network=True, huge_tree=True))
-        require(doc.xpath('//main/img[1]/@src') == [image] and len(HOST.findall(out)) == 1,
+        require(doc.xpath('//main/noscript[@data-reading]/img/@src') == [image] and len(HOST.findall(out)) == 1,
                 'Unexpected image placement for ' + rel)
         require(any(NOTICE in h for h in doc.xpath('//a/@href')), 'Missing privacy link on ' + rel)
         updates[rel] = out
