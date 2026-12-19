@@ -13,8 +13,7 @@ Therefore:
 - `impressum.qmd` follows § 5 TMG and § 18 (2) MStV (responsible-person
   notice for journalistic content).
 - `datenschutz.qmd` follows DSGVO Art. 13 / 14.
-- VG Wort Zählmarken are embedded on individual articles via the
-  `vgwort:` front-matter field + `_includes/vgwort.html`.
+- The publication workflow adds a VG WORT image to each approved lesson after rendering.
 
 The visitor-facing site language is English (en-GB); the two legal
 documents are intentionally in German.
@@ -125,7 +124,6 @@ keywords: ["...", "..."]  # natural-language SEO phrases (not normalised)
 labels: ["...", "..."]    # kebab-case lowercase
 tier: 1 | 2 | 3
 bibliography: ../../references.bib
-vgwort: "TODO_VGWORT_<slug>" | "<actual-pixel-url>"
 image: thumbnail.png
 image-alt: <string>
 citation:
@@ -150,19 +148,14 @@ Other front-matter fields are not yet validator-checked but are part of
 the contract. `keywords` are deliberately left as natural-language
 phrases (SEO content, not filter UI).
 
-## VG Wort
+## VG WORT
 
-`vgwort-gate.yml` hard-fails any PR that leaves `TODO_IMPRESSUM` or
-`TODO_DATENSCHUTZ` markers (incl. `TODO_IMPRESSUM_<FIELD>` substrings)
-in the legal documents. It also warns on remaining `TODO_VGWORT_*`
-article pixels.
-
-Pixel registration is batched (≈ every 50 articles) at
-[tom.vgwort.de](https://tom.vgwort.de/); progress tracked in
-`PLAN.md` § "Pending VG Wort pixel registrations".
-
-Per-article enforcement of populated pixels (deny `TODO_VGWORT_*`
-publish) is deferred until first article batch with active pixels.
+Keep counting addresses out of front matter, previews and search data.
+The main branch checks the published text against the reviewed selection
+in `.github/reading/approved-readings.json`. A changed lesson needs a
+new text review. Keep the existing work assignment when updating it.
+The final build inserts the corresponding public image once in each
+matching lesson. The privacy notice is in `datenschutz.qmd`.
 
 ## Char-count threshold
 

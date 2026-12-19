@@ -26,6 +26,43 @@ def digest(value):
     return hashlib.sha256(value.encode('utf-8')).hexdigest()
 
 
+
+def describe_readings(files):
+    """Make the public lesson address and summary available in the document head."""
+    from html import escape
+    from urllib.parse import quote
+    for rel, page in files.items():
+        if not (rel.startswith(('tutorials/', 'shiny/tutorials/'))):
+            continue
+        data = page.read_bytes()
+        doc = html.fromstring(data, parser=html.HTMLParser(encoding='UTF-8', no_network=True, huge_tree=True))
+        head = doc.find('head')
+        if head is None or not doc.xpath('//main//h1') or head.xpath('meta[@http-equiv="refresh"]'):
+            continue
+        path = rel[:-10] if rel.endswith('/index.html') else rel
+        address = BASE + quote(path)
+        fields = []
+        if not head.xpath('link[@rel="canonical"]'):
+            fields.append('<link rel="canonical" href="' + escape(address) + '">')
+        name = ' '.join(doc.xpath('//main//h1')[0].text_content().split())
+        summary = ' '.join(head.xpath('meta[@name="description"]/@content')).strip()
+        if not summary:
+            summary = name
+            fields.append('<meta name="description" content="' + escape(summary) + '">')
+        for field, value in (('og:title', name), ('og:type', 'article'), ('og:url', address),
+                             ('og:description', summary)):
+            if not head.xpath('meta[@property=$k]', k=field):
+                fields.append('<meta property="' + field + '" content="' + escape(value) + '">')
+        if not head.xpath('script[@type="application/ld+json"]'):
+            info = {'@context': 'https://schema.org', '@type': 'LearningResource', 'name': name,
+                    'description': summary, 'url': address, 'inLanguage': doc.get('lang') or 'en'}
+            payload = json.dumps(info, ensure_ascii=False).replace('<', '\\u003c')
+            fields.append('<script type="application/ld+json">' + payload + '</script>')
+        if fields:
+            require(data.count(b'</head>') == 1, 'Expected one document head in ' + rel)
+            page.write_bytes(data.replace(b'</head>', ('\n'.join(fields)+'\n</head>').encode()))
+
+
 def publish(folder, manifest, images):
     folder = folder.resolve(strict=True)
     require(manifest['site'] == BASE, 'Unexpected site')
@@ -42,6 +79,7 @@ def publish(folder, manifest, images):
         require(not HOST.search(page.read_bytes()), 'Pre-existing counting address in ' + rel)
         if page.suffix == '.html':
             files[rel] = page
+    describe_readings(files)
     updates = {}
     for (rel, record), image in zip(sorted(approved.items()), images):
         require(digest(image) == record['address_sha256'], 'Unexpected assignment for ' + rel)
