@@ -187,7 +187,6 @@ format:
               } catch (e) {}
             })();
           </script>
-      - file: _includes/vgwort.html
       - file: _includes/analytics.html
     include-before-body:
       - file: _includes/live-counts.html

@@ -24,7 +24,7 @@ Dieses Angebot wird auf GitHub Pages gehostet (Anbieter: GitHub, Inc., 88 Colin 
 
 ## 3. Cookies, lokaler Speicher, Schriftarten und Webanalyse
 
-Dieses Angebot setzt **keine** Cookies. Die Darstellung (hell oder dunkel) wird im lokalen Speicher Ihres Browsers (localStorage) abgelegt, damit sie beim nächsten Seitenaufruf erhalten bleibt; diese Angabe verlässt Ihr Gerät nicht. Rechtsgrundlage ist § 25 Abs. 2 Nr. 2 TDDDG.
+Für die VG-WORT-Zählung kann ein Sitzungscookie gesetzt werden. Die Darstellung (hell oder dunkel) wird im lokalen Speicher Ihres Browsers (localStorage) abgelegt, damit sie beim nächsten Seitenaufruf erhalten bleibt; diese Angabe verlässt Ihr Gerät nicht. Rechtsgrundlage ist § 25 Abs. 2 Nr. 2 TDDDG.
 
 Die Schriftarten (Source Sans 3, JetBrains Mono) werden von diesem Angebot selbst ausgeliefert; dafür werden keine Daten an Dritte übermittelt.
 
@@ -36,11 +36,26 @@ Plausible setzt keine Cookies und verwendet kein Fingerprinting. Bei einem Seite
 
 Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; das berechtigte Interesse liegt in der Analyse und Verbesserung dieses Angebots. Sie können der Erfassung jederzeit widersprechen, indem Sie das Statistikskript in Ihrem Browser blockieren, etwa mit einem Inhaltsblocker. Weitere Informationen: [Datenschutzhinweise von Plausible](https://plausible.io/data-policy).
 
-## 4. VG Wort Zählmarken
+## 4. VG WORT und die Zählung von Textzugriffen {#vg-wort}
 
-Auf einzelnen Beiträgen werden 1×1-Pixel-Zählmarken der Verwertungsgesellschaft Wort (VG Wort, Untere Weidenstraße 5, 81543 München) eingebunden. Zweck ist die anonymisierte Reichweitenmessung im Rahmen der METIS-Statistik der VG Wort, auf deren Grundlage die Vergütung literarischer Online-Veröffentlichungen erfolgt.
+Auf ausgewählten Artikelseiten verwenden wir die Zugriffszählung METIS der
+Verwertungsgesellschaft WORT, Untere Weidenstraße 5, 81543 München. Die
+Zählung dient der Ermittlung der Kopierwahrscheinlichkeit von Texten für
+die Verteilung urheberrechtlicher Vergütungen.
 
-Die Zählmarken erheben **keine personenbezogenen Daten**: weder IP-Adresse noch Cookies oder Identifier werden gespeichert oder ausgewertet. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der wahrnehmungsbezogenen Vergütung der Autorentätigkeit). Details: [VG Wort METIS](https://tom.vgwort.de/).
+Beim Aufruf eines solchen Artikels fordert Ihr Browser automatisch ein Zählbild
+direkt vom Messdienst an. Dafür werden die IP-Adresse für die Verbindung,
+die Kennung des Artikels und gegebenenfalls die Herkunftsdomain der Seite
+übermittelt. Für diese Bildanfrage wird kein vollständiger Seitenpfad mit
+Suchparametern angefordert. Nach Angaben von VG WORT helfen eine Client-ID
+und ein Sitzungscookie, Mehrfachaufrufe zu erkennen.
+
+Sie können in den Einstellungen Ihres Browsers Cookies und externe Bilder
+blockieren. Die Texte bleiben lesbar. Informationen zur Messung finden Sie
+bei [VG WORT](https://www.vgwort.de/datenschutz). Für Fragen zur Einbindung
+erreichen Sie uns über den oben genannten Kontakt.
+
+Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse ist die Wahrnehmung urheberrechtlicher Vergütungsansprüche.
 
 ## 5. Eingebundene externe Inhalte
 

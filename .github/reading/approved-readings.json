@@ -1,0 +1,1468 @@
+{
+  "site": "https://cttir.github.io/equilibria/",
+  "readings": {
+    "shiny/tutorials/two-by-two-nash-explorer-tutorial/index.html": {
+      "characters": 2994,
+      "selection_sha256": "6d5a12e1bd2ad322192e3b1d1ddff67d185ff2677a6d971cc1b313d1a0c53ef9",
+      "body_sha256": "6d5a12e1bd2ad322192e3b1d1ddff67d185ff2677a6d971cc1b313d1a0c53ef9",
+      "omit": [],
+      "address_sha256": "cb5881a00379c8670677ca2a556f4cef695d0884cd1d7e3ba3524384b50ddba1"
+    },
+    "tutorials/ai-ml-foundations-and-applications/gans-minimax-game/index.html": {
+      "characters": 3678,
+      "selection_sha256": "76d4ea628be571044506968f18e371292d2b2604c5c47a963e7ee5bff688c179",
+      "body_sha256": "76d4ea628be571044506968f18e371292d2b2604c5c47a963e7ee5bff688c179",
+      "omit": [],
+      "address_sha256": "21b34a326547ba0c1157c04523566149c04580aafb21bf7c57c60b016f2082f9"
+    },
+    "tutorials/ai-ml-foundations-and-applications/mechanism-design-ml-auctions/index.html": {
+      "characters": 8835,
+      "selection_sha256": "c2a972ed245f05e097e45d12a3223fa4b9c19b9dee99679fcdf7590463686434",
+      "body_sha256": "c2a972ed245f05e097e45d12a3223fa4b9c19b9dee99679fcdf7590463686434",
+      "omit": [],
+      "address_sha256": "376f9d405c921374de32c67f81cb4842085bb0614fcef58884fde5f2b24080eb"
+    },
+    "tutorials/ai-ml-foundations-and-applications/multi-armed-bandits-exploration/index.html": {
+      "characters": 7613,
+      "selection_sha256": "b0515ce7ea293e17585b8180fb6c38ec9c657d96cdb09efabe18f00be6f4df61",
+      "body_sha256": "b0515ce7ea293e17585b8180fb6c38ec9c657d96cdb09efabe18f00be6f4df61",
+      "omit": [],
+      "address_sha256": "5ab47130ce284ecbb7dc89d84e65da2072de3b2488ec355a6d10b380e4e54e15"
+    },
+    "tutorials/ai-ml-foundations-and-applications/perceptron-to-deep-learning-historical-r-implementation/index.html": {
+      "characters": 4021,
+      "selection_sha256": "20779be962760914722bd9b92e95b8d7b4a018923f65732cf57c5899e0233aaa",
+      "body_sha256": "20779be962760914722bd9b92e95b8d7b4a018923f65732cf57c5899e0233aaa",
+      "omit": [],
+      "address_sha256": "451fa6a98e9a5be10e6207070965c0df88c725064dae8663059f5802fbfa1b6b"
+    },
+    "tutorials/ai-ml-foundations-and-applications/shap-values-cooperative-games/index.html": {
+      "characters": 8191,
+      "selection_sha256": "273ee35540b004381881ac6a6f699e0bfddd1737333c4aa9b349d815bcad2d25",
+      "body_sha256": "273ee35540b004381881ac6a6f699e0bfddd1737333c4aa9b349d815bcad2d25",
+      "omit": [],
+      "address_sha256": "b8d7b11a6c8f0ecb6ed31996268116a166d8933ec3c653becd6de5c8a207d14f"
+    },
+    "tutorials/auction-theory-deep-dive/all-pay-auction-lobbying/index.html": {
+      "characters": 3866,
+      "selection_sha256": "84bd2d04390b4e782714f2f1344fef6d4e60289738de25506f708a849e10898c",
+      "body_sha256": "84bd2d04390b4e782714f2f1344fef6d4e60289738de25506f708a849e10898c",
+      "omit": [],
+      "address_sha256": "8b5acdd48d59b848fc62f32bac94270a4756d2e19dab6d3c985bd37f802a4523"
+    },
+    "tutorials/auction-theory-deep-dive/common-value-winners-curse/index.html": {
+      "characters": 6761,
+      "selection_sha256": "2f18287578442f5bb2da51581f840ed6d82545032cf5227362744d7e062f92ba",
+      "body_sha256": "2f18287578442f5bb2da51581f840ed6d82545032cf5227362744d7e062f92ba",
+      "omit": [],
+      "address_sha256": "6933dcd27713651f31f20c7e941a07162c7034eadfdf2b4d5bc222314d891b45"
+    },
+    "tutorials/auction-theory-deep-dive/english-ascending-auction/index.html": {
+      "characters": 11734,
+      "selection_sha256": "5de14f20a6f63ec1c48360408a50cffa9fab209221928b1f83843d42b7801c21",
+      "body_sha256": "5de14f20a6f63ec1c48360408a50cffa9fab209221928b1f83843d42b7801c21",
+      "omit": [],
+      "address_sha256": "15aa387eb66fb97bb000be936378f9f67e0199a0a847515631192d18e930720a"
+    },
+    "tutorials/auction-theory-deep-dive/first-price-sealed-bid/index.html": {
+      "characters": 2632,
+      "selection_sha256": "19c303cc12065a795c29b22985ba6635cb3d7a63f78d59978548f08a213628d7",
+      "body_sha256": "19c303cc12065a795c29b22985ba6635cb3d7a63f78d59978548f08a213628d7",
+      "omit": [],
+      "address_sha256": "24c6b97b8b01835b6cbcba86f3cbcc6891da42d2c67af038032c4f64b96a3efd"
+    },
+    "tutorials/auction-theory-deep-dive/gsp-auction/index.html": {
+      "characters": 6739,
+      "selection_sha256": "7306fea9b5cac2980a1940c69f8b5f3f0ca33e16a2be0740f310b83d48b47646",
+      "body_sha256": "18cda4d9274fb47dceb688d497381d07553ed126d1e60937db9caf72da6ce6eb",
+      "omit": [
+        "3.0"
+      ],
+      "address_sha256": "4c2e07c530692c2be38b3210c1577c1852abf4d1d612f0f8034bd8ffdffb8eca"
+    },
+    "tutorials/auction-theory-deep-dive/revenue-equivalence/index.html": {
+      "characters": 5547,
+      "selection_sha256": "2aecf15f5a74f376347b96b2bc86367f6f660889d452f159fc9db3087e239055",
+      "body_sha256": "2aecf15f5a74f376347b96b2bc86367f6f660889d452f159fc9db3087e239055",
+      "omit": [],
+      "address_sha256": "bb4037e6945209af7f50ee9c1bbbb376d45ea01c268332a75333e3145296516e"
+    },
+    "tutorials/bayesian-methods/auction-common-value-estimation/index.html": {
+      "characters": 9215,
+      "selection_sha256": "664a1e7b1c4522ca16f8ebf1792d07e45e67f89a5125269f730b7f5deb02e919",
+      "body_sha256": "664a1e7b1c4522ca16f8ebf1792d07e45e67f89a5125269f730b7f5deb02e919",
+      "omit": [],
+      "address_sha256": "fdb631897ace36e412014bd5e0ea3c4a92616f2693c06f95e547347d4f5b9df2"
+    },
+    "tutorials/bayesian-methods/auction-optimal-reserve-prices/index.html": {
+      "characters": 4619,
+      "selection_sha256": "982092e64a121c83617b3a90cdaba4572e4da4102579662cf2681359557869ce",
+      "body_sha256": "982092e64a121c83617b3a90cdaba4572e4da4102579662cf2681359557869ce",
+      "omit": [],
+      "address_sha256": "3107b0c38afa00e56d313b9a6d820a83f2e9459748b4d194aed4724abe0e60e8"
+    },
+    "tutorials/bayesian-methods/bayesian-games-incomplete-information/index.html": {
+      "characters": 2389,
+      "selection_sha256": "2bd7255b39e64e31f9b8b6f1713ddabe35e5367f910b7031a5ff7665f2c9a7e5",
+      "body_sha256": "2bd7255b39e64e31f9b8b6f1713ddabe35e5367f910b7031a5ff7665f2c9a7e5",
+      "omit": [],
+      "address_sha256": "1ce6b0a00d6e8c4e2453d454a255c61d889c47677ad0f396a65369a838796617"
+    },
+    "tutorials/bayesian-methods/global-games-coordination/index.html": {
+      "characters": 6143,
+      "selection_sha256": "fc0d41c4bab664956b6d1363f863fddc9e1c9403479af91a572f14bb1e0004a0",
+      "body_sha256": "e652af3d5953ff4f0d0fa7f328e6d1125f8d98ad3c02721b44cb2e3a16f9cae7",
+      "omit": [
+        "5.1"
+      ],
+      "address_sha256": "02f9aa1eb9dbd19f9be54a3d43ccd9a58e33c90129d432eccc9e26be8fc37ef9"
+    },
+    "tutorials/bayesian-methods/information-design-persuasion/index.html": {
+      "characters": 8969,
+      "selection_sha256": "089444335d1c93dd569dab57d0c03a9ec0bdb74c06d6de28cf8fa8f34f9478a6",
+      "body_sha256": "5f3000157986a12fa34c9be8bb9f51177813dd633e6277b543d20b0edd360a81",
+      "omit": [
+        "5.0"
+      ],
+      "address_sha256": "ab3b95388e404e6d92adfc470257011735f537258dd115d378422d459297e91c"
+    },
+    "tutorials/behavioral-economics/endowment-effect-exchange/index.html": {
+      "characters": 10200,
+      "selection_sha256": "57dc0c197f8fda82ba92b745e15515d9221540440d4a7a2b8a55cca8b7454011",
+      "body_sha256": "57dc0c197f8fda82ba92b745e15515d9221540440d4a7a2b8a55cca8b7454011",
+      "omit": [],
+      "address_sha256": "f0d78818eb45d0acf6d89db83f925d2b8d50f5a1e1d42401bde5923ef157b649"
+    },
+    "tutorials/behavioral-economics/hyperbolic-discounting-games/index.html": {
+      "characters": 9447,
+      "selection_sha256": "824ac1af0582aa992a138abb20391766d107cd2b8b34ce7bd743a0f0b42f0389",
+      "body_sha256": "824ac1af0582aa992a138abb20391766d107cd2b8b34ce7bd743a0f0b42f0389",
+      "omit": [],
+      "address_sha256": "f1c782ac1819533f4b4aef8a6898b47d509e422fe9df89267de4b1e97b8490ec"
+    },
+    "tutorials/behavioral-economics/mental-accounting-thaler/index.html": {
+      "characters": 8204,
+      "selection_sha256": "8a6078b5ae5b237e45753cece881d8e2c8ed86d3901c3f1ee01f8a72c02c187f",
+      "body_sha256": "8a6078b5ae5b237e45753cece881d8e2c8ed86d3901c3f1ee01f8a72c02c187f",
+      "omit": [],
+      "address_sha256": "21e0290133c42d3bd5d2ee826abd329795ecd6abe4618d99c9e0569128070821"
+    },
+    "tutorials/behavioral-economics/nudge-libertarian-paternalism/index.html": {
+      "characters": 7986,
+      "selection_sha256": "ff00957fd8c0e92ca71a93aadceef2d5d854f72854e61e87f35713fb6bddc9fd",
+      "body_sha256": "ff00957fd8c0e92ca71a93aadceef2d5d854f72854e61e87f35713fb6bddc9fd",
+      "omit": [],
+      "address_sha256": "efc59427850c659e0be69605594876502cf13642d0afecd4d30e01fe98dd6d5a"
+    },
+    "tutorials/behavioral-economics/prospect-theory-kahneman-tversky/index.html": {
+      "characters": 3460,
+      "selection_sha256": "ea5588308afe45dd88a820e01147067d2ee1451d117b0fb98446ed59a5d7dd6f",
+      "body_sha256": "ea5588308afe45dd88a820e01147067d2ee1451d117b0fb98446ed59a5d7dd6f",
+      "omit": [],
+      "address_sha256": "4df14b85bb31a1a719a44b930e3b6a2590813baac194db932932a6df114f9a60"
+    },
+    "tutorials/behavioral-economics/prospect-theory-reference-dependence/index.html": {
+      "characters": 9726,
+      "selection_sha256": "d114fe3277f6560422872a07ca74cfee92e883f92ce74f931d70c4593b49afe2",
+      "body_sha256": "d114fe3277f6560422872a07ca74cfee92e883f92ce74f931d70c4593b49afe2",
+      "omit": [],
+      "address_sha256": "a8bfc48f97c7e3754b585d7d79703ca2d6e2669be7153b4064403754ca373ad9"
+    },
+    "tutorials/behavioral-gt/level-k-cognitive-hierarchy/index.html": {
+      "characters": 4634,
+      "selection_sha256": "14cc4d9b448e472499769c6a2e5f3fa47d8d20c0b2d51522fa1587f3fdf0a348",
+      "body_sha256": "14cc4d9b448e472499769c6a2e5f3fa47d8d20c0b2d51522fa1587f3fdf0a348",
+      "omit": [],
+      "address_sha256": "f55237a98c2ef091832f33c18230c6037b7d6df3c11507be8e1113215f833b1a"
+    },
+    "tutorials/behavioral-gt/public-goods-punishment/index.html": {
+      "characters": 6822,
+      "selection_sha256": "0cc42e9efaae268bf9aac02e606f5968a308a635a5a4ae07292e06703c6168e7",
+      "body_sha256": "6dcb22cf351491d33f3f841a92fba29fd8b997c88b0656dd5d8e1850e102b978",
+      "omit": [
+        "4.2"
+      ],
+      "address_sha256": "15ed022504c53324b48d1ef1f13d42211d0864079a8ae8d07a22317583fa013b"
+    },
+    "tutorials/behavioral-gt/quantal-response-equilibrium/index.html": {
+      "characters": 6908,
+      "selection_sha256": "47d6f8a6213ab3a9beda92de31278a621c70e1b326a9691ae3cf623502b6a131",
+      "body_sha256": "47d6f8a6213ab3a9beda92de31278a621c70e1b326a9691ae3cf623502b6a131",
+      "omit": [],
+      "address_sha256": "dc53356772ce6b3effec9fd94a9bc39144ec3943beeac75df00cb28cded5fe5e"
+    },
+    "tutorials/behavioral-gt/social-preferences-fehr-schmidt/index.html": {
+      "characters": 10687,
+      "selection_sha256": "36893ddf3fb1aa1b68c0571e50a4c8d303da8baf63db1950bd1f6458bc1544d3",
+      "body_sha256": "36893ddf3fb1aa1b68c0571e50a4c8d303da8baf63db1950bd1f6458bc1544d3",
+      "omit": [],
+      "address_sha256": "c4da94332072f57875428f1c14e76c59ec5ef7da36ae4da5e0a86266ffa191f5"
+    },
+    "tutorials/behavioral-gt/ultimatum-game-fairness/index.html": {
+      "characters": 3241,
+      "selection_sha256": "0f474e97b135cecf717b6ad78e64de1de6c5882ceddd7d454317fa96ef23daee",
+      "body_sha256": "0f474e97b135cecf717b6ad78e64de1de6c5882ceddd7d454317fa96ef23daee",
+      "omit": [],
+      "address_sha256": "bc89dbf6328ffdbb2a489641531a63bdba4c1272f254d7e305af40334b690c77"
+    },
+    "tutorials/case-studies/climate-coalition-formation/index.html": {
+      "characters": 5921,
+      "selection_sha256": "f04c4c345ac68f388dd79738265cec93dcacdb601484f10b9f1634efa9db79cf",
+      "body_sha256": "f04c4c345ac68f388dd79738265cec93dcacdb601484f10b9f1634efa9db79cf",
+      "omit": [],
+      "address_sha256": "da532487c97907ce427a51d949a9ce6de93a6b0e60afefa85008602604f49975"
+    },
+    "tutorials/case-studies/opec-cartel-oligopoly/index.html": {
+      "characters": 10176,
+      "selection_sha256": "ab0c765575c2d84a7fd87f07316840be9fc96fc9eba5f749a4842c9585be1312",
+      "body_sha256": "ab0c765575c2d84a7fd87f07316840be9fc96fc9eba5f749a4842c9585be1312",
+      "omit": [],
+      "address_sha256": "0348c4bdf03e122fcdbb233fe9a4b4fe75e6335c50d1eaa551168269120d07ee"
+    },
+    "tutorials/case-studies/spectrum-auction-design/index.html": {
+      "characters": 3852,
+      "selection_sha256": "bc57a8fc855cfa8b3dbff41f66a73dbbbb3f61c8f32a28ca5422ceb6edb9e57e",
+      "body_sha256": "bc57a8fc855cfa8b3dbff41f66a73dbbbb3f61c8f32a28ca5422ceb6edb9e57e",
+      "omit": [],
+      "address_sha256": "e02fb47eb26f45a6c31f4ad62bcd2bad549469e378e58da98c0e98d19c413922"
+    },
+    "tutorials/case-studies/spectrum-auctions-policy/index.html": {
+      "characters": 10427,
+      "selection_sha256": "a3f00ac283c33b09e8f6ca8b3942883348092cc739157ecdaa20c1556a1a7cea",
+      "body_sha256": "a3f00ac283c33b09e8f6ca8b3942883348092cc739157ecdaa20c1556a1a7cea",
+      "omit": [],
+      "address_sha256": "ccd103372fe6bc79cdff4e3e2204ac8128e384c455401267e5a68e2f00d6d463"
+    },
+    "tutorials/case-studies/tragedy-of-the-commons/index.html": {
+      "characters": 6845,
+      "selection_sha256": "d4661ecf04cf6ce51168a6569628c02cbe093f2e225502f52d928022ba17d00d",
+      "body_sha256": "73c95e449b0a74831bb8e455a8e5274f47f3298f8dc8c4d858f7a7447d55ad5f",
+      "omit": [
+        "7.0"
+      ],
+      "address_sha256": "767b4105963d7e0a71213e67129de97ab67459c69f18281931a4367b84fa18cf"
+    },
+    "tutorials/causal-inference/difference-in-differences-strategic/index.html": {
+      "characters": 7479,
+      "selection_sha256": "160fba5b24e9310ff02dc80b4f6d5b189384ecf614aefdd249bc54196756a8c9",
+      "body_sha256": "160fba5b24e9310ff02dc80b4f6d5b189384ecf614aefdd249bc54196756a8c9",
+      "omit": [],
+      "address_sha256": "505f47086e6a4619d40b23fcbf1702791446d84577bad596d880469bd153ad13"
+    },
+    "tutorials/causal-inference/instrumental-variables-game-theory/index.html": {
+      "characters": 3795,
+      "selection_sha256": "913413af5708173b4f717ddcc4955a507a160baeaffe825a5203656213304765",
+      "body_sha256": "913413af5708173b4f717ddcc4955a507a160baeaffe825a5203656213304765",
+      "omit": [],
+      "address_sha256": "5f72ea7468277d706607efa37f03785619d75a3cf5da7ac000b270bb4839343f"
+    },
+    "tutorials/causal-inference/instrumental-variables-strategic/index.html": {
+      "characters": 7935,
+      "selection_sha256": "c4f3362db22ffa28ee836c9a774e8aad2bd7211f514db5c2216670bbd7a13cdf",
+      "body_sha256": "fac21afc5793043b0f42c2c798015690595e7dfb1beed0fd97bbd24f724661f1",
+      "omit": [
+        "5.0"
+      ],
+      "address_sha256": "84e982c95b3add030e7ba96949560f6326e321c8b51678412c0c336a4906b3eb"
+    },
+    "tutorials/causal-inference/regression-discontinuity-strategic/index.html": {
+      "characters": 8989,
+      "selection_sha256": "391539d60621f0f7ff2443ee9c0709b59fe71c31630d5d9950c9604154382893",
+      "body_sha256": "228e74efe94ad7af6d8ae3c6b8e5de76528ef1207f1e30b3acecf1b74dd2a1c6",
+      "omit": [
+        "6.0"
+      ],
+      "address_sha256": "07559eac04a401b4ddfe4daffb6d8636b0011adc6ef9c1e504511b6311d25063"
+    },
+    "tutorials/causal-inference/synthetic-control-strategic/index.html": {
+      "characters": 10380,
+      "selection_sha256": "362df6c131e5f64fd9a5d6338a2835cf94ab93737847c1b9b4352d9132e75297",
+      "body_sha256": "362df6c131e5f64fd9a5d6338a2835cf94ab93737847c1b9b4352d9132e75297",
+      "omit": [],
+      "address_sha256": "e6d8335a601ebd33a51c1387b8307406808e8b7ced4ae65f7b42cb6e30d9f86d"
+    },
+    "tutorials/classical-games/bank-runs-coordination/index.html": {
+      "characters": 5597,
+      "selection_sha256": "125595b99a88e39ae76f02816e9ebc70f3f7c68f0175643c45122166f3810e5c",
+      "body_sha256": "81e48c78ac148a639ef07d125624518d7f691808cc5b2c0e06c12c5253b5d9b5",
+      "omit": [
+        "4.1"
+      ],
+      "address_sha256": "315bc82d2653177806c3e1056bfc518f32c9fc3d972d3fb494a3a6f4ef1e175b"
+    },
+    "tutorials/classical-games/battle-of-the-sexes/index.html": {
+      "characters": 3055,
+      "selection_sha256": "d17d1775b3f827ea4f8e1a6f4306271a5aef1aa989638e357296502ab76fb1d0",
+      "body_sha256": "d17d1775b3f827ea4f8e1a6f4306271a5aef1aa989638e357296502ab76fb1d0",
+      "omit": [],
+      "address_sha256": "b16516f571e6004300b8861f3ff5f1a228669c32d678c03f7afdb62103fb388c"
+    },
+    "tutorials/classical-games/chicken-game-brinkmanship/index.html": {
+      "characters": 5702,
+      "selection_sha256": "c778726f9c0480f78416cdf4028b6e72d742a1e2da7e5189202647e682a40a5d",
+      "body_sha256": "c778726f9c0480f78416cdf4028b6e72d742a1e2da7e5189202647e682a40a5d",
+      "omit": [],
+      "address_sha256": "d4ec40ded860c1e0b9af4cbe5f796e5f7fcb29f19c16a774ae60b80855ce9e2d"
+    },
+    "tutorials/classical-games/chicken-hawk-dove/index.html": {
+      "characters": 3120,
+      "selection_sha256": "a95b633a0dab43913893b9598f98fee54137c26cd1442183f02d4920473947ce",
+      "body_sha256": "a95b633a0dab43913893b9598f98fee54137c26cd1442183f02d4920473947ce",
+      "omit": [],
+      "address_sha256": "74e0d9f6954e1bbcc65a089e8be12937b6b5016c4e6e9de3c7ce604c66804ec3"
+    },
+    "tutorials/classical-games/colonel-blotto/index.html": {
+      "characters": 5983,
+      "selection_sha256": "4fa3095da222e3f73184bfe3784370773dc45b2f098f0f61f1f2fa3ec19469ff",
+      "body_sha256": "4fa3095da222e3f73184bfe3784370773dc45b2f098f0f61f1f2fa3ec19469ff",
+      "omit": [],
+      "address_sha256": "572aca7adbd4d5a1632b2537735c108089bb20e32cd6057d81210ebcaca3c0b1"
+    },
+    "tutorials/classical-games/el-farol-bar-problem/index.html": {
+      "characters": 7549,
+      "selection_sha256": "db3904bc182936af8dd8e761eb99cdb60d94e31ad76fabf269a8ef8f7a3d8f10",
+      "body_sha256": "db3904bc182936af8dd8e761eb99cdb60d94e31ad76fabf269a8ef8f7a3d8f10",
+      "omit": [],
+      "address_sha256": "362231ed049b6dfae0c9bd41c08f6b100f131f90270ed1f28d4a3542123b0d41"
+    },
+    "tutorials/classical-games/iterated-prisoners-dilemma-axelrod/index.html": {
+      "characters": 3682,
+      "selection_sha256": "0f457e5b20e6e04f091cecd42eb3aaad94d3cf3aff44f4f36b25ad2974f14112",
+      "body_sha256": "0f457e5b20e6e04f091cecd42eb3aaad94d3cf3aff44f4f36b25ad2974f14112",
+      "omit": [],
+      "address_sha256": "4790106325c654e3eb791897f0cb28bf4b33f01f4efad6f7e305a368a1ed912f"
+    },
+    "tutorials/classical-games/matching-pennies-experimental/index.html": {
+      "characters": 7859,
+      "selection_sha256": "7ecc0ee26fd3f686dc5cd3ab61a964a9df46cbe310464a29704cd374e1e48f75",
+      "body_sha256": "7ecc0ee26fd3f686dc5cd3ab61a964a9df46cbe310464a29704cd374e1e48f75",
+      "omit": [],
+      "address_sha256": "3cefb72c62c3d6d34120ad084ffce90af30c08658532bec94dc0b72d3c538a8f"
+    },
+    "tutorials/classical-games/matching-pennies/index.html": {
+      "characters": 2608,
+      "selection_sha256": "d60ee4f847f785ff40a5784df4ba37cfa9067d8b61a844ebf12cadeb68232b7c",
+      "body_sha256": "d60ee4f847f785ff40a5784df4ba37cfa9067d8b61a844ebf12cadeb68232b7c",
+      "omit": [],
+      "address_sha256": "e6689fc7cde7dcfa64ad3280251d4840cc972da137e8f7d4c4fd7c946cf4326b"
+    },
+    "tutorials/classical-games/prisoners-dilemma-formal/index.html": {
+      "characters": 3088,
+      "selection_sha256": "13b18d34fbb3589f350923ffc51122bc425fbfcf49516af10e9f9b83df73b611",
+      "body_sha256": "13b18d34fbb3589f350923ffc51122bc425fbfcf49516af10e9f9b83df73b611",
+      "omit": [],
+      "address_sha256": "c58647018da7185a42351d4511cf017dc1b981c269d8d81b4e9558b633076f84"
+    },
+    "tutorials/classical-games/stag-hunt/index.html": {
+      "characters": 3127,
+      "selection_sha256": "dba1ade4d09130bdc69e37a8c4132e2786cbe764028ddb6782902258751eac8e",
+      "body_sha256": "dba1ade4d09130bdc69e37a8c4132e2786cbe764028ddb6782902258751eac8e",
+      "omit": [],
+      "address_sha256": "96cf9d2c262795fd5d5cc600a5545a29dbe8742069d8843ca48ccc320cc3b36a"
+    },
+    "tutorials/classical-games/war-of-attrition-sealed/index.html": {
+      "characters": 6033,
+      "selection_sha256": "10f2f640b2e8a4f71a0b3f8fec0c7a9ef1d450ae21a6127531a8107d11e3972e",
+      "body_sha256": "10f2f640b2e8a4f71a0b3f8fec0c7a9ef1d450ae21a6127531a8107d11e3972e",
+      "omit": [],
+      "address_sha256": "62eab8743f5616298facf02888f0f5eab15af724593a2f1f3ea055517d247d0c"
+    },
+    "tutorials/cooperative-gt/bankruptcy-game-talmud/index.html": {
+      "characters": 6474,
+      "selection_sha256": "87202e6dc26e09300b9084660c9520703b90be48861b5b89a8ba7e2e41786f34",
+      "body_sha256": "87202e6dc26e09300b9084660c9520703b90be48861b5b89a8ba7e2e41786f34",
+      "omit": [],
+      "address_sha256": "b1ba0fe0d603accbd6c9d8240abadd4850c5acfb8a8cced4df974f8f39046b56"
+    },
+    "tutorials/cooperative-gt/coalition-formation-hedonic/index.html": {
+      "characters": 8413,
+      "selection_sha256": "f625d52d59b6255a8910eee34917cf324bdef77f015b0ebbb3cbc8487fb61fca",
+      "body_sha256": "f625d52d59b6255a8910eee34917cf324bdef77f015b0ebbb3cbc8487fb61fca",
+      "omit": [],
+      "address_sha256": "6e2f910579f17a1ec2d83035e20c488938e1aa461efcaf8e76ca8ecd412c58e8"
+    },
+    "tutorials/cooperative-gt/core-stability/index.html": {
+      "characters": 5710,
+      "selection_sha256": "2ce56ca3ca719369c560fe530dc7d3ee8f34258164fec71958f3fd1d679f736b",
+      "body_sha256": "2ce56ca3ca719369c560fe530dc7d3ee8f34258164fec71958f3fd1d679f736b",
+      "omit": [],
+      "address_sha256": "ea8d81e46efe45e22da566de640921cf2c52fb2b31d0ec9c6d2c75eb0ef723c7"
+    },
+    "tutorials/cooperative-gt/rubinstein-alternating-offers/index.html": {
+      "characters": 3858,
+      "selection_sha256": "6f46ef47068c39c599d38e2b1723a10769e215e89b6ade30de997f3d2222e7a3",
+      "body_sha256": "6f46ef47068c39c599d38e2b1723a10769e215e89b6ade30de997f3d2222e7a3",
+      "omit": [],
+      "address_sha256": "51a06980499a42f44a701553631c8d9413640f78e88f3096dec1b09ddc05912d"
+    },
+    "tutorials/cooperative-gt/shapley-shubik-power/index.html": {
+      "characters": 9994,
+      "selection_sha256": "15f717a69388fc5cdb3421b1e29c7cde67bdc099438c7013b2f5f64d19230468",
+      "body_sha256": "15f717a69388fc5cdb3421b1e29c7cde67bdc099438c7013b2f5f64d19230468",
+      "omit": [],
+      "address_sha256": "08a56059b28b4a1bfe5ec5822604037cf4d174ac1fa2243cff3249ab96afd702"
+    },
+    "tutorials/cooperative-gt/shapley-value/index.html": {
+      "characters": 3013,
+      "selection_sha256": "f8ed998f40591e8af57188b2c4b1052434e2c78c0b4d27c91ba8b6e7ff784a4a",
+      "body_sha256": "f8ed998f40591e8af57188b2c4b1052434e2c78c0b4d27c91ba8b6e7ff784a4a",
+      "omit": [],
+      "address_sha256": "bc686708dd3f59d1f8d68d2cd3e121e065979dfbf8273b05bb993efa1d486406"
+    },
+    "tutorials/cooperative-gt/voting-power-indices/index.html": {
+      "characters": 6088,
+      "selection_sha256": "b0608c8c428cd2fbb63d72792619ac8936cd4fdedaaa98c843b784ab1a0d2626",
+      "body_sha256": "b0608c8c428cd2fbb63d72792619ac8936cd4fdedaaa98c843b784ab1a0d2626",
+      "omit": [],
+      "address_sha256": "70501f7676d7e04d557401cf0255dcb591ca2d4d67aefd02c23a297c8f5e8c10"
+    },
+    "tutorials/cryptography-and-gt/blockchain-consensus-game/index.html": {
+      "characters": 7753,
+      "selection_sha256": "60b24e8fe5363c11c8df6eb85a9c72dbb8ac4e383f50ab353f5c8aa95a050160",
+      "body_sha256": "76302acd4a4c2bf2e702f938c4dc3f8dc39804fe600b3ec250c1e7f880f2f77c",
+      "omit": [
+        "6.0"
+      ],
+      "address_sha256": "af6bfa8775bfbb4ee2a4b5c84ee05245b8f5517493e885d37a414c60a9aa8a31"
+    },
+    "tutorials/cryptography-and-gt/commitment-schemes-game-theory/index.html": {
+      "characters": 7772,
+      "selection_sha256": "4952c2a5f5375042484e5fb8aa5eccfc3c12cdd5f693b86f525a7dc1da81ef8b",
+      "body_sha256": "4952c2a5f5375042484e5fb8aa5eccfc3c12cdd5f693b86f525a7dc1da81ef8b",
+      "omit": [],
+      "address_sha256": "d362088a08588e8a7caeb3a8e479e69c2550c456129b3f4d0223ad0fb2d45130"
+    },
+    "tutorials/cryptography-and-gt/secure-multi-party-computation/index.html": {
+      "characters": 3873,
+      "selection_sha256": "fe938921bc319d7fc704349058bca85c83131e0598a0fe9f6ef6faddfb85bee9",
+      "body_sha256": "fe938921bc319d7fc704349058bca85c83131e0598a0fe9f6ef6faddfb85bee9",
+      "omit": [],
+      "address_sha256": "2f99d225e037455d2a900e4e1530b3cafcb4f074c321189c5024d5d02f577639"
+    },
+    "tutorials/cryptography-and-gt/secure-multiparty-computation/index.html": {
+      "characters": 7222,
+      "selection_sha256": "1d1d6ac7aff1fd3df90352f8d2f56292c609626d92a82ac026e59b0804c5465e",
+      "body_sha256": "1d1d6ac7aff1fd3df90352f8d2f56292c609626d92a82ac026e59b0804c5465e",
+      "omit": [],
+      "address_sha256": "9d5b0773cb0f1c6db74f5068764c2533ad4504b5f13e62ace21233fba41cef31"
+    },
+    "tutorials/cryptography-and-gt/zero-knowledge-proofs-games/index.html": {
+      "characters": 9460,
+      "selection_sha256": "aae90219fa0336e9254863416d8431ab8716be8b96834f03c870f7b0e61b7039",
+      "body_sha256": "aae90219fa0336e9254863416d8431ab8716be8b96834f03c870f7b0e61b7039",
+      "omit": [],
+      "address_sha256": "9a733e49aa9d894087c2278159cc31e2a741b7e922ce94f10b41f044c2363861"
+    },
+    "tutorials/cryptography-and-gt/zero-knowledge-proofs/index.html": {
+      "characters": 6484,
+      "selection_sha256": "8d7fd5f7044966dcd6d31eca9c2c4774e6902f06024b6198920d46b459240900",
+      "body_sha256": "8d7fd5f7044966dcd6d31eca9c2c4774e6902f06024b6198920d46b459240900",
+      "omit": [],
+      "address_sha256": "c92b3fcd59d66d49258e7e60f7913ed3a0a22a1f6d4b6cb86f0b3441f2abbc01"
+    },
+    "tutorials/decision-theory/allais-paradox/index.html": {
+      "characters": 5946,
+      "selection_sha256": "32da050aa9f7a936e9880b8109c096586b630edba4f01b5c0cda2af5885f453f",
+      "body_sha256": "32da050aa9f7a936e9880b8109c096586b630edba4f01b5c0cda2af5885f453f",
+      "omit": [],
+      "address_sha256": "ff082c939c5ea49139a54c449815c54cd78dd0fd8e5ee8480f871bcf4b993a6f"
+    },
+    "tutorials/decision-theory/ambiguity-aversion-ellsberg/index.html": {
+      "characters": 8775,
+      "selection_sha256": "2c74162de022909b540bf84901987d0e9ba1b3e784aee3e68c2ef59d83ac20c4",
+      "body_sha256": "2c74162de022909b540bf84901987d0e9ba1b3e784aee3e68c2ef59d83ac20c4",
+      "omit": [],
+      "address_sha256": "ed05252adc64208538c2667d675843e01b9f6d47e41f6bee55d036b69aaaabb7"
+    },
+    "tutorials/decision-theory/expected-utility-foundations/index.html": {
+      "characters": 10000,
+      "selection_sha256": "a3c9bead7701d8dae9efcd8c9df8af7447a048901d0cd6cd067b1f6b391f7f44",
+      "body_sha256": "a3c9bead7701d8dae9efcd8c9df8af7447a048901d0cd6cd067b1f6b391f7f44",
+      "omit": [],
+      "address_sha256": "779b19dfa014ffe2bf78c840b1694fa997a21bd6bd15d061fd29148c1a46055f"
+    },
+    "tutorials/decision-theory/expected-utility-vnm-axioms/index.html": {
+      "characters": 3063,
+      "selection_sha256": "df8b124a851ef57ef776e0e0dcc20a13573a9076822f5b91bca2000c775e2c2b",
+      "body_sha256": "df8b124a851ef57ef776e0e0dcc20a13573a9076822f5b91bca2000c775e2c2b",
+      "omit": [],
+      "address_sha256": "a9b5603a7b5e32cd49441dc918260dd25b88cfe867e678eaa28a48d2868b06b8"
+    },
+    "tutorials/decision-theory/prospect-theory-reference-dependence/index.html": {
+      "characters": 5269,
+      "selection_sha256": "b4be7feb29d2dd08e7dfdfe81e54921f678e281f80aff230405d4664c9872562",
+      "body_sha256": "b4be7feb29d2dd08e7dfdfe81e54921f678e281f80aff230405d4664c9872562",
+      "omit": [],
+      "address_sha256": "d5610e3918ec186223aa026005c5d8a720e279c10b4c6e629801a603f18a5fba"
+    },
+    "tutorials/decision-theory/savage-subjective-probability/index.html": {
+      "characters": 9878,
+      "selection_sha256": "764ebe6f05375f7bf96023bc70e424e30d0a00d40de21744e1ce8e2f761e9f81",
+      "body_sha256": "764ebe6f05375f7bf96023bc70e424e30d0a00d40de21744e1ce8e2f761e9f81",
+      "omit": [],
+      "address_sha256": "ed930063bc9b3e156a9aa6fe1f160311a81b588c6490bb76210735fefabaac04"
+    },
+    "tutorials/ethics-and-game-theory/fair-division-cake-cutting/index.html": {
+      "characters": 7928,
+      "selection_sha256": "2ab871940a7a401e72e8e164e344474a82524cd15efba25f583d9cbc695c3066",
+      "body_sha256": "2ab871940a7a401e72e8e164e344474a82524cd15efba25f583d9cbc695c3066",
+      "omit": [],
+      "address_sha256": "dd5899789a877fb5719fea521137b57bc8835e24d6010001d7216ceeee0f9ee5"
+    },
+    "tutorials/ethics-and-game-theory/organ-donation-mechanism/index.html": {
+      "characters": 8107,
+      "selection_sha256": "ced058a763230e9e25c8274e339c3f7434296be89d786230d7981114214c7131",
+      "body_sha256": "ced058a763230e9e25c8274e339c3f7434296be89d786230d7981114214c7131",
+      "omit": [],
+      "address_sha256": "f39cead68dad733c3e3da6bc92922c8a4c80631ae5b4295903fad2b06845c703"
+    },
+    "tutorials/ethics-and-game-theory/trolley-problem-as-game/index.html": {
+      "characters": 3480,
+      "selection_sha256": "51f96ea77edb8271a14b766815838c417059614d4f1ac80e49f8555e1f89bbbb",
+      "body_sha256": "51f96ea77edb8271a14b766815838c417059614d4f1ac80e49f8555e1f89bbbb",
+      "omit": [],
+      "address_sha256": "ded6c966ba6dd7aabcba95ce37620f240c995157b1684a04c5b21dd0d76a9e38"
+    },
+    "tutorials/ethics-and-game-theory/trolley-problem-game-theory/index.html": {
+      "characters": 9907,
+      "selection_sha256": "69ca31508db4fbcb0321faebcda207bb13589e2ca4c10cbb9bee1f1078a3a13f",
+      "body_sha256": "69ca31508db4fbcb0321faebcda207bb13589e2ca4c10cbb9bee1f1078a3a13f",
+      "omit": [],
+      "address_sha256": "f789a2849f95de3a1580d0865ee86c918f40f1dd726e55d2ae1b1889bcc619e8"
+    },
+    "tutorials/ethics-and-game-theory/voting-paradoxes-strategic/index.html": {
+      "characters": 7048,
+      "selection_sha256": "cac051563b91bf0fd39cbf74127b78a935c96dc5dc80011d8d147a69beb42d28",
+      "body_sha256": "cac051563b91bf0fd39cbf74127b78a935c96dc5dc80011d8d147a69beb42d28",
+      "omit": [],
+      "address_sha256": "673bf9d847d514128ea61d3a528703802bc594631661e03ec3164360a8022ab2"
+    },
+    "tutorials/ethics-applications/ai-alignment-principal-agent/index.html": {
+      "characters": 8495,
+      "selection_sha256": "7cdb6710bf01ef2dfd1d75cbf981d2b68134621a121ba22d418a0ca5ad3dc2cb",
+      "body_sha256": "7cdb6710bf01ef2dfd1d75cbf981d2b68134621a121ba22d418a0ca5ad3dc2cb",
+      "omit": [],
+      "address_sha256": "c328434682f39cf6e1a72aedb0b2f313c26d76f51889a15a8d5a001d950c18b0"
+    },
+    "tutorials/ethics-applications/algorithmic-fairness-game-theory/index.html": {
+      "characters": 5296,
+      "selection_sha256": "cfb6de29fa9672199ac125eab80375518054fd96848ea367a34827356b345da1",
+      "body_sha256": "9a6adc1f3bbf451fbc830ee33f62488226c6d16c6e269611e6e58fff5ed92953",
+      "omit": [
+        "0.0",
+        "1.0",
+        "2.0",
+        "11.0"
+      ],
+      "address_sha256": "ac524e2e7b896f6e94e4a6f29a8bac5ce0b74de07bd6ff28ecf98d8e69aa7562"
+    },
+    "tutorials/ethics-applications/algorithmic-fairness-game/index.html": {
+      "characters": 9592,
+      "selection_sha256": "5e34a8039899f3776f45519ef73bc95b3c1caa0a9674412188764273cffe2c51",
+      "body_sha256": "5e34a8039899f3776f45519ef73bc95b3c1caa0a9674412188764273cffe2c51",
+      "omit": [],
+      "address_sha256": "f58e9b203b4180221fb46beb0d2d67fefce50cce62a720a9cff6fc2c95341098"
+    },
+    "tutorials/ethics-applications/algorithmic-fairness-games/index.html": {
+      "characters": 8501,
+      "selection_sha256": "33e3f56f061121169afb3d004f70acd691e63c089b192c87e4f58a85cdb3a350",
+      "body_sha256": "33e3f56f061121169afb3d004f70acd691e63c089b192c87e4f58a85cdb3a350",
+      "omit": [],
+      "address_sha256": "a34f2e6d8f6bf00e46a080f3d173450288fba9287e952c2d125461580876e948"
+    },
+    "tutorials/ethics-applications/privacy-game-theory/index.html": {
+      "characters": 7765,
+      "selection_sha256": "560f7bf2b88b9971b2fe3c7dc39a2efcd603acb67f3614dcfcdc8d3f25ab46f6",
+      "body_sha256": "560f7bf2b88b9971b2fe3c7dc39a2efcd603acb67f3614dcfcdc8d3f25ab46f6",
+      "omit": [],
+      "address_sha256": "5e5cfe0f7a4e48df8f344e8922af500a33ea941359b362e47ac50d1e02139bad"
+    },
+    "tutorials/ethics-applications/surveillance-privacy-equilibrium/index.html": {
+      "characters": 7885,
+      "selection_sha256": "73b92afb321c42bd8f1259cca3680c7e1d269bd671342bae808823ec37b62dc2",
+      "body_sha256": "73b92afb321c42bd8f1259cca3680c7e1d269bd671342bae808823ec37b62dc2",
+      "omit": [],
+      "address_sha256": "07f875faa378e977df14dc869ca2dc9c2ecc87a38c88cc2bc83957ce145752e5"
+    },
+    "tutorials/evolutionary-gt/evolutionarily-stable-strategies/index.html": {
+      "characters": 5646,
+      "selection_sha256": "3248c484c397dde6f6b2f742755972ea250a785033ee2fed2b0377d2f7a0e959",
+      "body_sha256": "3248c484c397dde6f6b2f742755972ea250a785033ee2fed2b0377d2f7a0e959",
+      "omit": [],
+      "address_sha256": "44aceb669979b7c3c321b56e684b95b221a51d5f9cddb347917ce3ccec04e063"
+    },
+    "tutorials/evolutionary-gt/hawk-dove-war-of-attrition/index.html": {
+      "characters": 3850,
+      "selection_sha256": "11229602279cfe25958bc6e17801b311d5ab819e2b02c05d9a35146850e19f2e",
+      "body_sha256": "cc6248f899bd44722916400ef3be52c7ba8894bced216de3931714c3e0212428",
+      "omit": [
+        "3.2"
+      ],
+      "address_sha256": "a6e49c4edac8ef61c4532ba2c630a6896ae8f5ed05d9d11149ea08c86d8dc21f"
+    },
+    "tutorials/evolutionary-gt/moran-process-finite-populations/index.html": {
+      "characters": 6011,
+      "selection_sha256": "0ef257b8b0133e1609277392a54ecf9c75254cf55ba104d969d5df316ac889a9",
+      "body_sha256": "0ef257b8b0133e1609277392a54ecf9c75254cf55ba104d969d5df316ac889a9",
+      "omit": [],
+      "address_sha256": "57d49803af96e402062571df71cbd46db325dc486337368827222341e4873189"
+    },
+    "tutorials/evolutionary-gt/replicator-dynamics-rps/index.html": {
+      "characters": 3540,
+      "selection_sha256": "f26690e87df1607c1942e1db0e709d6a8577682043728ded9ad2a94b457f1ec7",
+      "body_sha256": "f26690e87df1607c1942e1db0e709d6a8577682043728ded9ad2a94b457f1ec7",
+      "omit": [],
+      "address_sha256": "721707785a7937cf3199480bf41c5da60868ae16d2f43e2684dfbf43c6da3e08"
+    },
+    "tutorials/evolutionary-gt/replicator-mutator-dynamics/index.html": {
+      "characters": 8262,
+      "selection_sha256": "f4057b926a86ac11d0c82829a3ba9d1b63dc28511e3252238ddf71b39d0b932c",
+      "body_sha256": "f4057b926a86ac11d0c82829a3ba9d1b63dc28511e3252238ddf71b39d0b932c",
+      "omit": [],
+      "address_sha256": "478b7862177a40ae235d39e796543fa1696e6acb095f6fd94dc581667e133a0e"
+    },
+    "tutorials/evolutionary-gt/spatial-evolutionary-games/index.html": {
+      "characters": 10654,
+      "selection_sha256": "21d201b71e29a123726cc219da2c0f48d5f15f84a9aaf8c8039a83255976b9a0",
+      "body_sha256": "21d201b71e29a123726cc219da2c0f48d5f15f84a9aaf8c8039a83255976b9a0",
+      "omit": [],
+      "address_sha256": "d75029fc747148cbbc838d6d5d83f03582ad84af30cb758aa5472253ba3eb0ec"
+    },
+    "tutorials/experimental-economics/beauty-contest-guessing/index.html": {
+      "characters": 10344,
+      "selection_sha256": "01ef70d569a9747a3c287ebd8d604db9b1154f141306931fa41a07251ec8e74f",
+      "body_sha256": "f333f454e8bb6a68a83d35d33801569013358700f85381b492c9dda0c6dddbfe",
+      "omit": [
+        "7.0"
+      ],
+      "address_sha256": "d856aa409eef669d302910602546fd4bd432f552f42c797e2956545950a244e7"
+    },
+    "tutorials/experimental-economics/dictator-game-altruism/index.html": {
+      "characters": 7568,
+      "selection_sha256": "319e00368dba13a5c208e515c7c086b3c0395bd36a878a96e7a4e47a1c3d0026",
+      "body_sha256": "319e00368dba13a5c208e515c7c086b3c0395bd36a878a96e7a4e47a1c3d0026",
+      "omit": [],
+      "address_sha256": "e67f7af879294b2f0308effd40e454b3da69105de2c6ad84d64557f3c16b642f"
+    },
+    "tutorials/experimental-economics/public-goods-experiment/index.html": {
+      "characters": 3969,
+      "selection_sha256": "199019e899e0e4acb6e0fab5e532c300a28a4abaae7da03a880c3447439b9cda",
+      "body_sha256": "199019e899e0e4acb6e0fab5e532c300a28a4abaae7da03a880c3447439b9cda",
+      "omit": [],
+      "address_sha256": "ba045ab817f551aa1bbef1933f3af7a233213940b08ee60b6cd54a6405a73e18"
+    },
+    "tutorials/experimental-economics/trust-game-reciprocity/index.html": {
+      "characters": 9240,
+      "selection_sha256": "408e50bc2a67b8868726a5f32beb2e3e7afab74d49c61c9c3b6a2bca8f57db8f",
+      "body_sha256": "608c30242a96ab5d66c612f8517749b09c410672510d38ce6db34feaf5917f32",
+      "omit": [
+        "6.0"
+      ],
+      "address_sha256": "33113e593285ca44520c807ceb25664fe2e4b2deff2026ca107beb6f7345ac57"
+    },
+    "tutorials/experimental-economics/ultimatum-game-experiments/index.html": {
+      "characters": 6064,
+      "selection_sha256": "3627e31c89f32bb8ead264b28afcfe9bb2cd90be9378cf6376d083edfa718651",
+      "body_sha256": "3627e31c89f32bb8ead264b28afcfe9bb2cd90be9378cf6376d083edfa718651",
+      "omit": [],
+      "address_sha256": "d4f995ad9f3f3afbc3731dec190bce56d73d92a94c49a4baebcebeaf078ecff8"
+    },
+    "tutorials/experimental-economics/voluntary-contribution-mechanism/index.html": {
+      "characters": 10951,
+      "selection_sha256": "add5514b9f41b73069cf273f4b8ea245101c1859f0aba79d9183bbc24e7a30f6",
+      "body_sha256": "8bb293731162a9b9b9b93c9dc00963403aae15975c58c07bbe0697bde4245251",
+      "omit": [
+        "8.0"
+      ],
+      "address_sha256": "b139149489a0a0abd64f7650ba28cbeee27f753dec99fe1c6cc41ac64638934d"
+    },
+    "tutorials/foundations/backward-induction-centipede/index.html": {
+      "characters": 4148,
+      "selection_sha256": "df4bdbace5e62cc6ecc758ccba0bee47df27465abc7d6822d3b5bce0c1448f2c",
+      "body_sha256": "df4bdbace5e62cc6ecc758ccba0bee47df27465abc7d6822d3b5bce0c1448f2c",
+      "omit": [],
+      "address_sha256": "f012b76a42240fd15d431a174d282e2960c50dcb5e06ea2b4d05ee5f7eab8c4f"
+    },
+    "tutorials/foundations/common-knowledge-paradoxes/index.html": {
+      "characters": 6344,
+      "selection_sha256": "2118fa641f4dff6d9db3ce66e87c339daf7c13d7ef4525cd79bbabecd9509346",
+      "body_sha256": "2118fa641f4dff6d9db3ce66e87c339daf7c13d7ef4525cd79bbabecd9509346",
+      "omit": [],
+      "address_sha256": "490e0254e74c0dc7e29a70cc9850d0a6abd584d871e0bcf03b20d51db534cc2e"
+    },
+    "tutorials/foundations/correlated-equilibrium/index.html": {
+      "characters": 3470,
+      "selection_sha256": "b3d044d2ca8e45ca9e13e8b778c80ef6197557168398cda682147e7162d065bc",
+      "body_sha256": "b3d044d2ca8e45ca9e13e8b778c80ef6197557168398cda682147e7162d065bc",
+      "omit": [],
+      "address_sha256": "7612024df4d6b4bf41ce9c37b0d32617eafe70d9917bf2495f04366fd50eaf52"
+    },
+    "tutorials/foundations/dominant-strategies-iterated-elimination/index.html": {
+      "characters": 3354,
+      "selection_sha256": "60e5065a3a84fceec45ee2591899c168c382c08e489d9431004f5514d7f3b7c8",
+      "body_sha256": "60e5065a3a84fceec45ee2591899c168c382c08e489d9431004f5514d7f3b7c8",
+      "omit": [],
+      "address_sha256": "67fcf4c685732e392d1a0af672a1df2722abd75510222afbe35222f44ee7d716"
+    },
+    "tutorials/foundations/epsilon-equilibrium-approximate/index.html": {
+      "characters": 5111,
+      "selection_sha256": "bca8a122f5e0b5f35a8dfd6023a93fd187cd94bc1175870ab7041fdb4873aa9a",
+      "body_sha256": "bca8a122f5e0b5f35a8dfd6023a93fd187cd94bc1175870ab7041fdb4873aa9a",
+      "omit": [],
+      "address_sha256": "61a4bb4c63c287e4f72d90328eb4afe02c1255d10aa8d72993295e762b438cb1"
+    },
+    "tutorials/foundations/extensive-form-subgame-perfection/index.html": {
+      "characters": 3447,
+      "selection_sha256": "b8c3a3550b0cc7c7715446d9719a348fd4aa57b3533f6a7ddd9ad409f9b9b2d4",
+      "body_sha256": "b8c3a3550b0cc7c7715446d9719a348fd4aa57b3533f6a7ddd9ad409f9b9b2d4",
+      "omit": [],
+      "address_sha256": "046648e1ecd1619fdc1b7ccfa106b7dcb153d7ab1708e42a1b678643440683fb"
+    },
+    "tutorials/foundations/folk-theorem-perfect-monitoring/index.html": {
+      "characters": 6393,
+      "selection_sha256": "7ef8b418f2f462f5d68c490bf9a325c1503ff77093f3a84c7f3280c87c7570a7",
+      "body_sha256": "7ef8b418f2f462f5d68c490bf9a325c1503ff77093f3a84c7f3280c87c7570a7",
+      "omit": [],
+      "address_sha256": "d8ff62d8c4c24b3bbe957842bb836a84141bdd2b0792ce0bafd46e98ec11fe14"
+    },
+    "tutorials/foundations/nash-bargaining-solution/index.html": {
+      "characters": 3036,
+      "selection_sha256": "70bf1ed412d6c49ecb972ced4f8969251159a9929b527d9b4c628c6f82537e3a",
+      "body_sha256": "70bf1ed412d6c49ecb972ced4f8969251159a9929b527d9b4c628c6f82537e3a",
+      "omit": [],
+      "address_sha256": "6f1935f89d943af075998cbf886fc5691f60df33c5dbe791e0d67499e75bbc64"
+    },
+    "tutorials/foundations/nash-equilibrium-mixed/index.html": {
+      "characters": 4651,
+      "selection_sha256": "81805632f4a2824f45c18e7bf8cd2325bc50745d0ad17fdf17899c438d3d1aff",
+      "body_sha256": "81805632f4a2824f45c18e7bf8cd2325bc50745d0ad17fdf17899c438d3d1aff",
+      "omit": [],
+      "address_sha256": "5f5048d35c56e3b361c1e1794c0ecb44cc06aaf7a6c855fc788dd3fe1585cfcc"
+    },
+    "tutorials/foundations/rationalizability/index.html": {
+      "characters": 6527,
+      "selection_sha256": "4ed788068b3dde269ca2f49837a47f0f0f63bbbff94340e810a234ef5250e678",
+      "body_sha256": "4ed788068b3dde269ca2f49837a47f0f0f63bbbff94340e810a234ef5250e678",
+      "omit": [],
+      "address_sha256": "0d679b0b3bfd592641efcf81da235e922263a92f2e1fc90033fdf166f8de80a7"
+    },
+    "tutorials/foundations/revelation-principle/index.html": {
+      "characters": 6699,
+      "selection_sha256": "f732b7e2085a628b206eebe19e0dac5ead20abf76765c4352aede555faf6fb02",
+      "body_sha256": "f732b7e2085a628b206eebe19e0dac5ead20abf76765c4352aede555faf6fb02",
+      "omit": [],
+      "address_sha256": "f4f636696cdf6479472bfd149a6de9d5fa3028cd6b4b0332bf6b9fdf8e97c4e7"
+    },
+    "tutorials/foundations/signaling-games-pbe/index.html": {
+      "characters": 3799,
+      "selection_sha256": "b2854d6e99c3494d2f8ff1888221f4a11a611e2d7ed38a2abf4d91fec1e7957c",
+      "body_sha256": "b2854d6e99c3494d2f8ff1888221f4a11a611e2d7ed38a2abf4d91fec1e7957c",
+      "omit": [],
+      "address_sha256": "0db70b1661fd7296974755aa7e86a6f60e9b04f84487b3748cea97aa9cfe87af"
+    },
+    "tutorials/foundations/trembling-hand-refinement/index.html": {
+      "characters": 10470,
+      "selection_sha256": "2b1684bd499b588d5664550b49272c19c1c1ac0457e188390f1c49ecab9119d4",
+      "body_sha256": "2b1684bd499b588d5664550b49272c19c1c1ac0457e188390f1c49ecab9119d4",
+      "omit": [],
+      "address_sha256": "2bcfa2fc936b73e6446a82ff40f53b499b865dd4fed521511f16b40bbac9d966"
+    },
+    "tutorials/foundations/zero-sum-minimax-theorem/index.html": {
+      "characters": 2911,
+      "selection_sha256": "ecec85ec489556eacca9c378dfd7c45d2c71bd828c5d04d836cf70ab9038d6fd",
+      "body_sha256": "ecec85ec489556eacca9c378dfd7c45d2c71bd828c5d04d836cf70ab9038d6fd",
+      "omit": [],
+      "address_sha256": "d93c4a7e6de0379689b222caa8bbb46f8cd465bb965f6961c58d1ab8f13b408a"
+    },
+    "tutorials/history-of-gt-mathematics/nash-equilibrium-original-proof/index.html": {
+      "characters": 7822,
+      "selection_sha256": "c59c0342e5145161b68c81aa4b8fb547f304eee6816bc41cc6ff57d9a590e17c",
+      "body_sha256": "c59c0342e5145161b68c81aa4b8fb547f304eee6816bc41cc6ff57d9a590e17c",
+      "omit": [],
+      "address_sha256": "4f0f4cacc32d985f75c1aced776ba907e30dedf1b096ed73df2ccd613fa0fa47"
+    },
+    "tutorials/history-of-gt-mathematics/nash-existence-proof/index.html": {
+      "characters": 6173,
+      "selection_sha256": "b8379cb4c64a299ff366c84c8eba90218ed6df27791a8e8494a50b3ab46a4f73",
+      "body_sha256": "b8379cb4c64a299ff366c84c8eba90218ed6df27791a8e8494a50b3ab46a4f73",
+      "omit": [],
+      "address_sha256": "8e61391245c0a8920825156146b28015aecf1277b9e4893b89439f4b5ec47729"
+    },
+    "tutorials/history-of-gt-mathematics/selten-trembling-hand-perfection/index.html": {
+      "characters": 7682,
+      "selection_sha256": "768284b0883e636e86d9b576a6e7440bda3ce2345171357239fd65aa9f06e7f9",
+      "body_sha256": "768284b0883e636e86d9b576a6e7440bda3ce2345171357239fd65aa9f06e7f9",
+      "omit": [],
+      "address_sha256": "8aec5cfb7287b8bd89ce6a0af4d84c6e966b7c32e221bfdc588f39b01849e045"
+    },
+    "tutorials/history-of-gt-mathematics/von-neumann-minimax-proof/index.html": {
+      "characters": 6628,
+      "selection_sha256": "26d0874cb4b1a2ec1fd48782f00333706af8ac944259760a4a7d661807dc1a17",
+      "body_sha256": "26d0874cb4b1a2ec1fd48782f00333706af8ac944259760a4a7d661807dc1a17",
+      "omit": [],
+      "address_sha256": "920dd6476a5ab6b0bf842cdd03e29ed10b619dfc59f3dec6dc3dc302de826045"
+    },
+    "tutorials/history-of-gt-mathematics/von-neumann-to-nash-timeline/index.html": {
+      "characters": 4262,
+      "selection_sha256": "14768b735c416d74a96b57eeca382a262ee89d605d9c9e68c0ccc6658304a6ab",
+      "body_sha256": "14768b735c416d74a96b57eeca382a262ee89d605d9c9e68c0ccc6658304a6ab",
+      "omit": [],
+      "address_sha256": "f4bf7f1f72de1cd6178ca7666ae2e5256b2a7c5ccc700f00330e0c864011031e"
+    },
+    "tutorials/history-of-gt-mathematics/zermelo-chess-theorem/index.html": {
+      "characters": 10125,
+      "selection_sha256": "de58a44a5b52a0aeb2fef75932e5f7c428cfb62ab5d2e9a1a3df00ac71392036",
+      "body_sha256": "de58a44a5b52a0aeb2fef75932e5f7c428cfb62ab5d2e9a1a3df00ac71392036",
+      "omit": [],
+      "address_sha256": "438b98c7ac522e8e100650758475add3bf7e700ebf770b53ce67227e08babbf7"
+    },
+    "tutorials/information-theory/cheap-talk-communication/index.html": {
+      "characters": 8767,
+      "selection_sha256": "012fd8330a3af63649ba86b2670f59db116cb1d148260c1353f1757e681719d2",
+      "body_sha256": "e254893af03be70a258cc660b8fde462841f97a156ce004a7e1a717074610f37",
+      "omit": [
+        "6.0"
+      ],
+      "address_sha256": "1c4c4662d565f5845f1816987ec01a5b69a541464433af4aeb47ed839df7f8f1"
+    },
+    "tutorials/information-theory/entropy-and-strategic-information/index.html": {
+      "characters": 4000,
+      "selection_sha256": "6e3c0bafa91de249767b180b14009f5c7fb67a87b17fe75133db298f902da5cf",
+      "body_sha256": "6e3c0bafa91de249767b180b14009f5c7fb67a87b17fe75133db298f902da5cf",
+      "omit": [],
+      "address_sha256": "8cc67b675f4bb1044b402221e01f733ddcc4352e3024b2418c145471e01c21f9"
+    },
+    "tutorials/information-theory/entropy-correlated-equilibrium/index.html": {
+      "characters": 7380,
+      "selection_sha256": "ba35f7c8de29f4d86d3e09a6a6384fbb9ed79ee0242cebaa32a826764a763222",
+      "body_sha256": "ba35f7c8de29f4d86d3e09a6a6384fbb9ed79ee0242cebaa32a826764a763222",
+      "omit": [],
+      "address_sha256": "2fae35f1f5951f30ae55b283c2f608f5d2708134b3646df9e29d7df9a9e6b238"
+    },
+    "tutorials/information-theory/mutual-information-signaling/index.html": {
+      "characters": 8587,
+      "selection_sha256": "f04c641f17eead60740af86f8f8276c1f39cf7789f103b13c569e1aafc71a017",
+      "body_sha256": "f04c641f17eead60740af86f8f8276c1f39cf7789f103b13c569e1aafc71a017",
+      "omit": [],
+      "address_sha256": "dc66d1bab9f1ca93dce2b42799eac1df00c41564a07e543d108c96a45bf8a355"
+    },
+    "tutorials/information-theory/rational-inattention/index.html": {
+      "characters": 10647,
+      "selection_sha256": "25d020f5ec18e6fed79e061523286c19f5e99da381e36578fbdb4ba7c4bf9bb6",
+      "body_sha256": "25d020f5ec18e6fed79e061523286c19f5e99da381e36578fbdb4ba7c4bf9bb6",
+      "omit": [],
+      "address_sha256": "68239ed9ca69b78c1de1cc360d31d109a4fabeef2fe7d6d705c521a88121ad61"
+    },
+    "tutorials/information-theory/value-of-information-games/index.html": {
+      "characters": 6823,
+      "selection_sha256": "66588f98641f46c7b46e915da976a77b8c8b1e6a03a03c40f53dd1e413777acf",
+      "body_sha256": "66588f98641f46c7b46e915da976a77b8c8b1e6a03a03c40f53dd1e413777acf",
+      "omit": [],
+      "address_sha256": "03281f863758b42dc889c0e4a0727908994b0b45808d374d8f8ab87ad5f77967"
+    },
+    "tutorials/linear-algebra-matrix/eigenvalue-methods-repeated-games/index.html": {
+      "characters": 7038,
+      "selection_sha256": "62f1316801401a083256341e5ed341c2ad4188529a3f16a96ea84e37205f1d65",
+      "body_sha256": "62f1316801401a083256341e5ed341c2ad4188529a3f16a96ea84e37205f1d65",
+      "omit": [],
+      "address_sha256": "cbd6c1b22029468b55e37f160dafc9a38864f370c48e09220102909f6d0f2ced"
+    },
+    "tutorials/linear-algebra-matrix/lp-duality-zero-sum/index.html": {
+      "characters": 6012,
+      "selection_sha256": "0d31e73ae34f233b54ebc2f4a838904640b7f92cfcbe1e683d46e16d7ca9a6f8",
+      "body_sha256": "0d31e73ae34f233b54ebc2f4a838904640b7f92cfcbe1e683d46e16d7ca9a6f8",
+      "omit": [],
+      "address_sha256": "abf3701956c5408053a81ae373eb9599dfd79ed13318734cec007b1f7d98c084"
+    },
+    "tutorials/linear-algebra-matrix/markov-chains-strategy-dynamics/index.html": {
+      "characters": 10852,
+      "selection_sha256": "3a5dc8074e0650b5bf53b8f328d01302ac94c8a54ffdcc034516b24b1fa04de6",
+      "body_sha256": "3a5dc8074e0650b5bf53b8f328d01302ac94c8a54ffdcc034516b24b1fa04de6",
+      "omit": [],
+      "address_sha256": "e5c87fd7e7808b824fb26347c7e427c023124c4b3c88481a78ce290606c41e71"
+    },
+    "tutorials/linear-algebra-matrix/matrix-games-and-linear-algebra/index.html": {
+      "characters": 4196,
+      "selection_sha256": "d1cf369194ca61b3cf81fc4d2403034ae52031571cbb5974b79074cca7fb6a15",
+      "body_sha256": "d1cf369194ca61b3cf81fc4d2403034ae52031571cbb5974b79074cca7fb6a15",
+      "omit": [],
+      "address_sha256": "d43b5c89058b747135664821b5a75ead5dd0c78641a688df0254fa0c4de72f9e"
+    },
+    "tutorials/linear-algebra-matrix/singular-value-decomposition-games/index.html": {
+      "characters": 7738,
+      "selection_sha256": "c1f54081e85afecc72def3079fc13fc60f2401c1ba1f8ba41dbf5ccbb8a1c4b5",
+      "body_sha256": "c1f54081e85afecc72def3079fc13fc60f2401c1ba1f8ba41dbf5ccbb8a1c4b5",
+      "omit": [],
+      "address_sha256": "d1b71f1362c9c700c2a8ccc7945db6ddfaab2d359e55301d86119efdc8a7ca63"
+    },
+    "tutorials/mechanism-design/combinatorial-auctions/index.html": {
+      "characters": 8130,
+      "selection_sha256": "e8402503d2f9ab8ef2f1c4095a5306ed8d23ad6a08bccf3b85c5fee1b2476f9a",
+      "body_sha256": "e8402503d2f9ab8ef2f1c4095a5306ed8d23ad6a08bccf3b85c5fee1b2476f9a",
+      "omit": [],
+      "address_sha256": "38cdb48b163bf8475e6e1d223602a6f1f1268e229465e0f2832ab32e713a097f"
+    },
+    "tutorials/mechanism-design/deferred-acceptance/index.html": {
+      "characters": 5918,
+      "selection_sha256": "ae206028e627b16a2161181d42565f9177d9c186a5f0b0b6222081afd1e1f86b",
+      "body_sha256": "ae206028e627b16a2161181d42565f9177d9c186a5f0b0b6222081afd1e1f86b",
+      "omit": [],
+      "address_sha256": "d9bdbb6a5f66739dbeaf28bbc6a3e0c1c1cdb267c93f7d2f96763133aa272d34"
+    },
+    "tutorials/mechanism-design/matching-markets-practical/index.html": {
+      "characters": 10222,
+      "selection_sha256": "4cef9e13d97716c5bce3fe83c618845cd9f2d867e382c204bbf2c1ef0a32c255",
+      "body_sha256": "4cef9e13d97716c5bce3fe83c618845cd9f2d867e382c204bbf2c1ef0a32c255",
+      "omit": [],
+      "address_sha256": "eeb9dbf3299a907ce685284e966cebcae035a3f2ccbdb890e8437ee6c969cbc0"
+    },
+    "tutorials/mechanism-design/mechanism-design-intro/index.html": {
+      "characters": 6451,
+      "selection_sha256": "c542f23f1eafa59d469525ec0a5e9563cd34393bad6c05e2349fb7580cba245d",
+      "body_sha256": "c542f23f1eafa59d469525ec0a5e9563cd34393bad6c05e2349fb7580cba245d",
+      "omit": [],
+      "address_sha256": "d3db36bf1c4619de67f7603caa7b42726e8268ce49c12b94892acc95e2565d9f"
+    },
+    "tutorials/mechanism-design/vcg-mechanism/index.html": {
+      "characters": 6483,
+      "selection_sha256": "1506e0a8dc47ff7e9af28ce5d5c7ff6a91e8efc4b45dc930103dc9dda61a7f8c",
+      "body_sha256": "1506e0a8dc47ff7e9af28ce5d5c7ff6a91e8efc4b45dc930103dc9dda61a7f8c",
+      "omit": [],
+      "address_sha256": "c773af4ff1c3d36b2da7fc62b8c29348d1085c6c9c075bb8f9de5cf713219ee0"
+    },
+    "tutorials/mechanism-design/vickrey-second-price-auction/index.html": {
+      "characters": 3396,
+      "selection_sha256": "67e4c9c176c55274218eebdcd0a8867a04a19ee1c9f7ff9486e9e7bd1cd0f762",
+      "body_sha256": "67e4c9c176c55274218eebdcd0a8867a04a19ee1c9f7ff9486e9e7bd1cd0f762",
+      "omit": [],
+      "address_sha256": "e96cb538ac3263adcc09c63d41f2d291e58276c523079b8bc02be29e2cccbc68"
+    },
+    "tutorials/ml-and-gt/adversarial-robustness-games/index.html": {
+      "characters": 8245,
+      "selection_sha256": "e45016cfbd8a99cbee78e96d0defbc9780954e1246474f68f2ec8f9548e4481a",
+      "body_sha256": "23147720e7d6775c36125eb3f99450628e258907a31ac9a003f228f4582debf1",
+      "omit": [
+        "7.0"
+      ],
+      "address_sha256": "1f1c7ba2d2e64f4ae7fe8d057c0bc33162d329ff25e61b95aa5c0d5e680a5d4f"
+    },
+    "tutorials/ml-and-gt/deep-reinforcement-learning-games/index.html": {
+      "characters": 7566,
+      "selection_sha256": "9e72ab81e942b514573c4e003bae54cdd009acc45e30ddc1e4bd30c2f5233490",
+      "body_sha256": "9e72ab81e942b514573c4e003bae54cdd009acc45e30ddc1e4bd30c2f5233490",
+      "omit": [],
+      "address_sha256": "dfeded291f54633d9a90ed6d16e408491b0ef8e0db1b523fdc00c5ed9d3d5239"
+    },
+    "tutorials/ml-and-gt/fictitious-play-convergence/index.html": {
+      "characters": 6756,
+      "selection_sha256": "6f83f7bad47433c93a5b5c6557d2519fab15917524f2e20094c58da747d89b80",
+      "body_sha256": "6f83f7bad47433c93a5b5c6557d2519fab15917524f2e20094c58da747d89b80",
+      "omit": [],
+      "address_sha256": "2bccb359e9b29796bc40254bf94817e077812a08070b9d3737f8f610649a29c6"
+    },
+    "tutorials/ml-and-gt/gan-game-theoretic-training/index.html": {
+      "characters": 9143,
+      "selection_sha256": "f6488601a1e35e57f6a9bb9065f898487b68ce7e9e4f19bc8ea40dce18608e74",
+      "body_sha256": "f6488601a1e35e57f6a9bb9065f898487b68ce7e9e4f19bc8ea40dce18608e74",
+      "omit": [],
+      "address_sha256": "c4cb1fbc47eba1297f3f041775bb675c4525b28be4c8dbd943a331b6430e1550"
+    },
+    "tutorials/ml-and-gt/multi-agent-reinforcement-learning/index.html": {
+      "characters": 4001,
+      "selection_sha256": "35b8bd729e649998dc2940a3995065dc66d8b6edc0fad202d5c101f24b4f8ca3",
+      "body_sha256": "35b8bd729e649998dc2940a3995065dc66d8b6edc0fad202d5c101f24b4f8ca3",
+      "omit": [],
+      "address_sha256": "37701297230fcd808246efcb4675804e8662c5f2f6f1732646031e8fc6ffe717"
+    },
+    "tutorials/ml-and-gt/no-regret-learning-games/index.html": {
+      "characters": 7250,
+      "selection_sha256": "49bac90cbadd9da17e426fbfdb1c62304bedb2576ba1d62f4a64a589c701d5af",
+      "body_sha256": "49bac90cbadd9da17e426fbfdb1c62304bedb2576ba1d62f4a64a589c701d5af",
+      "omit": [],
+      "address_sha256": "37ffc23582aff24480546cbafb79600ee068e83be3a6e8281a8c6c7a5c3cd60b"
+    },
+    "tutorials/network-games/braess-paradox-routing/index.html": {
+      "characters": 5574,
+      "selection_sha256": "9d7c02079c7639b9d1dd468b703a318e46b5206b59fcb303cbd74c60bdf90f1d",
+      "body_sha256": "9d7c02079c7639b9d1dd468b703a318e46b5206b59fcb303cbd74c60bdf90f1d",
+      "omit": [],
+      "address_sha256": "1b8b13f16a157188e274a3cd0fa4b9b7ed73ed92227f29679d6144d82f6644ef"
+    },
+    "tutorials/network-games/congestion-games-potential/index.html": {
+      "characters": 6487,
+      "selection_sha256": "b2d524a349ec7b6e09270058ed37dfd3f17bf109f9e0a6232fd23402736c95f7",
+      "body_sha256": "b2d524a349ec7b6e09270058ed37dfd3f17bf109f9e0a6232fd23402736c95f7",
+      "omit": [],
+      "address_sha256": "4f3c8ace3511f939a846b968822bca42539e0d349018ea7d6fe6edf26689d85b"
+    },
+    "tutorials/network-games/key-player-identification/index.html": {
+      "characters": 8728,
+      "selection_sha256": "517476b676125b8d0d450d9a9bda56637bbaed66668dedbca89b37aadc4726f0",
+      "body_sha256": "517476b676125b8d0d450d9a9bda56637bbaed66668dedbca89b37aadc4726f0",
+      "omit": [],
+      "address_sha256": "431cccb346685a9fc8119364fdaba6f1b7f3a4c205b7c1d4437660bc64d8db70"
+    },
+    "tutorials/network-games/network-formation-strategic/index.html": {
+      "characters": 3686,
+      "selection_sha256": "6fed8b6c0d150ef480f8d582c52f138a38baf18127d277a11a031c78f4a20c8a",
+      "body_sha256": "6fed8b6c0d150ef480f8d582c52f138a38baf18127d277a11a031c78f4a20c8a",
+      "omit": [],
+      "address_sha256": "23931221e8d4ea07ed07114fe09f878f2332a2c0da0ee40d6178b9e8d844372c"
+    },
+    "tutorials/network-games/public-goods-on-networks/index.html": {
+      "characters": 7978,
+      "selection_sha256": "99244a2cd2143d75602d05842669ad730daaa9a2396a288471c92d5b332e6c48",
+      "body_sha256": "84a75e10e2d598cd8ae37d388687ea3b2b26bce1d675e8d968242f091d9ffad7",
+      "omit": [
+        "6.0"
+      ],
+      "address_sha256": "e70debd0417c636897d23cfd838f06bb5b435ba43e499f76ef45e1963e5b8323"
+    },
+    "tutorials/network-games/two-sided-markets-platforms/index.html": {
+      "characters": 8133,
+      "selection_sha256": "f498afd1e79f2ffc075581b6e35ccd234841e31f39f138263aef504f9e5d940c",
+      "body_sha256": "f498afd1e79f2ffc075581b6e35ccd234841e31f39f138263aef504f9e5d940c",
+      "omit": [],
+      "address_sha256": "3b7846abc7b8e83b8624c2a160c34db9fd1e707317eff6b0dc2eb4daf32df01a"
+    },
+    "tutorials/network-science/centrality-measures-game-theory/index.html": {
+      "characters": 4194,
+      "selection_sha256": "0d44b72a43586012dad4b89fc90ae6cd41d04564a337ba22cebc71c9f15a9e17",
+      "body_sha256": "0d44b72a43586012dad4b89fc90ae6cd41d04564a337ba22cebc71c9f15a9e17",
+      "omit": [],
+      "address_sha256": "c13a0e7a9b15c7a5922ef4ef066b460e91cfb8c6f166feb53012a5dd98246d32"
+    },
+    "tutorials/network-science/community-detection-coalitions/index.html": {
+      "characters": 8581,
+      "selection_sha256": "3917ff5cde46663d5fc3df8b239e40b35e16d799cd857464efc7078159b8cd48",
+      "body_sha256": "3917ff5cde46663d5fc3df8b239e40b35e16d799cd857464efc7078159b8cd48",
+      "omit": [],
+      "address_sha256": "a7c5ad36f9614951fa33df7462f3732ac26b5f970f907d1de2c6bbdcfdc943fd"
+    },
+    "tutorials/network-science/diffusion-cascades-networks/index.html": {
+      "characters": 7068,
+      "selection_sha256": "2aff26277c19f9c41a74b3cbdce3842dd9e48920e61766efa3f2f246ad213183",
+      "body_sha256": "2aff26277c19f9c41a74b3cbdce3842dd9e48920e61766efa3f2f246ad213183",
+      "omit": [],
+      "address_sha256": "0d7e88f074d8781d55cdbe40453a3b42febe488364e002496e710f7ad7373379"
+    },
+    "tutorials/network-science/power-law-networks-strategic/index.html": {
+      "characters": 6866,
+      "selection_sha256": "db44539c1afb0a75c2e724f2452fb0a3873098fb0239d7c107dab4e2c2812ecf",
+      "body_sha256": "db44539c1afb0a75c2e724f2452fb0a3873098fb0239d7c107dab4e2c2812ecf",
+      "omit": [],
+      "address_sha256": "480a213d3a46a01ddd51e7d63858bbb3b4465d5b77dfc7391863ad2cf5aa4952"
+    },
+    "tutorials/network-science/strategic-network-interdiction/index.html": {
+      "characters": 9805,
+      "selection_sha256": "431d8378ab8cbaf462b333fa94d295371a849eaeba1a18cbc5396a052eff557e",
+      "body_sha256": "431d8378ab8cbaf462b333fa94d295371a849eaeba1a18cbc5396a052eff557e",
+      "omit": [],
+      "address_sha256": "873218a4856c8803ca72872ed34e9b7158f270d4e869799d6ef652d5cf4894ed"
+    },
+    "tutorials/optimization-numerical-methods/genetic-algorithm-equilibria/index.html": {
+      "characters": 9018,
+      "selection_sha256": "020ffa47990e98082caebd4a69863272d627776f4b7d380fbe0ee4b31343fac8",
+      "body_sha256": "020ffa47990e98082caebd4a69863272d627776f4b7d380fbe0ee4b31343fac8",
+      "omit": [],
+      "address_sha256": "c182599a1f066f31db9aad661aaadbc0eac19b6215cb413200265246cf547aa4"
+    },
+    "tutorials/optimization-numerical-methods/gradient-descent-nash-finding/index.html": {
+      "characters": 8157,
+      "selection_sha256": "49eeedd19b6fcaede0941cf5e83e52a5bf0e9f0b23c64fabb576b74d5b2d30cc",
+      "body_sha256": "a13c775c16461a5aed27f6d3e7bbbbf8f93b8772d206d190a82a5165720ca600",
+      "omit": [
+        "6.0"
+      ],
+      "address_sha256": "19099a2af43e9d4c4da494b27ffcaf4c6970b06ffe0ec15ec245b90ddb6242e2"
+    },
+    "tutorials/optimization-numerical-methods/interior-point-game-solving/index.html": {
+      "characters": 9634,
+      "selection_sha256": "e87a75f1b62df7843b76b71f17d08caa557905060b59219a27e28fe9e92262b1",
+      "body_sha256": "e87a75f1b62df7843b76b71f17d08caa557905060b59219a27e28fe9e92262b1",
+      "omit": [],
+      "address_sha256": "f62cb1e960995bbe50d2a2da20c237e54198f6198c8a4ab3e54cf90d91bd90e2"
+    },
+    "tutorials/optimization-numerical-methods/lemke-howson-algorithm/index.html": {
+      "characters": 3928,
+      "selection_sha256": "32997741bea91fef256985870aa38f542fbd27de8e7aa5b2f84bbaed40544e2e",
+      "body_sha256": "32997741bea91fef256985870aa38f542fbd27de8e7aa5b2f84bbaed40544e2e",
+      "omit": [],
+      "address_sha256": "3355d3bd3df68f95a816514e1b98c4cb9230edee8ca46dd1aa86adc80fd8ce66"
+    },
+    "tutorials/optimization-numerical-methods/simulated-annealing-equilibria/index.html": {
+      "characters": 7915,
+      "selection_sha256": "814f1620ea9ccfa23fef98daa689fb8ccf213d1bc8185b77cde8cc60100e0d10",
+      "body_sha256": "814f1620ea9ccfa23fef98daa689fb8ccf213d1bc8185b77cde8cc60100e0d10",
+      "omit": [],
+      "address_sha256": "9ba4267d06ad6fd4bb3c07e8cfdb6f496078bb1e11757102c47a55c72ea90bca"
+    },
+    "tutorials/optimization-numerical-methods/support-enumeration-algorithm/index.html": {
+      "characters": 6595,
+      "selection_sha256": "97ad499b0c8efa78ec11fe8dd3b0cfcadc547615a7b7155a58be0563634b5c97",
+      "body_sha256": "97ad499b0c8efa78ec11fe8dd3b0cfcadc547615a7b7155a58be0563634b5c97",
+      "omit": [],
+      "address_sha256": "46e67e4ac81369e96f9a1add4f207dbe56766dde1242ba83d07b5ab1ba3790c1"
+    },
+    "tutorials/public-apis-and-datasets/federal-reserve-fred-data/index.html": {
+      "characters": 6347,
+      "selection_sha256": "5f927d50eafa4df8e2045fde34d06cf103655f3a47e3529296c0122d3800d866",
+      "body_sha256": "5f927d50eafa4df8e2045fde34d06cf103655f3a47e3529296c0122d3800d866",
+      "omit": [],
+      "address_sha256": "0f51de0525e2aa81cea5b75496864698f7a77bf538d7e667e51918faf0e7124d"
+    },
+    "tutorials/public-apis-and-datasets/kaggle-competition-strategic/index.html": {
+      "characters": 7465,
+      "selection_sha256": "8bb1224441491f20bac931625ccdbedd16f3dfd9330b851abef11ede9985479c",
+      "body_sha256": "1ebd71a4156c001053e05f6a00381d5ff22c6a6021a6d1e278ff05aa56a06957",
+      "omit": [
+        "4.2"
+      ],
+      "address_sha256": "de5d39f72b01d82ead8a6ef3844f9f34c5fd9254ef732b65a7165a9cc90f5ca8"
+    },
+    "tutorials/public-apis-and-datasets/openai-gym-game-environments/index.html": {
+      "characters": 11098,
+      "selection_sha256": "9f50817590b4f82a53cb3b3865bdf2b0e7325aba175cc536256e963c27c4ba4b",
+      "body_sha256": "9f50817590b4f82a53cb3b3865bdf2b0e7325aba175cc536256e963c27c4ba4b",
+      "omit": [],
+      "address_sha256": "57ba5352c0b4e0bbccc46bb8e5f3f4ef4c46c3da0eaa67edd5398901eeafc0cc"
+    },
+    "tutorials/public-apis-and-datasets/world-bank-development-games/index.html": {
+      "characters": 9494,
+      "selection_sha256": "9a9679a033ee341a4ba227c504e293ff149fb835fe2933b35345084955b87e10",
+      "body_sha256": "9a9679a033ee341a4ba227c504e293ff149fb835fe2933b35345084955b87e10",
+      "omit": [],
+      "address_sha256": "0f710aedbb7ee857d0f062650292ab6ea622b3141c45659133f223947e131adb"
+    },
+    "tutorials/public-apis-and-datasets/world-bank-wdi-economic-indicators/index.html": {
+      "characters": 2909,
+      "selection_sha256": "a1f2671b4dec87735c50dc7ede906439675ce94f4282a76557cb7dfd0fda0105",
+      "body_sha256": "a1f2671b4dec87735c50dc7ede906439675ce94f4282a76557cb7dfd0fda0105",
+      "omit": [],
+      "address_sha256": "80c8635c9aa789dc5d61b112e42df1c392fc363f423c6129ff9796b757d0b83e"
+    },
+    "tutorials/public-apis-and-datasets/world-trade-strategic-data/index.html": {
+      "characters": 8384,
+      "selection_sha256": "dcd92944fe3716ae7c69687b71d135ec8fd500560ccddf6073b07252d6cc2c49",
+      "body_sha256": "dcd92944fe3716ae7c69687b71d135ec8fd500560ccddf6073b07252d6cc2c49",
+      "omit": [],
+      "address_sha256": "ed9a92b3bb6774f066e56b26001df4ca6ee1e2c0f322972c3537b37b8e813559"
+    },
+    "tutorials/r-package-development/building-game-theory-r-package/index.html": {
+      "characters": 4091,
+      "selection_sha256": "35e727b0f2e6d74de926591baf0b79fd36a9e5282fb403d36f106110a4a397f5",
+      "body_sha256": "e31a4cd18d61103bd0d1dd16ba14f97541d8e2efb4b73010d885c8620aacc60e",
+      "omit": [
+        "0.0",
+        "1.0",
+        "2.0"
+      ],
+      "address_sha256": "de2895a743b0d3527d5ff5108cfee3f7382f83b99bf459ae6ef9cd69a54d6023"
+    },
+    "tutorials/r-package-development/rcpp-game-solvers/index.html": {
+      "characters": 9142,
+      "selection_sha256": "c36641ab5240f4b4f02ed23dbd8f04ade198816e6d39838151224681cae05397",
+      "body_sha256": "c36641ab5240f4b4f02ed23dbd8f04ade198816e6d39838151224681cae05397",
+      "omit": [],
+      "address_sha256": "f5d3fd6e48cfe601097f1485abe1ab3cf9951cfb0481da0d0b801c9267f57109"
+    },
+    "tutorials/r-package-development/s4-classes-game-objects/index.html": {
+      "characters": 10148,
+      "selection_sha256": "786a897fcc3895df88ae97fcbbea5ef6986321da09ceccb70abd468bca82d698",
+      "body_sha256": "786a897fcc3895df88ae97fcbbea5ef6986321da09ceccb70abd468bca82d698",
+      "omit": [],
+      "address_sha256": "480f5db7b237f33a5cef8ef79c5dd23db7db4fe3e617472fbb073e7b7b807d5a"
+    },
+    "tutorials/r-package-development/testing-game-theory-code/index.html": {
+      "characters": 5681,
+      "selection_sha256": "df1d0b10a5ef05b1675f001c230e6093b496fa9bd7d3ee31910c28848aca10f4",
+      "body_sha256": "df1d0b10a5ef05b1675f001c230e6093b496fa9bd7d3ee31910c28848aca10f4",
+      "omit": [],
+      "address_sha256": "054c971d434b22a18a18137f1c0e8fed4673dc9bac4506a51896bf4b8d895d87"
+    },
+    "tutorials/r-package-development/unit-testing-game-solvers/index.html": {
+      "characters": 8257,
+      "selection_sha256": "44deeec607e1e6cb2700cbc2e2f5c9cca334913f4b05a33f1ec7f1195a9233a3",
+      "body_sha256": "44deeec607e1e6cb2700cbc2e2f5c9cca334913f4b05a33f1ec7f1195a9233a3",
+      "omit": [],
+      "address_sha256": "43bddc2b7bf700adf85cc0a1c3b4712cdb04acc3f47d81d38ece4d2a78891060"
+    },
+    "tutorials/r-package-development/vignette-writing-game-packages/index.html": {
+      "characters": 7383,
+      "selection_sha256": "2ff6b3f09a544bec9ce7743e1162bb278126947e5dbf6df631e1d6bf2741c3b9",
+      "body_sha256": "0ade952c6f7f6f3f80d50d6c694521e059ea95831e98e4ff690d6f2eadc35789",
+      "omit": [
+        "7.0"
+      ],
+      "address_sha256": "32507e19485643fdc6b7ef68194c690a2293a41d62008fc6fe4384ee437d8ecb"
+    },
+    "tutorials/real-world-data-applications/airbnb-pricing-strategy/index.html": {
+      "characters": 7401,
+      "selection_sha256": "a5faa703dfddd3774ea2b477ec7eb5af7a7feb26801c18cbb9e676d76c4357ac",
+      "body_sha256": "a5faa703dfddd3774ea2b477ec7eb5af7a7feb26801c18cbb9e676d76c4357ac",
+      "omit": [],
+      "address_sha256": "f54725998a50993d4f5e44051fe59040faac9621b12f0156831f326215c020ca"
+    },
+    "tutorials/real-world-data-applications/arms-race-cold-war/index.html": {
+      "characters": 6544,
+      "selection_sha256": "7624a01ff02be6a7a896273a3e364c955dea5b1c97f4821b73ba2220bbbc141f",
+      "body_sha256": "7624a01ff02be6a7a896273a3e364c955dea5b1c97f4821b73ba2220bbbc141f",
+      "omit": [],
+      "address_sha256": "fb23feb085b2ff4bfa30b9835089da74e034506c2c76fd8b1fe808449f3a9ce4"
+    },
+    "tutorials/real-world-data-applications/cuban-missile-crisis-signaling-game/index.html": {
+      "characters": 4396,
+      "selection_sha256": "13f3c20387666b1789f5b7820008ad36a2aeeefcc0df201980b5ead863625c1f",
+      "body_sha256": "13f3c20387666b1789f5b7820008ad36a2aeeefcc0df201980b5ead863625c1f",
+      "omit": [],
+      "address_sha256": "c93788b822e77a59703a4fb2760745552850ec87f8c36217284bcb30027ab736"
+    },
+    "tutorials/real-world-data-applications/penalty-kicks-minimax/index.html": {
+      "characters": 5267,
+      "selection_sha256": "fd9d74b97848080e151330646af4f6d4c8872e3e394253a9556085f46b8e298a",
+      "body_sha256": "fd9d74b97848080e151330646af4f6d4c8872e3e394253a9556085f46b8e298a",
+      "omit": [],
+      "address_sha256": "1bb2fb8ad7082cdce67d370e2c25a8e6180209713f840fe0a488f73be181d0e7"
+    },
+    "tutorials/real-world-data-applications/spectrum-auction-analysis/index.html": {
+      "characters": 9753,
+      "selection_sha256": "82ca2fbbd54e7b83f592aecda6cb81055bf4a6b092ab69f6f8cbe2dbe971d4cc",
+      "body_sha256": "82ca2fbbd54e7b83f592aecda6cb81055bf4a6b092ab69f6f8cbe2dbe971d4cc",
+      "omit": [],
+      "address_sha256": "ad733d0fd75ffb197ba9f3656e3ea7b2b3292dd28567ff449fdafb06c5b57476"
+    },
+    "tutorials/real-world-data-applications/uber-surge-pricing-game/index.html": {
+      "characters": 6857,
+      "selection_sha256": "12c421f4d1177a3560cf95ea946c4d642f70ffea539d1bde6193955a86938299",
+      "body_sha256": "12c421f4d1177a3560cf95ea946c4d642f70ffea539d1bde6193955a86938299",
+      "omit": [],
+      "address_sha256": "144db3b0f4262955a058e2124fbf8a5e3b05c38079c29a5180f629b850c6081a"
+    },
+    "tutorials/reproducibility-open-science/docker-game-theory-environments/index.html": {
+      "characters": 10723,
+      "selection_sha256": "dc6073e405e49800e9551a7aab308c8027baf0f3edc60da058eafb005f5013d4",
+      "body_sha256": "dc6073e405e49800e9551a7aab308c8027baf0f3edc60da058eafb005f5013d4",
+      "omit": [],
+      "address_sha256": "364c50712393cc98d7b28abfc627421d3b1e628fb53615c99a267df4f6b681d6"
+    },
+    "tutorials/reproducibility-open-science/docker-reproducible-game-analysis/index.html": {
+      "characters": 7548,
+      "selection_sha256": "e8c009788969bb18c8621a4cfa7bc7d6ac38a13dc7064e639d47a155d79635d8",
+      "body_sha256": "e8c009788969bb18c8621a4cfa7bc7d6ac38a13dc7064e639d47a155d79635d8",
+      "omit": [],
+      "address_sha256": "cb27689179805bd418f288c6a800971bb549a979d49bf5a906ae6ca2dc4644a5"
+    },
+    "tutorials/reproducibility-open-science/literate-programming-game-theory/index.html": {
+      "characters": 7478,
+      "selection_sha256": "5039a8c4af00953cafc78b70a92d5bf4caa0060dc4fe0a50eeb662956b05eb0f",
+      "body_sha256": "5039a8c4af00953cafc78b70a92d5bf4caa0060dc4fe0a50eeb662956b05eb0f",
+      "omit": [],
+      "address_sha256": "771d3230629f5c6f6aa59e8e59b2d2bc031ca9a4dfc2f24a9dfe014e475660b8"
+    },
+    "tutorials/reproducibility-open-science/preregistration-game-experiments/index.html": {
+      "characters": 8619,
+      "selection_sha256": "7096ac19b9cc757a5e2f087fafce32109e9060ddac06d2762a6bc561ae1c8f43",
+      "body_sha256": "7096ac19b9cc757a5e2f087fafce32109e9060ddac06d2762a6bc561ae1c8f43",
+      "omit": [],
+      "address_sha256": "ae6992de5cfda53178fb9c1136da217dc73de077a679d0e8fc3d6d07ceb3b934"
+    },
+    "tutorials/reproducibility-open-science/quarto-parameterized-reports/index.html": {
+      "characters": 6569,
+      "selection_sha256": "336df17695a6793812cb9120b9afa721f66492f39f51c34e7353b914b5591860",
+      "body_sha256": "5503b00df8f726c03394c573d99ee8902c108903959ef906950bed382f3f8703",
+      "omit": [
+        "7.1"
+      ],
+      "address_sha256": "57f269b0b58f6190a7d6de174f92fd38d928db5fedc2ef76ebd705110a26a2bf"
+    },
+    "tutorials/reproducibility-open-science/reproducible-game-theory-workflow/index.html": {
+      "characters": 4244,
+      "selection_sha256": "add9ac57c3c077ff88377c6a985e532eac9f687dd000f0c1bb37a0a6000743b5",
+      "body_sha256": "a28b182bd04635dcd7398be3f4e9178e4d8ea7773a376c9b40acf7a6ffc7e93a",
+      "omit": [
+        "0.0",
+        "1.0",
+        "2.0"
+      ],
+      "address_sha256": "963974da88f7e036deb793f28f1d9578ed7b0c3658d7084edc023299ecde1cdc"
+    },
+    "tutorials/simulations/agent-based-market-dynamics/index.html": {
+      "characters": 5633,
+      "selection_sha256": "d17f17fb0a6bba5fc79b1c7d07c7717694aceca5f6faed32220a639e135ab3bb",
+      "body_sha256": "d17f17fb0a6bba5fc79b1c7d07c7717694aceca5f6faed32220a639e135ab3bb",
+      "omit": [],
+      "address_sha256": "9053e1b17aecd575e8f78b896b6c874dae29848e39f066b999db1f3d1b89cad3"
+    },
+    "tutorials/simulations/agent-based-modeling-netlogo-style/index.html": {
+      "characters": 7285,
+      "selection_sha256": "47ae791db8af26ccb250cd21b6763cae53e75d825bb05a7e4fdee6004197283b",
+      "body_sha256": "47ae791db8af26ccb250cd21b6763cae53e75d825bb05a7e4fdee6004197283b",
+      "omit": [],
+      "address_sha256": "6886bb6f4669c0ab151d5b4b130168d9930c35cd60543487eb1a3d09eb491cb9"
+    },
+    "tutorials/simulations/cellular-automata-game-theory/index.html": {
+      "characters": 7008,
+      "selection_sha256": "cbd96e115d6b2c39ca27594f2d166df43cff1975bb8f737fe01dcd7a850c6eb1",
+      "body_sha256": "cbd96e115d6b2c39ca27594f2d166df43cff1975bb8f737fe01dcd7a850c6eb1",
+      "omit": [],
+      "address_sha256": "9e213b5e9b2c80a230826236e3835fdfde0004ee1ecee3ad08f2392bb608cfb8"
+    },
+    "tutorials/simulations/monte-carlo-game-equilibria/index.html": {
+      "characters": 3465,
+      "selection_sha256": "f3291c8de693e11e799c95ce0cc1634743efeb484265b5acadf5e337b0801dab",
+      "body_sha256": "f3291c8de693e11e799c95ce0cc1634743efeb484265b5acadf5e337b0801dab",
+      "omit": [],
+      "address_sha256": "8d29de637505f25d5cd72a89324d47ed8d665d56070cf4c756758a0a73994b4d"
+    },
+    "tutorials/simulations/replicator-dynamics-simulation/index.html": {
+      "characters": 9472,
+      "selection_sha256": "397ee2c8a5936352c71d9945410fe884d9ea69244fe884ff43d6f38a92c94e5a",
+      "body_sha256": "397ee2c8a5936352c71d9945410fe884d9ea69244fe884ff43d6f38a92c94e5a",
+      "omit": [],
+      "address_sha256": "849a2ccb02cd66d98007e96df0372794f0b1bb3ac479a0665061a300172e1034"
+    },
+    "tutorials/simulations/spatial-prisoners-dilemma-nowak-may/index.html": {
+      "characters": 4391,
+      "selection_sha256": "cc63126d26f26535ca71897ce23694c8f6c7c0a74fb5f23b3c26915899ed7b72",
+      "body_sha256": "cc63126d26f26535ca71897ce23694c8f6c7c0a74fb5f23b3c26915899ed7b72",
+      "omit": [],
+      "address_sha256": "6537753c1a32a05279e21489d17006288068f45dc51a0240c18c3d2ee54d2b73"
+    },
+    "tutorials/statistical-foundations/bayesian-inference-game-parameters/index.html": {
+      "characters": 7096,
+      "selection_sha256": "1cc986f6e2bd527a2bf74b4c280bc268f69c85b3245c5b0fad002ff47a1f3a2c",
+      "body_sha256": "1cc986f6e2bd527a2bf74b4c280bc268f69c85b3245c5b0fad002ff47a1f3a2c",
+      "omit": [],
+      "address_sha256": "c22dbf7ed91a87ccf02354d5e28531f05d0d6f1d9719145b774e93dfaa159363"
+    },
+    "tutorials/statistical-foundations/bootstrap-game-theory/index.html": {
+      "characters": 6030,
+      "selection_sha256": "fb7db22a9903ca819f9625b510b239ab6a80f6eae35215b2b24f0d7c05998485",
+      "body_sha256": "fb7db22a9903ca819f9625b510b239ab6a80f6eae35215b2b24f0d7c05998485",
+      "omit": [],
+      "address_sha256": "fd7fcdaa5b1a5e9133355cda47ff68df8ebbcdbb1dc03964988bf2af6208b431"
+    },
+    "tutorials/statistical-foundations/bootstrap-methods-game-theory/index.html": {
+      "characters": 7730,
+      "selection_sha256": "efb3c8753df0ab7441397a38303680bc6bdee42b8f6e727435a662fc4fa1ae00",
+      "body_sha256": "efb3c8753df0ab7441397a38303680bc6bdee42b8f6e727435a662fc4fa1ae00",
+      "omit": [],
+      "address_sha256": "cfcd130ef934cf2acf1b38daca54ce58b2c7619f0831b8790ff7ce88600208b8"
+    },
+    "tutorials/statistical-foundations/hypothesis-testing-game-theoretic/index.html": {
+      "characters": 4272,
+      "selection_sha256": "fa8107b741da80193ce02c690536b9caafd51d44ebb3d342ed67b539950dca2e",
+      "body_sha256": "4ada499cb1e33a389d95a4e7168a8f2f67bd9c7174dece065134129e8085ab04",
+      "omit": [
+        "0.0",
+        "1.0",
+        "2.0"
+      ],
+      "address_sha256": "1cdb0f59ba82b5bcd81994fb12110647c0054b5358d19674269866299fac0c3a"
+    },
+    "tutorials/statistical-foundations/hypothesis-testing-strategic/index.html": {
+      "characters": 9673,
+      "selection_sha256": "5777c892012d99c1c2b45988b2c3b2e65279f026789adc2e90f652ebd4f67b56",
+      "body_sha256": "5777c892012d99c1c2b45988b2c3b2e65279f026789adc2e90f652ebd4f67b56",
+      "omit": [],
+      "address_sha256": "98b7374da0b2086bac0898bb09cc32610f20064ae41b205a577278fcc8271b45"
+    },
+    "tutorials/statistical-foundations/maximum-likelihood-game-estimation/index.html": {
+      "characters": 9889,
+      "selection_sha256": "4ce22c914810a601a3c95890f8ef9eead33ed908401692e6715167c47c2ae27f",
+      "body_sha256": "a6d612df332296a2957e3c428b95d8ada77dc4e79c86e869571129920e26d725",
+      "omit": [
+        "8.1"
+      ],
+      "address_sha256": "4af78070f2909b3cd80b942e80605f0760afd62793bf0069f2b4dc670519781b"
+    },
+    "tutorials/time-series-econometrics/cointegration-strategic-long-run/index.html": {
+      "characters": 6773,
+      "selection_sha256": "7e6dc447027534aaabc70356ee41d8832874af7ce02d8454b3df65ceeb379b3d",
+      "body_sha256": "7e6dc447027534aaabc70356ee41d8832874af7ce02d8454b3df65ceeb379b3d",
+      "omit": [],
+      "address_sha256": "13f771acc813dac3b1ebea562d9466c466b3c93287e08dc0e99a951ca869f625"
+    },
+    "tutorials/time-series-econometrics/granger-causality-strategic/index.html": {
+      "characters": 3936,
+      "selection_sha256": "8bb06d4784cf1479b2d7e3f7207b5c70af3200009913bd97ae52bf0140bda08a",
+      "body_sha256": "8bb06d4784cf1479b2d7e3f7207b5c70af3200009913bd97ae52bf0140bda08a",
+      "omit": [],
+      "address_sha256": "5d3cc8729895a12ca163dec183be1d9f72ec2fa736a17455d8006fe7c598a25f"
+    },
+    "tutorials/time-series-econometrics/strategic-interaction-var-models/index.html": {
+      "characters": 4381,
+      "selection_sha256": "30f26d3cb2223abef70f38a6f5033a7b74a2a1d7ed78cdbaf491d168ba3ef369",
+      "body_sha256": "d22950e2016ff9f69d8102fbaa5b3552e90ac9b5574e95f3f0771a5a169664e9",
+      "omit": [
+        "0.0",
+        "1.0",
+        "2.0"
+      ],
+      "address_sha256": "03ce1f73b874de6d0aa6e6f19ea587a5f8268ee40d4d9bb2c6237e6c518c8beb"
+    },
+    "tutorials/time-series-econometrics/structural-estimation-oligopoly/index.html": {
+      "characters": 9904,
+      "selection_sha256": "10bb3778f0ac2526da9a533357b30c85ea602faca279fffaad9860c828db3b1d",
+      "body_sha256": "10bb3778f0ac2526da9a533357b30c85ea602faca279fffaad9860c828db3b1d",
+      "omit": [],
+      "address_sha256": "38924b646861a8363f62cac40885dd4d53f76d32fc261ee73e85fbc6d0d23368"
+    },
+    "tutorials/time-series-econometrics/var-models-strategic-interaction/index.html": {
+      "characters": 10194,
+      "selection_sha256": "4488b82ec99a83fdbc3fbfeafa90857dd651ff0929ff8ea9e2c2a1beb52324db",
+      "body_sha256": "4488b82ec99a83fdbc3fbfeafa90857dd651ff0929ff8ea9e2c2a1beb52324db",
+      "omit": [],
+      "address_sha256": "55649565f2ae17593864f62d459f122e0a0500e10f217cfeff53e0b7ef1a616e"
+    },
+    "tutorials/visualization-and-communication/dashboard-flexdashboard-games/index.html": {
+      "characters": 7268,
+      "selection_sha256": "a009c18a4048d6a95a944a5e1d806eb0accad6b5a25c9d1666bc8edb7a89d547",
+      "body_sha256": "97769cabb82ed8ee7d750c9d570a9eea677428799f6128423ece09e33621d048",
+      "omit": [
+        "5.2"
+      ],
+      "address_sha256": "0e942f18725192eefb2687e23afe99fc105397239d518f16873d30746fe60ece"
+    },
+    "tutorials/visualization-and-communication/ggplot2-advanced-annotations/index.html": {
+      "characters": 8581,
+      "selection_sha256": "83d40ff6bbcf47e7532683ef784886922dff08ae9a1313202fab2c2efab17109",
+      "body_sha256": "e44951fce4282e1f49581f942721383badb40e876e2059f326e1e0017dfc3f4a",
+      "omit": [
+        "6.3",
+        "8.1"
+      ],
+      "address_sha256": "39cd6a2d393b34705476f7a65477ef42a8dba4ea96d4c459ec890a8ad575d124"
+    },
+    "tutorials/visualization-and-communication/interactive-game-theory-dashboards/index.html": {
+      "characters": 6490,
+      "selection_sha256": "c158b9b501f72fd2afffbf773496e68a9a0a2dbb15a7a70877149b39fe09168b",
+      "body_sha256": "c158b9b501f72fd2afffbf773496e68a9a0a2dbb15a7a70877149b39fe09168b",
+      "omit": [],
+      "address_sha256": "b8b9088b35f55a395263297c57cc7e3d8ffff1365644fb2d5bbf2bf993092fb7"
+    },
+    "tutorials/visualization-and-communication/network-visualization-igraph/index.html": {
+      "characters": 6577,
+      "selection_sha256": "3e1fa61bd3b3e46d7819d091223af42c85ff96897da2d2383c79d2e9a580f195",
+      "body_sha256": "3e1fa61bd3b3e46d7819d091223af42c85ff96897da2d2383c79d2e9a580f195",
+      "omit": [],
+      "address_sha256": "b8ee1d85ea7f25fe720b3439d41539eac85e79066c4f172b6b30d64effd4fc3f"
+    },
+    "tutorials/visualization-and-communication/publication-ready-ggplot-theme/index.html": {
+      "characters": 2781,
+      "selection_sha256": "097ccfb740ff529c773ed0dd4e18386973ba2850f911afd65cd3947a92b39996",
+      "body_sha256": "097ccfb740ff529c773ed0dd4e18386973ba2850f911afd65cd3947a92b39996",
+      "omit": [],
+      "address_sha256": "2bba9ce06d1ce04f4fc1b65e33b1ae1010b9ae4673d8e0ce1318643bd5cced10"
+    },
+    "tutorials/visualization-and-communication/shiny-game-theory-apps/index.html": {
+      "characters": 9345,
+      "selection_sha256": "6643b5ddd457c0ba3c7cb44d6417d5143da28474d37fcb165471fdb4c852cdd9",
+      "body_sha256": "ebf8c813f5ac8d3809d102d04a97c3b67da10c4f4f623396277a44fe8706da9b",
+      "omit": [
+        "9.0"
+      ],
+      "address_sha256": "ec4182d8b368fa13742b8d0ad3c0ba4a89a77371c885067016b8aabc867bc99a"
+    }
+  }
+}
