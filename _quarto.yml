@@ -173,6 +173,7 @@ format:
     link-external-newwindow: true
     include-in-header:
       - file: colour-mode.html
+      - file: greyscale-mode.html
       - text: |
           <script>
             (function () {
